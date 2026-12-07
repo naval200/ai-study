@@ -1,13 +1,13 @@
 ---
 day: 43
-date: 2027-01-03
+date: 2027-01-15
 week: 4
 title: Deploy
 type: core
 hours: 0
 ---
 
-# Day 43 · Sun 3 Jan — Deploy
+# Day 43 · Fri 15 Jan — Deploy
 
 ## Plan
 - [ ] **Build:** gateway and backend on Fly.io or Render; front end on Vercel; spend caps on every API key.

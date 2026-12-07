@@ -1,13 +1,13 @@
 ---
 day: 27
-date: 2026-12-18
+date: 2026-12-30
 week: 3
 title: Qdrant (2 of 2) · Fusion (start)
 type: core
 hours: 0
 ---
 
-# Day 27 · Fri 18 Dec — Qdrant (2 of 2) · Fusion (start)
+# Day 27 · Wed 30 Dec — Qdrant (2 of 2) · Fusion (start)
 
 ## Plan
 - [ ] **Learn:** the original Reciprocal Rank Fusion paper (two pages).

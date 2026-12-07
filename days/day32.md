@@ -1,13 +1,13 @@
 ---
 day: 32
-date: 2026-12-23
+date: 2027-01-04
 week: 3
 title: From search to answers
 type: core
 hours: 0
 ---
 
-# Day 32 · Wed 23 Dec — From search to answers
+# Day 32 · Mon 4 Jan — From search to answers
 
 ## Plan
 - [ ] **Learn:** Anthropic, Contextual Retrieval.

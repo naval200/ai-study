@@ -1,23 +1,23 @@
 ---
 day: 5
-date: 2026-11-26
+date: 2026-12-08
 week: 1
-title: Attention (2 of 2) · GPT (start)
+title: GPT (start)
 type: core
 hours: 0
 ---
 
-# Day 5 · Thu 26 Nov — Attention (2 of 2) · GPT (start)
+# Day 5 · Tue 8 Dec — GPT (start)
 
 ## Plan
-- [ ] **Learn:** Paper: Attention Is All You Need, section 3 only.
+- [-] **Learn:** Paper: Attention Is All You Need, section 3 only.
 - [ ] **Learn:** Karpathy, Let's build GPT (1h56m).
-- [ ] **Build:** multi-head attention, with shape asserts in the test file.
+- [ ] **Learn:** Raschka ch. 4, Implementing a GPT Model from Scratch. (moved from Day 6)
 - [ ] **Rust:** Comprehensive Rust Day 2 morning.
 - [ ] **Post:** "Q, K, V explained with a library-search analogy."
 
 ## Done when
-- [ ] your multi-head attention matches torch.nn.functional.scaled_dot_product_attention within 1e-5.
+- [ ] you can draw the GPT block from memory (embeddings → N × [LayerNorm, attention, residual, LayerNorm, MLP, residual] → logits) and give the tensor shape at each arrow.
 
 ## Log
 - **Done:**
@@ -25,3 +25,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Note 2026-12-07: AIAYN section 3 dropped: Vizuara, The Attention Family lectures 4, 6 and 8 cover it. The multi-head Build moved to Day 4. Raschka ch. 4 moved here from Day 6, so Day 6 has the full time for the GPT build.

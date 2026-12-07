@@ -1,11 +1,11 @@
 # Dashboard — AI Study Plan — Days 1–47
 
-> Generated 2026-11-25 by study-coach. Don't edit by hand — run `/study-coach status`.
+> Generated 2026-12-07 by study-coach. Don't edit by hand — run `/study-coach status`.
 
 ## Where you are
 
-- **Day 4 of 47** · Wed 2026-11-25 · Week 1: Attention (1 of 2)
-- **Overall:** ██░░░░░░░░░░░░░░░░░░ 10% (20/206 required items)
+- **Day 4 of 47** · Mon 2026-12-07 · Week 1: Attention build (Days 4 and 5 merged)
+- **Overall:** ██░░░░░░░░░░░░░░░░░░ 10% (21/209 required items)
 - **Pace:** 🔴 **Behind** — 6 item(s) owed across 3 day(s)
 - **Streak:** 4 day(s) logged in a row
 - **Exit test:** 0/9 (pass ≥ 7)
@@ -20,18 +20,24 @@
 - 🔁 Structured outputs and tool schemas — due 2026-10-12
 - 🔁 Layered entity resolution (alias → fuzzy → LLM) — due 2026-10-18
 - 🔁 self attention and causal mask — due 2026-10-27 (last: fragile)
+- 🔁 Multi-head attention tensor shapes — due 2026-12-07
+- 🔁 Scaled dot product: why divide by √d — due 2026-12-07
 - 👀 Repeat miss: self-attention-and-causal-mask — Said the attention score matrix is vocab-sized and not tied to input length. Real shape: seq_len × seq_len per head. Vocab size is the output logits. Mask idea (no peeking at future tokens in training) was right. (×2)
 
 ## Today
 
-**Attention (1 of 2)** — `days/day04.md`
+**Attention build (Days 4 and 5 merged)** — `days/day04.md`
 
 Start with (from Day 3's log): _Run the self-attention review. Then start Day 4 Build: scaled dot-product attention with a causal mask. Print `scores.shape`._
 
 - [x] **Learn:** Jay Alammar, The Illustrated Transformer.
 - [x] **Learn:** Raschka ch. 3, Coding Attention Mechanisms.
+- [ ] **Check:** attention shapes, 5 minutes, before any code (Q, K, V, scores, weights, output; per head).
 - [ ] **Build:** scaled dot-product attention with a causal mask, with shape asserts in a test file.
+- [ ] **Build:** multi-head attention, with shape asserts in the test file. (moved from Day 5)
 - [ ] **Rust:** rustlings 81–85.
+- [ ] the causal-mask test passes: no weight above the diagonal, and each row sums to 1.
+- [ ] your multi-head attention matches torch.nn.functional.scaled_dot_product_attention within 1e-5.
 
 ## Catch-up queue (goes to Sunday)
 
@@ -46,7 +52,7 @@ Start with (from Day 3's log): _Run the self-attention review. Then start Day 4 
 
 | Week | Days done | Logged | Items | Hours (target 30-35) | Posts | Commits |
 |---|---|---|---|---|---|---|
-| 1 | 1/12 | 3 | 16/53 | 0 | 0 | 37 |
+| 1 | 1/12 | 3 | 17/56 | 0 | 0 | 39 |
 | 2 | 0/11 | 0 | 0/47 | 0 | 0 | – |
 | 3 | 0/10 | 0 | 0/45 | 0 | 0 | – |
 | 4 | 0/14 | 0 | 0/54 | 0 | 0 | – |
@@ -79,7 +85,11 @@ Start with (from Day 3's log): _Run the self-attention review. Then start Day 4 
 | Cross-entropy and negative log likelihood | aware ⚠️ | explain | 2026-10-07 (fragile) | 2026-10-08 |
 | Eval → repair loops and rules-first gates | aware ⚠️ | explain |  | 2026-10-11 |
 | Layered entity resolution (alias → fuzzy → LLM) | aware ⚠️ | explain |  | 2026-10-18 |
+| KV cache: prefill, decode and memory math | aware ⚠️ | apply |  | 2026-12-13 |
 | Model cascades and routing | aware ⚠️ | explain |  | 2026-10-11 |
+| Multi-head attention tensor shapes | aware ⚠️ | apply |  | 2026-12-07 |
+| RoPE and positional encodings | aware ⚠️ | explain |  | 2026-12-13 |
+| Scaled dot product: why divide by √d | aware ⚠️ | explain |  | 2026-12-07 |
 | self attention and causal mask | explain ✅ | explain | 2026-10-26 (fragile) | 2026-10-27 |
 | Structured outputs and tool schemas | aware ⚠️ | explain |  | 2026-10-12 |
 
@@ -91,9 +101,9 @@ Start with (from Day 3's log): _Run the self-attention review. Then start Day 4 
 
 ## Plan changes
 
-- 11 change(s) logged · last: 2026-11-25 — All dates from Day 4 shifted +30 days (Day 4 = Wed 25 Nov; Day 47 = Thu 7 Jan 2027). Days 1–3 unchanged. Roadmap dates shifted +30 days. STUDY.md `start` is now 2026-11-22, `end` is 2027-01-07. Day 4 Learn items stay as ticked; no later day pulled forward
+- 12 change(s) logged · last: 2026-12-07 — All dates from Day 4 shifted +12 days (Day 4 = Mon 7 Dec; Day 47 = Tue 19 Jan 2027). Day 4 and Day 5 Builds merged into Day 4, with a 5-minute shape check. Day 5 AIAYN §3 dropped `[-]`; Raschka ch. 4 moved Day 6 → Day 5. Day 10 Learn cut to RMSNorm + GQA. Day 13 kipply cut to a 20-minute skim. Roadmap shifted +12 days. STUDY.md `start` 2026-12-04, `end` 2027-01-19
 - 4 proposal(s) waiting for the next review
 
 ## Collected
 
-- Ideas in inbox: 0 · Parking lot: 13 · Articles/papers noted: 1 · Concepts checked: 7 · Misses logged: 3
+- Ideas in inbox: 0 · Parking lot: 14 · Articles/papers noted: 2 · Concepts checked: 11 · Misses logged: 3

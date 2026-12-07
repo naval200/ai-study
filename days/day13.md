@@ -1,16 +1,16 @@
 ---
 day: 13
-date: 2026-12-04
+date: 2026-12-16
 week: 2
 title: Calling models (2 of 2) · Local inference (start)
 type: core
 hours: 0
 ---
 
-# Day 13 · Fri 4 Dec — Calling models (2 of 2) · Local inference (start)
+# Day 13 · Wed 16 Dec — Calling models (2 of 2) · Local inference (start)
 
 ## Plan
-- [ ] **Learn:** kipply, Transformer Inference Arithmetic (KV cache and memory-bandwidth sections).
+- [ ] **Learn:** kipply, Transformer Inference Arithmetic, memory-bandwidth section only (20-minute skim). Vizuara lecture 11 covers the KV-cache math.
 - [ ] **Build:** a JSONL log in llm.py: model, tokens in/out, time to first token (TTFT), tokens/sec and cost. Use the gen_ai.* names for the log fields.
 - [ ] **Post:** "Every LLM call has four numbers: TTFT, tokens/sec, tokens, cost."
 

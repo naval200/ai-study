@@ -1,16 +1,15 @@
 ---
 day: 6
-date: 2026-11-27
+date: 2026-12-09
 week: 1
 title: Build the GPT
 type: core
 hours: 0
 ---
 
-# Day 6 · Fri 27 Nov — Build the GPT
+# Day 6 · Wed 9 Dec — Build the GPT
 
 ## Plan
-- [ ] **Learn:** Raschka ch. 4, Implementing a GPT Model from Scratch.
 - [ ] **Build:** a full GPT (embeddings, blocks, LayerNorm, residuals).
 - [ ] **Build:** train it on Tiny Shakespeare on MPS. Hold out 10% and print the validation loss.
 - [ ] **Rust:** rustlings 86–90.
@@ -25,3 +24,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Note 2026-12-07: Raschka ch. 4 moved to Day 5. Use the Learn block for the GPT build.

@@ -1,21 +1,25 @@
 ---
 day: 4
-date: 2026-11-25
+date: 2026-12-07
 week: 1
-title: Attention (1 of 2)
+title: Attention build (Days 4 and 5 merged)
 type: core
 hours: 0
 ---
 
-# Day 4 · Wed 25 Nov — Attention (1 of 2)
+# Day 4 · Mon 7 Dec — Attention build (Days 4 and 5 merged)
 
 ## Plan
 - [x] **Learn:** Jay Alammar, The Illustrated Transformer.
 - [x] **Learn:** Raschka ch. 3, Coding Attention Mechanisms.
+- [ ] **Check:** attention shapes, 5 minutes, before any code (Q, K, V, scores, weights, output; per head).
 - [ ] **Build:** scaled dot-product attention with a causal mask, with shape asserts in a test file.
+- [ ] **Build:** multi-head attention, with shape asserts in the test file. (moved from Day 5)
 - [ ] **Rust:** rustlings 81–85.
 
 ## Done when
+- [ ] the causal-mask test passes: no weight above the diagonal, and each row sums to 1.
+- [ ] your multi-head attention matches torch.nn.functional.scaled_dot_product_attention within 1e-5.
 
 ## Log
 - **Done:**
@@ -23,6 +27,8 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Note 2026-12-07: Replan. Day 4 and Day 5 Builds are merged here. The Learn for both days is covered by Vizuara, The Attention Family lectures 1–11 (see `articles/2026-12-07-vizuara-attention-family.md`). Lectures 7–8 give the PyTorch code shape. Write it yourself; do not copy it.
 
 Note 2026-10-26: The learner read the article on 23 Oct. The review on 26 Oct gave a fragile result: the first answer repeated the vocab-size mistake, then the learner corrected it to seq_len × seq_len and described the -inf upper-triangle mask. The Learn item is ticked. The concept stays on the review ladder.
 

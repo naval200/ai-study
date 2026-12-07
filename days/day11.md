@@ -1,13 +1,13 @@
 ---
 day: 11
-date: 2026-12-02
+date: 2026-12-14
 week: 1
 title: Tokenizers
 type: core
 hours: 0
 ---
 
-# Day 11 · Wed 2 Dec — Tokenizers
+# Day 11 · Mon 14 Dec — Tokenizers
 
 ## Plan
 - [ ] **Learn:** Karpathy, Let's build the GPT Tokenizer (2h13m, at 1.5×).

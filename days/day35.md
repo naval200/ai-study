@@ -1,13 +1,13 @@
 ---
 day: 35
-date: 2026-12-26
+date: 2027-01-07
 week: 3
 title: Week 3 write-up (light day)
 type: light
 hours: 0
 ---
 
-# Day 35 · Sat 26 Dec — Week 3 write-up (light day)
+# Day 35 · Thu 7 Jan — Week 3 write-up (light day)
 
 ## Plan
 - [ ] **Write:** blog post #3, "BM25 vs dense vs hybrid on FiQA: what actually helped".

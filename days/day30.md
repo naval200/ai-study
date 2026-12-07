@@ -1,13 +1,13 @@
 ---
 day: 30
-date: 2026-12-21
+date: 2027-01-02
 week: 3
 title: Error analysis (1 of 2)
 type: core
 hours: 0
 ---
 
-# Day 30 · Mon 21 Dec — Error analysis (1 of 2)
+# Day 30 · Sat 2 Jan — Error analysis (1 of 2)
 
 ## Plan
 - [ ] **Learn:** Hamel Husain, Your AI Product Needs Evals (the error-analysis parts).
