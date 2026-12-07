@@ -11,7 +11,7 @@ for_day: 4
 
 ## Why I read it
 
-A deviation from the plan in the week of 30 Nov. I watched lectures 1–11 in depth. They cover the Learn for Days 4, 5, 10 and 13, and part of Day 16. They do not replace any Build.
+A deviation from the plan in the week of 30 Nov. Lectures 1–9 done in depth by 7 Dec. Lectures 10 (RoPE, ALiBi, long context) and 11 (KV cache) in progress on 7 Dec, in today's free Learn block. They cover the Learn for Days 4, 5, 10 and 13, and part of Day 16. They do not replace any Build.
 
 ## Lectures
 
