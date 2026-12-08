@@ -56,7 +56,7 @@ Replan 2026-10-07: from Day 3, each pair of old days became three days (about 2/
 - **Rust:** rustlings 81–85.
 
 ### Day 5 · Tue 8 Dec — GPT (start)
-- **Learn:** Karpathy, Let's build GPT (1h56m).
+- **Learn:** Raj Dandekar (Vizuara), Build a Small Language Model (SLM) From Scratch (https://www.youtube.com/watch?v=pOFcwcwtv3k).
 - **Learn:** Raschka ch. 4, Implementing a GPT Model from Scratch.
 - **Rust:** Comprehensive Rust Day 2 morning.
 - **Post:** "Q, K, V explained with a library-search analogy."
@@ -64,6 +64,7 @@ Replan 2026-10-07: from Day 3, each pair of old days became three days (about 2/
 
 ### Day 6 · Wed 9 Dec — Build the GPT
 - **Build:** a full GPT (embeddings, blocks, LayerNorm, residuals).
+- **Check:** compare it with the Day 5 SLM video's Colab notebook. Write yours first, then diff.
 - **Build:** train it on Tiny Shakespeare on MPS. Hold out 10% and print the validation loss.
 - **Rust:** rustlings 86–90.
 - **Post:** "I trained a GPT on my MacBook. Here's what it wrote."

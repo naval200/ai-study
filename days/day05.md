@@ -11,7 +11,7 @@ hours: 0
 
 ## Plan
 - [-] **Learn:** Paper: Attention Is All You Need, section 3 only.
-- [ ] **Learn:** Karpathy, Let's build GPT (1h56m).
+- [ ] **Learn:** Raj Dandekar (Vizuara), Build a Small Language Model (SLM) From Scratch — https://www.youtube.com/watch?v=pOFcwcwtv3k (replaces Karpathy, Let's build GPT)
 - [ ] **Learn:** Raschka ch. 4, Implementing a GPT Model from Scratch. (moved from Day 6)
 - [ ] **Rust:** Comprehensive Rust Day 2 morning.
 - [ ] **Post:** "Q, K, V explained with a library-search analogy."
@@ -27,3 +27,5 @@ hours: 0
 ## Notes
 
 Note 2026-12-07: AIAYN section 3 dropped: Vizuara, The Attention Family lectures 4, 6 and 8 cover it. The multi-head Build moved to Day 4. Raschka ch. 4 moved here from Day 6, so Day 6 has the full time for the GPT build.
+
+Note 2026-12-08: Karpathy, Let's build GPT replaced by the Vizuara SLM-from-scratch video. It covers the whole pipeline (dataset → tokenize → input-target pairs → architecture → pre-training → inference), and has a Colab notebook used as the Day 6 reference.

@@ -11,6 +11,7 @@ hours: 0
 
 ## Plan
 - [ ] **Build:** a full GPT (embeddings, blocks, LayerNorm, residuals).
+- [ ] **Check:** compare your GPT with the Colab notebook from the Day 5 SLM video (link in its YouTube description). Write yours first, then diff.
 - [ ] **Build:** train it on Tiny Shakespeare on MPS. Hold out 10% and print the validation loss.
 - [ ] **Rust:** rustlings 86–90.
 - [ ] **Post:** "I trained a GPT on my MacBook. Here's what it wrote."

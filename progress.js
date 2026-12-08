@@ -6,9 +6,9 @@ window.STUDY_PROGRESS = {
  "end": "2027-01-19",
  "dayNum": 5,
  "totalDays": 47,
- "pace": "🔴 Behind — 12 item(s) owed across 4 day(s)",
+ "pace": "🔴 Behind — 7 item(s) owed across 4 day(s)",
  "paceKind": "behind",
- "streak": 0,
+ "streak": 5,
  "missedRun": 0,
  "extensions": {
   "times": 0,
@@ -16,8 +16,8 @@ window.STUDY_PROGRESS = {
   "list": []
  },
  "overall": {
-  "done": 21,
-  "total": 209
+  "done": 26,
+  "total": 210
  },
  "exit": {
   "done": 0,
@@ -131,7 +131,7 @@ window.STUDY_PROGRESS = {
  "weekStats": {
   "1": {
    "posts": 0,
-   "commits": 41
+   "commits": 42
   },
   "2": {
    "posts": 0,
@@ -459,9 +459,9 @@ window.STUDY_PROGRESS = {
    "status": "partial",
    "file": "days/day04.md",
    "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
+    "done": "Shape check before code. Scaled dot-product attention with a causal mask and multi-head attention, both with shape asserts. The causal-mask test passes. Multi-head output matches F.scaled_dot_product_attention within 1e-5.",
+    "blocked": "Nothing. Rustlings 81–85 is still open.",
+    "next": "Day 5: watch the SLM-from-scratch video (Vizuara)."
    },
    "items": [
     {
@@ -482,21 +482,21 @@ window.STUDY_PROGRESS = {
      "text": "**Check:** attention shapes, 5 minutes, before any code (Q, K, V, scores, weights, output; per head).",
      "label": "Check",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": false
     },
     {
      "text": "**Build:** scaled dot-product attention with a causal mask, with shape asserts in a test file.",
      "label": "Build",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": false
     },
     {
      "text": "**Build:** multi-head attention, with shape asserts in the test file. (moved from Day 5)",
      "label": "Build",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": false
     },
     {
@@ -510,14 +510,14 @@ window.STUDY_PROGRESS = {
      "text": "the causal-mask test passes: no weight above the diagonal, and each row sums to 1.",
      "label": "Done when",
      "section": "Done when",
-     "state": "todo",
+     "state": "done",
      "optional": false
     },
     {
      "text": "your multi-head attention matches torch.nn.functional.scaled_dot_product_attention within 1e-5.",
      "label": "Done when",
      "section": "Done when",
-     "state": "todo",
+     "state": "done",
      "optional": false
     }
    ]
@@ -548,7 +548,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Learn:** Karpathy, Let's build GPT (1h56m).",
+     "text": "**Learn:** Raj Dandekar (Vizuara), Build a Small Language Model (SLM) From Scratch — https://www.youtube.com/watch?v=pOFcwcwtv3k (replaces Karpathy, Let's build GPT)",
      "label": "Learn",
      "section": "Plan",
      "state": "todo",
@@ -605,6 +605,13 @@ window.STUDY_PROGRESS = {
     {
      "text": "**Build:** a full GPT (embeddings, blocks, LayerNorm, residuals).",
      "label": "Build",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Check:** compare your GPT with the Colab notebook from the Day 5 SLM video (link in its YouTube description). Write yours first, then diff.",
+     "label": "Check",
      "section": "Plan",
      "state": "todo",
      "optional": false

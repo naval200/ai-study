@@ -12,19 +12,19 @@ hours: 0
 ## Plan
 - [x] **Learn:** Jay Alammar, The Illustrated Transformer.
 - [x] **Learn:** Raschka ch. 3, Coding Attention Mechanisms.
-- [ ] **Check:** attention shapes, 5 minutes, before any code (Q, K, V, scores, weights, output; per head).
-- [ ] **Build:** scaled dot-product attention with a causal mask, with shape asserts in a test file.
-- [ ] **Build:** multi-head attention, with shape asserts in the test file. (moved from Day 5)
+- [x] **Check:** attention shapes, 5 minutes, before any code (Q, K, V, scores, weights, output; per head).
+- [x] **Build:** scaled dot-product attention with a causal mask, with shape asserts in a test file.
+- [x] **Build:** multi-head attention, with shape asserts in the test file. (moved from Day 5)
 - [ ] **Rust:** rustlings 81–85.
 
 ## Done when
-- [ ] the causal-mask test passes: no weight above the diagonal, and each row sums to 1.
-- [ ] your multi-head attention matches torch.nn.functional.scaled_dot_product_attention within 1e-5.
+- [x] the causal-mask test passes: no weight above the diagonal, and each row sums to 1.
+- [x] your multi-head attention matches torch.nn.functional.scaled_dot_product_attention within 1e-5.
 
 ## Log
-- **Done:**
-- **Blocked:**
-- **Tomorrow's first task:**
+- **Done:** Shape check before code. Scaled dot-product attention with a causal mask and multi-head attention, both with shape asserts. The causal-mask test passes. Multi-head output matches F.scaled_dot_product_attention within 1e-5.
+- **Blocked:** Nothing. Rustlings 81–85 is still open.
+- **Tomorrow's first task:** Day 5: watch the SLM-from-scratch video (Vizuara).
 
 ## Notes
 

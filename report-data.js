@@ -165,12 +165,12 @@ window.STUDY_REPORT = {
    "state": "current",
    "days": 12,
    "daysDone": 1,
-   "daysLogged": 3,
-   "items": 56,
-   "itemsDone": 12,
+   "daysLogged": 4,
+   "items": 57,
+   "itemsDone": 17,
    "hours": null,
    "posts": 0,
-   "commits": 41,
+   "commits": 42,
    "review": null
   },
   {
