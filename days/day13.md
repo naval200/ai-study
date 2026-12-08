@@ -1,13 +1,13 @@
 ---
 day: 13
-date: 2026-12-16
+date: 2026-12-17
 week: 2
 title: Calling models (2 of 2) · Local inference (start)
 type: core
 hours: 0
 ---
 
-# Day 13 · Wed 16 Dec — Calling models (2 of 2) · Local inference (start)
+# Day 13 · Thu 17 Dec — Calling models (2 of 2) · Local inference (start)
 
 ## Plan
 - [ ] **Learn:** kipply, Transformer Inference Arithmetic, memory-bandwidth section only (20-minute skim). Vizuara lecture 11 covers the KV-cache math.

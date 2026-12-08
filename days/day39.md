@@ -1,13 +1,13 @@
 ---
 day: 39
-date: 2027-01-11
+date: 2027-01-12
 week: 4
 title: The product UI
 type: core
 hours: 0
 ---
 
-# Day 39 · Mon 11 Jan — The product UI
+# Day 39 · Tue 12 Jan — The product UI
 
 ## Plan
 - [ ] **Build:** a Next.js front end: question box, streamed answer, clickable citations that open the source post.

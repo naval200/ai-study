@@ -1,13 +1,13 @@
 ---
 day: 21
-date: 2026-12-24
+date: 2026-12-25
 week: 2
 title: Catch-up (light day)
 type: light
 hours: 0
 ---
 
-# Day 21 · Thu 24 Dec — Catch-up (light day)
+# Day 21 · Fri 25 Dec — Catch-up (light day)
 
 ## Plan
 - [ ] **Catch-up (if behind):** the dashboard catch-up queue, Builds first.

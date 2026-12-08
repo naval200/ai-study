@@ -1,13 +1,13 @@
 ---
 day: 41
-date: 2027-01-13
+date: 2027-01-14
 week: 4
 title: Guardrails (2 of 2) · Deploy (start)
 type: core
 hours: 0
 ---
 
-# Day 41 · Wed 13 Jan — Guardrails (2 of 2) · Deploy (start)
+# Day 41 · Thu 14 Jan — Guardrails (2 of 2) · Deploy (start)
 
 ## Plan
 - [ ] **Build:** in Python: max-token caps and a "no good source found" reply when the top retrieval score is low.

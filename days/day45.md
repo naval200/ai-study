@@ -1,13 +1,13 @@
 ---
 day: 45
-date: 2027-01-17
+date: 2027-01-18
 week: 4
 title: Portfolio and profile (1 of 2)
 type: core
 hours: 0
 ---
 
-# Day 45 · Sun 17 Jan — Portfolio and profile (1 of 2)
+# Day 45 · Mon 18 Jan — Portfolio and profile (1 of 2)
 
 ## Plan
 - [ ] **Build:** personal site with /projects (4 entries) and /blog (4 posts).

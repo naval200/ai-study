@@ -1,13 +1,13 @@
 ---
 day: 28
-date: 2026-12-31
+date: 2027-01-01
 week: 2
 title: Week 2 write-up (light day)
 type: light
 hours: 0
 ---
 
-# Day 28 · Thu 31 Dec — Week 2 write-up (light day)
+# Day 28 · Fri 1 Jan — Week 2 write-up (light day)
 
 ## Plan
 - [ ] **Write:** blog post #2, "LLM inference on an M1 vs a rented GPU: real numbers".

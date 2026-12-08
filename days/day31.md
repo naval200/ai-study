@@ -1,13 +1,13 @@
 ---
 day: 31
-date: 2027-01-03
+date: 2027-01-04
 week: 3
 title: Error analysis (2 of 2) · Answers (start)
 type: core
 hours: 0
 ---
 
-# Day 31 · Sun 3 Jan — Error analysis (2 of 2) · Answers (start)
+# Day 31 · Mon 4 Jan — Error analysis (2 of 2) · Answers (start)
 
 ## Plan
 - [ ] **Learn:** LLM Engineer's Handbook ch. 9, RAG Inference Pipeline.

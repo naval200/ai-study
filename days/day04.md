@@ -5,6 +5,7 @@ week: 1
 title: Attention build (Days 4 and 5 merged)
 type: core
 hours: 0
+extended: 1
 ---
 
 # Day 4 · Mon 7 Dec — Attention build (Days 4 and 5 merged)

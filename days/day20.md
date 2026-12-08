@@ -1,13 +1,13 @@
 ---
 day: 20
-date: 2026-12-23
+date: 2026-12-24
 week: 2
 title: Mini SLM router (1 of 2)
 type: core
 hours: 0
 ---
 
-# Day 20 · Wed 23 Dec — Mini SLM router (1 of 2)
+# Day 20 · Thu 24 Dec — Mini SLM router (1 of 2)
 
 ## Plan
 - [ ] **Learn:** RouteLLM paper, sections 1–3.

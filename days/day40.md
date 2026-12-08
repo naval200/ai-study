@@ -1,13 +1,13 @@
 ---
 day: 40
-date: 2027-01-12
+date: 2027-01-13
 week: 4
 title: Eval page and guardrails (1 of 2)
 type: core
 hours: 0
 ---
 
-# Day 40 · Tue 12 Jan — Eval page and guardrails (1 of 2)
+# Day 40 · Wed 13 Jan — Eval page and guardrails (1 of 2)
 
 ## Plan
 - [ ] **Learn:** LLM Engineer's Handbook ch. 10 (second half).

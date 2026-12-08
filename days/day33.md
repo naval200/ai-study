@@ -1,13 +1,13 @@
 ---
 day: 33
-date: 2027-01-05
+date: 2027-01-06
 week: 4
 title: Cross-encoder reranking (1 of 2)
 type: core
 hours: 0
 ---
 
-# Day 33 · Tue 5 Jan — Cross-encoder reranking (1 of 2)
+# Day 33 · Wed 6 Jan — Cross-encoder reranking (1 of 2)
 
 ## Plan
 - [ ] **Learn:** Sentence Transformers cross-encoder usage and Retrieve & Re-Rank.

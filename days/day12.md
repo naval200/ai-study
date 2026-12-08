@@ -1,13 +1,13 @@
 ---
 day: 12
-date: 2026-12-15
+date: 2026-12-16
 week: 2
 title: Calling models like an engineer (1 of 2)
 type: core
 hours: 0
 ---
 
-# Day 12 · Tue 15 Dec — Calling models like an engineer (1 of 2)
+# Day 12 · Wed 16 Dec — Calling models like an engineer (1 of 2)
 
 ## Plan
 - [ ] **Learn:** OpenTelemetry semantic conventions for generative AI (the gen_ai.* span attributes).

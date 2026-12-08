@@ -1,13 +1,13 @@
 ---
 day: 36
-date: 2027-01-08
+date: 2027-01-09
 week: 4
 title: Late interaction (ColBERT)
 type: core
 hours: 0
 ---
 
-# Day 36 · Fri 8 Jan — Late interaction (ColBERT)
+# Day 36 · Sat 9 Jan — Late interaction (ColBERT)
 
 ## Plan
 - [ ] **Learn:** Qdrant tutorials: Multivectors and Late Interaction, and Hybrid Search with Reranking.

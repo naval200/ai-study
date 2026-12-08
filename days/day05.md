@@ -1,13 +1,13 @@
 ---
 day: 5
-date: 2026-12-08
+date: 2026-12-09
 week: 1
 title: GPT (start)
 type: core
 hours: 0
 ---
 
-# Day 5 · Tue 8 Dec — GPT (start)
+# Day 5 · Wed 9 Dec — GPT (start)
 
 ## Plan
 - [-] **Learn:** Paper: Attention Is All You Need, section 3 only.

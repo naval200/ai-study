@@ -4,10 +4,11 @@
 
 ## Where you are
 
-- **Day 5 of 47** · Tue 2026-12-08 · Week 1: GPT (start)
+- **Day 4 of 47** · Tue 2026-12-08 · Week 1: Attention build (Days 4 and 5 merged) (extended +1, until 2026-12-08)
 - **Overall:** ██░░░░░░░░░░░░░░░░░░ 12% (26/210 required items)
-- **Pace:** 🔴 **Behind** — 7 item(s) owed across 4 day(s)
+- **Pace:** 🔴 **Behind** — 6 item(s) owed across 3 day(s)
 - **Streak:** 5 day(s) logged in a row
+- **Extensions:** 1 taken · 1 extra day(s) (Day 4 +1)
 - **Exit test:** 0/9 (pass ≥ 7)
 - **Online:** https://naval200.github.io/ai-study/
 
@@ -26,16 +27,18 @@
 
 ## Today
 
-**GPT (start)** — `days/day05.md`
+**Attention build (Days 4 and 5 merged)** — `days/day04.md`
 
-Start with (from Day 4's log): _Day 5: watch the SLM-from-scratch video (Vizuara)._
+Start with (from Day 3's log): _Run the self-attention review. Then start Day 4 Build: scaled dot-product attention with a causal mask. Print `scores.shape`._
 
-- [-] **Learn:** Paper: Attention Is All You Need, section 3 only.
-- [ ] **Learn:** Raj Dandekar (Vizuara), Build a Small Language Model (SLM) From Scratch — https://www.youtube.com/watch?v=pOFcwcwtv3k (replaces Karpathy, Let's build GPT)
-- [ ] **Learn:** Raschka ch. 4, Implementing a GPT Model from Scratch. (moved from Day 6)
-- [ ] **Rust:** Comprehensive Rust Day 2 morning.
-- [ ] **Post:** "Q, K, V explained with a library-search analogy."
-- [ ] you can draw the GPT block from memory (embeddings → N × [LayerNorm, attention, residual, LayerNorm, MLP, residual] → logits) and give the tensor shape at each arrow.
+- [x] **Learn:** Jay Alammar, The Illustrated Transformer.
+- [x] **Learn:** Raschka ch. 3, Coding Attention Mechanisms.
+- [x] **Check:** attention shapes, 5 minutes, before any code (Q, K, V, scores, weights, output; per head).
+- [x] **Build:** scaled dot-product attention with a causal mask, with shape asserts in a test file.
+- [x] **Build:** multi-head attention, with shape asserts in the test file. (moved from Day 5)
+- [ ] **Rust:** rustlings 81–85.
+- [x] the causal-mask test passes: no weight above the diagonal, and each row sums to 1.
+- [x] your multi-head attention matches torch.nn.functional.scaled_dot_product_attention within 1e-5.
 
 ## Catch-up queue (goes to Sunday)
 
@@ -45,13 +48,12 @@ Start with (from Day 4's log): _Day 5: watch the SLM-from-scratch video (Vizuara
 - Day 2 · **Post:** "An LLM is a next-token probability table. Here's the smallest one."
 - Day 2 · your bigram model samples name-like strings, and you can explain why cross-entropy is the loss.
 - Day 3 · **Rust:** Comprehensive Rust Day 1 afternoon.
-- Day 4 · **Rust:** rustlings 81–85.
 
 ## Weekly scorecard
 
 | Week | Days done | Logged | Items | Hours (target 30-35) | Posts | Commits |
 |---|---|---|---|---|---|---|
-| 1 | 1/12 | 4 | 22/57 | 0 | 0 | 42 |
+| 1 | 1/12 | 4 | 22/57 | 0 | 0 | 43 |
 | 2 | 0/11 | 0 | 0/47 | 0 | 0 | – |
 | 3 | 0/10 | 0 | 0/45 | 0 | 0 | – |
 | 4 | 0/14 | 0 | 0/54 | 0 | 0 | – |
@@ -61,7 +63,7 @@ Start with (from Day 4's log): _Day 5: watch the SLM-from-scratch video (Vizuara
 ✅ done · 🟡 partial · ❌ missed · 👉 today · · upcoming · +N extended
 
 - **Setup:** 🟡 0
-- **Week 1:** ✅ 1  🟡 2  🟡 3  🟡 4  👉 5  · 6  · 7  · 8  · 9  · 10  · 11  · 14
+- **Week 1:** ✅ 1  🟡 2  🟡 3  👉 4 +1  · 5  · 6  · 7  · 8  · 9  · 10  · 11  · 14
 - **Week 2:** · 12  · 13  · 15  · 16  · 17  · 18  · 19  · 20  · 21  · 22  · 28
 - **Week 3:** · 23  · 24  · 25  · 26  · 27  · 29  · 30  · 31  · 32  · 35
 - **Week 4:** · 33  · 34  · 36  · 37  · 38  · 39  · 40  · 41  · 42  · 43  · 44  · 45  · 46  · 47
@@ -100,7 +102,7 @@ Start with (from Day 4's log): _Day 5: watch the SLM-from-scratch video (Vizuara
 
 ## Plan changes
 
-- 13 change(s) logged · last: 2026-12-08 — Day 5 Learn: Karpathy, Let's build GPT replaced by Vizuara (Raj Dandekar), Build a Small Language Model From Scratch. Day 6 gets a check against that video's Colab notebook
+- 14 change(s) logged · last: 2026-12-08 — Day 4 +1 day(s); later days move 1 day(s). Day 4 now runs 7–8 Dec. Day 5 = Wed 9 Dec; Day 47 = Wed 20 Jan 2027. Roadmap dates +1 day. STUDY.md `end` is now 2027-01-20
 - 4 proposal(s) waiting for the next review
 
 ## Collected

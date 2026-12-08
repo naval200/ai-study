@@ -1,13 +1,13 @@
 ---
 day: 34
-date: 2027-01-06
+date: 2027-01-07
 week: 4
 title: Reranking (2 of 2) · ColBERT (start)
 type: core
 hours: 0
 ---
 
-# Day 34 · Wed 6 Jan — Reranking (2 of 2) · ColBERT (start)
+# Day 34 · Thu 7 Jan — Reranking (2 of 2) · ColBERT (start)
 
 ## Plan
 - [ ] **Learn:** ColBERT paper, sections 1–3.

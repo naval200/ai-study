@@ -1,13 +1,13 @@
 ---
 day: 24
-date: 2026-12-27
+date: 2026-12-28
 week: 3
 title: Lexical search (2 of 2) · Dense (start)
 type: core
 hours: 0
 ---
 
-# Day 24 · Sun 27 Dec — Lexical search (2 of 2) · Dense (start)
+# Day 24 · Mon 28 Dec — Lexical search (2 of 2) · Dense (start)
 
 ## Plan
 - [ ] **Learn:** Sentence Transformers docs on semantic search and bi-encoders. Browse the MTEB leaderboard to pick models.
