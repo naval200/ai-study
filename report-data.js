@@ -1,5 +1,5 @@
 window.STUDY_REPORT = {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "posts": 0,
  "concepts": [
   {
@@ -96,7 +96,7 @@ window.STUDY_REPORT = {
    "next": "2026-12-07",
    "misses": [],
    "group": "untested",
-   "overdue": false
+   "overdue": true
   },
   {
    "slug": "rope-positional-encoding",
@@ -120,7 +120,7 @@ window.STUDY_REPORT = {
    "next": "2026-12-07",
    "misses": [],
    "group": "untested",
-   "overdue": false
+   "overdue": true
   },
   {
    "slug": "self-attention-and-causal-mask",
@@ -170,7 +170,7 @@ window.STUDY_REPORT = {
    "itemsDone": 12,
    "hours": null,
    "posts": 0,
-   "commits": 40,
+   "commits": 41,
    "review": null
   },
   {

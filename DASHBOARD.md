@@ -1,13 +1,13 @@
 # Dashboard — AI Study Plan — Days 1–47
 
-> Generated 2026-12-07 by study-coach. Don't edit by hand — run `/study-coach status`.
+> Generated 2026-12-08 by study-coach. Don't edit by hand — run `/study-coach status`.
 
 ## Where you are
 
-- **Day 4 of 47** · Mon 2026-12-07 · Week 1: Attention build (Days 4 and 5 merged)
+- **Day 5 of 47** · Tue 2026-12-08 · Week 1: GPT (start)
 - **Overall:** ██░░░░░░░░░░░░░░░░░░ 10% (21/209 required items)
-- **Pace:** 🔴 **Behind** — 6 item(s) owed across 3 day(s)
-- **Streak:** 4 day(s) logged in a row
+- **Pace:** 🔴 **Behind** — 12 item(s) owed across 4 day(s)
+- **Streak:** 0 day(s) logged in a row
 - **Exit test:** 0/9 (pass ≥ 7)
 - **Online:** https://naval200.github.io/ai-study/
 
@@ -26,18 +26,16 @@
 
 ## Today
 
-**Attention build (Days 4 and 5 merged)** — `days/day04.md`
+**GPT (start)** — `days/day05.md`
 
 Start with (from Day 3's log): _Run the self-attention review. Then start Day 4 Build: scaled dot-product attention with a causal mask. Print `scores.shape`._
 
-- [x] **Learn:** Jay Alammar, The Illustrated Transformer.
-- [x] **Learn:** Raschka ch. 3, Coding Attention Mechanisms.
-- [ ] **Check:** attention shapes, 5 minutes, before any code (Q, K, V, scores, weights, output; per head).
-- [ ] **Build:** scaled dot-product attention with a causal mask, with shape asserts in a test file.
-- [ ] **Build:** multi-head attention, with shape asserts in the test file. (moved from Day 5)
-- [ ] **Rust:** rustlings 81–85.
-- [ ] the causal-mask test passes: no weight above the diagonal, and each row sums to 1.
-- [ ] your multi-head attention matches torch.nn.functional.scaled_dot_product_attention within 1e-5.
+- [-] **Learn:** Paper: Attention Is All You Need, section 3 only.
+- [ ] **Learn:** Karpathy, Let's build GPT (1h56m).
+- [ ] **Learn:** Raschka ch. 4, Implementing a GPT Model from Scratch. (moved from Day 6)
+- [ ] **Rust:** Comprehensive Rust Day 2 morning.
+- [ ] **Post:** "Q, K, V explained with a library-search analogy."
+- [ ] you can draw the GPT block from memory (embeddings → N × [LayerNorm, attention, residual, LayerNorm, MLP, residual] → logits) and give the tensor shape at each arrow.
 
 ## Catch-up queue (goes to Sunday)
 
@@ -47,12 +45,18 @@ Start with (from Day 3's log): _Run the self-attention review. Then start Day 4 
 - Day 2 · **Post:** "An LLM is a next-token probability table. Here's the smallest one."
 - Day 2 · your bigram model samples name-like strings, and you can explain why cross-entropy is the loss.
 - Day 3 · **Rust:** Comprehensive Rust Day 1 afternoon.
+- Day 4 · **Check:** attention shapes, 5 minutes, before any code (Q, K, V, scores, weights, output; per head).
+- Day 4 · **Build:** scaled dot-product attention with a causal mask, with shape asserts in a test file.
+- Day 4 · **Build:** multi-head attention, with shape asserts in the test file. (moved from Day 5)
+- Day 4 · **Rust:** rustlings 81–85.
+- Day 4 · the causal-mask test passes: no weight above the diagonal, and each row sums to 1.
+- Day 4 · your multi-head attention matches torch.nn.functional.scaled_dot_product_attention within 1e-5.
 
 ## Weekly scorecard
 
 | Week | Days done | Logged | Items | Hours (target 30-35) | Posts | Commits |
 |---|---|---|---|---|---|---|
-| 1 | 1/12 | 3 | 17/56 | 0 | 0 | 40 |
+| 1 | 1/12 | 3 | 17/56 | 0 | 0 | 41 |
 | 2 | 0/11 | 0 | 0/47 | 0 | 0 | – |
 | 3 | 0/10 | 0 | 0/45 | 0 | 0 | – |
 | 4 | 0/14 | 0 | 0/54 | 0 | 0 | – |
@@ -62,7 +66,7 @@ Start with (from Day 3's log): _Run the self-attention review. Then start Day 4 
 ✅ done · 🟡 partial · ❌ missed · 👉 today · · upcoming · +N extended
 
 - **Setup:** 🟡 0
-- **Week 1:** ✅ 1  🟡 2  🟡 3  👉 4  · 5  · 6  · 7  · 8  · 9  · 10  · 11  · 14
+- **Week 1:** ✅ 1  🟡 2  🟡 3  🟡 4  👉 5  · 6  · 7  · 8  · 9  · 10  · 11  · 14
 - **Week 2:** · 12  · 13  · 15  · 16  · 17  · 18  · 19  · 20  · 21  · 22  · 28
 - **Week 3:** · 23  · 24  · 25  · 26  · 27  · 29  · 30  · 31  · 32  · 35
 - **Week 4:** · 33  · 34  · 36  · 37  · 38  · 39  · 40  · 41  · 42  · 43  · 44  · 45  · 46  · 47
@@ -106,4 +110,4 @@ Start with (from Day 3's log): _Run the self-attention review. Then start Day 4 
 
 ## Collected
 
-- Ideas in inbox: 0 · Parking lot: 14 · Articles/papers noted: 2 · Concepts checked: 11 · Misses logged: 3
+- Ideas in inbox: 0 · Parking lot: 20 · Articles/papers noted: 2 · Concepts checked: 11 · Misses logged: 3

@@ -1,14 +1,14 @@
 window.STUDY_PROGRESS = {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "timezone": "Asia/Kolkata",
  "curriculum": "AI Study Plan — Days 1–47",
  "start": "2026-12-04",
  "end": "2027-01-19",
- "dayNum": 4,
+ "dayNum": 5,
  "totalDays": 47,
- "pace": "🔴 Behind — 6 item(s) owed across 3 day(s)",
+ "pace": "🔴 Behind — 12 item(s) owed across 4 day(s)",
  "paceKind": "behind",
- "streak": 4,
+ "streak": 0,
  "missedRun": 0,
  "extensions": {
   "times": 0,
@@ -131,7 +131,7 @@ window.STUDY_PROGRESS = {
  "weekStats": {
   "1": {
    "posts": 0,
-   "commits": 40
+   "commits": 41
   },
   "2": {
    "posts": 0,
@@ -456,7 +456,7 @@ window.STUDY_PROGRESS = {
    "title": "Attention build (Days 4 and 5 merged)",
    "type": "core",
    "hours": 0,
-   "status": "today",
+   "status": "partial",
    "file": "days/day04.md",
    "log": {
     "done": "",
@@ -532,7 +532,7 @@ window.STUDY_PROGRESS = {
    "title": "GPT (start)",
    "type": "core",
    "hours": 0,
-   "status": "upcoming",
+   "status": "today",
    "file": "days/day05.md",
    "log": {
     "done": "",
