@@ -1,13 +1,13 @@
 ---
 day: 26
-date: 2026-12-30
+date: 2027-01-12
 week: 3
 title: Qdrant (1 of 2)
 type: core
 hours: 0
 ---
 
-# Day 26 · Wed 30 Dec — Qdrant (1 of 2)
+# Day 26 · Tue 12 Jan — Qdrant (1 of 2)
 
 ## Plan
 - [ ] **Learn:** Qdrant Hybrid Queries docs.

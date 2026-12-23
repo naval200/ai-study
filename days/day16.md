@@ -1,13 +1,13 @@
 ---
 day: 16
-date: 2026-12-20
+date: 2027-01-02
 week: 2
 title: Serving theory and the first GPU
 type: core
 hours: 0
 ---
 
-# Day 16 · Sun 20 Dec — Serving theory and the first GPU
+# Day 16 · Sat 2 Jan — Serving theory and the first GPU
 
 ## Plan
 - [ ] **Learn:** PagedAttention / vLLM paper, sections 1–4.

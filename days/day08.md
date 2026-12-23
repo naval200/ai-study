@@ -1,13 +1,13 @@
 ---
 day: 8
-date: 2026-12-12
+date: 2026-12-25
 week: 1
 title: Pretraining (1 of 2)
 type: core
 hours: 0
 ---
 
-# Day 8 · Sat 12 Dec — Pretraining (1 of 2)
+# Day 8 · Fri 25 Dec — Pretraining (1 of 2)
 
 ## Plan
 - [ ] **Learn:** Raschka ch. 5, Pretraining on Unlabeled Data (loss curves, temperature, top-k).

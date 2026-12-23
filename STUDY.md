@@ -1,8 +1,8 @@
 ---
 curriculum: AI Study Plan — Days 1–47
 plan: curriculum/plan.md
-start: 2026-12-04
-end: 2027-01-20
+start: 2026-12-18
+end: 2027-02-02
 days: 47
 timezone: Asia/Kolkata
 hours_target_per_week: 30-35

@@ -1,13 +1,13 @@
 ---
 day: 17
-date: 2026-12-21
+date: 2027-01-03
 week: 2
 title: Benchmark day (1 of 2)
 type: core
 hours: 0
 ---
 
-# Day 17 · Mon 21 Dec — Benchmark day (1 of 2)
+# Day 17 · Sun 3 Jan — Benchmark day (1 of 2)
 
 ## Plan
 - [ ] **Learn:** vLLM Benchmark CLI docs.

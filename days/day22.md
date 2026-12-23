@@ -1,13 +1,13 @@
 ---
 day: 22
-date: 2026-12-26
+date: 2027-01-08
 week: 2
 title: Mini SLM router (2 of 2)
 type: core
 hours: 0
 ---
 
-# Day 22 · Sat 26 Dec — Mini SLM router (2 of 2)
+# Day 22 · Fri 8 Jan — Mini SLM router (2 of 2)
 
 ## Plan
 - [ ] **Build:** score the answers with an LLM judge.

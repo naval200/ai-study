@@ -1,13 +1,13 @@
 ---
 day: 29
-date: 2027-01-02
+date: 2027-01-15
 week: 3
 title: Fusion
 type: core
 hours: 0
 ---
 
-# Day 29 · Sat 2 Jan — Fusion
+# Day 29 · Fri 15 Jan — Fusion
 
 ## Plan
 - [ ] **Build:** hybrid search using Qdrant's prefetch + RRF.

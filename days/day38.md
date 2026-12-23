@@ -1,13 +1,13 @@
 ---
 day: 38
-date: 2027-01-11
+date: 2027-01-24
 week: 4
 title: Evaluating answers (2 of 2) · UI (start)
 type: core
 hours: 0
 ---
 
-# Day 38 · Mon 11 Jan — Evaluating answers (2 of 2) · UI (start)
+# Day 38 · Sun 24 Jan — Evaluating answers (2 of 2) · UI (start)
 
 ## Plan
 - [ ] **Learn:** LLM Engineer's Handbook ch. 10, Inference Pipeline Deployment (first half).

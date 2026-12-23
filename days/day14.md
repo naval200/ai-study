@@ -1,13 +1,13 @@
 ---
 day: 14
-date: 2026-12-18
+date: 2026-12-31
 week: 1
 title: Week 1 write-up (light day)
 type: light
 hours: 0
 ---
 
-# Day 14 · Fri 18 Dec — Week 1 write-up (light day)
+# Day 14 · Thu 31 Dec — Week 1 write-up (light day)
 
 ## Plan
 - [ ] **Write:** blog post #1, "Building a GPT from scratch on an M1", with the loss curve and the KV-cache numbers.

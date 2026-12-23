@@ -1,13 +1,13 @@
 ---
 day: 9
-date: 2026-12-13
+date: 2026-12-26
 week: 1
 title: Sampling · KV cache (start)
 type: core
 hours: 0
 ---
 
-# Day 9 · Sun 13 Dec — Sampling · KV cache (start)
+# Day 9 · Sat 26 Dec — Sampling · KV cache (start)
 
 ## Plan
 - [ ] **Learn:** Build a Reasoning Model ch. 2, Generating Text with a Pre-trained LLM.

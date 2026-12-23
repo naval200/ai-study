@@ -1,13 +1,13 @@
 ---
 day: 15
-date: 2026-12-19
+date: 2027-01-01
 week: 2
 title: Local inference on the M1
 type: core
 hours: 0
 ---
 
-# Day 15 · Sat 19 Dec — Local inference on the M1
+# Day 15 · Fri 1 Jan — Local inference on the M1
 
 ## Plan
 - [ ] **Learn:** The quantization section of the llama.cpp README.

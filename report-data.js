@@ -1,5 +1,5 @@
 window.STUDY_REPORT = {
- "generated": "2026-12-08",
+ "generated": "2026-12-23",
  "posts": 0,
  "concepts": [
   {
@@ -72,7 +72,7 @@ window.STUDY_REPORT = {
    "next": "2026-12-13",
    "misses": [],
    "group": "untested",
-   "overdue": false
+   "overdue": true
   },
   {
    "slug": "llm-cascade-routing",
@@ -108,7 +108,7 @@ window.STUDY_REPORT = {
    "next": "2026-12-13",
    "misses": [],
    "group": "untested",
-   "overdue": false
+   "overdue": true
   },
   {
    "slug": "scaled-dot-product-scaling",
@@ -159,26 +159,26 @@ window.STUDY_REPORT = {
    "title": "LLM fundamentals",
    "goal": "By Day 14 you have a GPT you wrote yourself, trained on TinyStories on the M1, plus a KV cache and three sampling methods. You've also run Qwen3 from scratch. On the Rust side, rustlings is finished (96/96) and you're through Comprehensive Rust Day 3. Days 12–13 start the Week 2 material.",
    "start": "2026-10-05",
-   "end": "2026-12-18",
+   "end": "2026-12-31",
    "dayFrom": 1,
    "dayTo": 14,
    "state": "current",
    "days": 12,
    "daysDone": 1,
-   "daysLogged": 4,
+   "daysLogged": 5,
    "items": 57,
-   "itemsDone": 17,
+   "itemsDone": 19,
    "hours": null,
    "posts": 0,
-   "commits": 43,
+   "commits": 44,
    "review": null
   },
   {
    "week": 2,
    "title": "Inference economics",
    "goal": "By Day 28 you can say, with your own numbers, what a model costs per million tokens on the M1, on a rented GPU and through an API, and you have a router that picks between them. On the Rust side, you finish Comprehensive Rust (Fundamentals + Concurrency) and publish loadgen, an async load tester.",
-   "start": "2026-12-16",
-   "end": "2027-01-01",
+   "start": "2026-12-29",
+   "end": "2027-01-14",
    "dayFrom": 12,
    "dayTo": 28,
    "state": "upcoming",
@@ -196,8 +196,8 @@ window.STUDY_REPORT = {
    "week": 3,
    "title": "Hybrid retrieval on FiQA",
    "goal": "By Day 35 you have a measured hybrid search engine over FiQA (57,638 finance forum posts, 648 test queries), plus a first /ask endpoint that answers with citations. In Rust, you write a BM25 scorer and a Qdrant ingest tool, and start an axum gateway that will sit in front of the app.",
-   "start": "2026-12-27",
-   "end": "2027-01-08",
+   "start": "2027-01-09",
+   "end": "2027-01-21",
    "dayFrom": 23,
    "dayTo": 35,
    "state": "upcoming",
@@ -215,8 +215,8 @@ window.STUDY_REPORT = {
    "week": 4,
    "title": "Reranking, evals, ship Portfolio #1",
    "goal": "By Day 47, \"Ask FiQA\" is live at a public URL: hybrid search, reranking, cited answers, and an eval page showing what each stage bought you. A Rust gateway in front of the app handles caching, rate limits and latency metrics. If the gateway slips, Python does those jobs and the gateway moves to month 2.",
-   "start": "2027-01-06",
-   "end": "2027-01-20",
+   "start": "2027-01-19",
+   "end": "2027-02-02",
    "dayFrom": 33,
    "dayTo": 47,
    "state": "upcoming",

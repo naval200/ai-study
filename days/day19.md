@@ -1,13 +1,13 @@
 ---
 day: 19
-date: 2026-12-23
+date: 2027-01-05
 week: 2
 title: Speed tricks and cost
 type: core
 hours: 0
 ---
 
-# Day 19 · Wed 23 Dec — Speed tricks and cost
+# Day 19 · Tue 5 Jan — Speed tricks and cost
 
 ## Plan
 - [ ] **Learn:** Speculative decoding paper: abstract, figure 1, section 3.

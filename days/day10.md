@@ -1,13 +1,13 @@
 ---
 day: 10
-date: 2026-12-14
+date: 2026-12-27
 week: 1
 title: KV cache and a real modern model
 type: core
 hours: 0
 ---
 
-# Day 10 · Mon 14 Dec — KV cache and a real modern model
+# Day 10 · Sun 27 Dec — KV cache and a real modern model
 
 ## Plan
 - [ ] **Learn:** Build a Reasoning Model appendix C (Qwen3 source code), RMSNorm and grouped-query attention parts only. RoPE: find it in the code and match it to Vizuara lecture 10.

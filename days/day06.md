@@ -1,13 +1,13 @@
 ---
 day: 6
-date: 2026-12-10
+date: 2026-12-23
 week: 1
 title: Build the GPT
 type: core
 hours: 0
 ---
 
-# Day 6 · Thu 10 Dec — Build the GPT
+# Day 6 · Wed 23 Dec — Build the GPT
 
 ## Plan
 - [ ] **Build:** a full GPT (embeddings, blocks, LayerNorm, residuals).
