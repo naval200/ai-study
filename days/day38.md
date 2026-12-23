@@ -1,21 +1,22 @@
 ---
 day: 38
 date: 2027-01-24
-week: 4
-title: Evaluating answers (2 of 2) · UI (start)
+week: 5
+title: KV cache and a real modern model
 type: core
 hours: 0
 ---
 
-# Day 38 · Sun 24 Jan — Evaluating answers (2 of 2) · UI (start)
+# Day 38 · Sun 24 Jan — KV cache and a real modern model
 
 ## Plan
-- [ ] **Learn:** LLM Engineer's Handbook ch. 10, Inference Pipeline Deployment (first half).
-- [ ] **Build:** a make eval command that scores faithfulness, response relevancy and context precision for three configs and writes eval_report.json.
-- [ ] **Post:** "How I grade an AI's answers automatically, and where the judge lies."
+- [ ] **Learn:** Build a Reasoning Model appendix C (Qwen3 source code), RMSNorm and grouped-query attention parts only. RoPE: find it in the code and match it to Vizuara lecture 10.
+- [ ] **Build:** add a KV cache to your GPT and measure tokens/sec with and without it.
+- [ ] **Build:** run the book's from-scratch Qwen3 0.6B on MPS and time it the same way.
+- [ ] **Post:** "The KV cache made my model N× faster. Here's why."
 
 ## Done when
-- [ ] one command runs the full eval in under 10 minutes.
+- [ ] you have both speedup numbers and can say why decode time grows without the cache.
 
 ## Log
 - **Done:**
@@ -23,3 +24,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Day 10 in the old order.

@@ -1,20 +1,20 @@
 ---
 day: 46
 date: 2027-02-01
-week: 4
-title: Portfolio and profile (2 of 2)
+week: 5
+title: Research note or interview prep
 type: core
 hours: 0
 ---
 
-# Day 46 · Mon 1 Feb — Portfolio and profile (2 of 2)
+# Day 46 · Mon 1 Feb — Research note or interview prep
 
 ## Plan
-- [ ] **Research:** read 10 remote LLM / AI engineer job posts at your target level; list the skills they ask for that you can't yet show. That gap list feeds Days 48–77.
-- [ ] **Rust:** a post: "Why I put a Rust gateway in front of my Python RAG".
+- [ ] **Write:** turn the Day 27 note into a two-page proposal with your results, or do two mock interviews. Choose the one that is live.
+- [ ] **Apply:** two targeted applications.
 
 ## Done when
-- [ ] site live, profiles updated, gap list written.
+- [ ] the proposal is shareable, or both mock interviews have written feedback.
 
 ## Log
 - **Done:**
@@ -22,3 +22,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): new item.

@@ -6,7 +6,7 @@ last_check:
 last_checked:
 review_step: 0
 next_review: 2026-10-12
-related_days: 8, 31
+related_days: 8, 10
 ---
 
 # Structured outputs and tool schemas

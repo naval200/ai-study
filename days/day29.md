@@ -1,22 +1,21 @@
 ---
 day: 29
 date: 2027-01-15
-week: 3
-title: Fusion
+week: 4
+title: Agent UI
 type: core
 hours: 0
 ---
 
-# Day 29 · Fri 15 Jan — Fusion
+# Day 29 · Fri 15 Jan — Agent UI
 
 ## Plan
-- [ ] **Build:** hybrid search using Qdrant's prefetch + RRF.
-- [ ] **Build:** weighted and CombSUM fusion with ranx. Add p50 latency per method.
-- [ ] **Rust:** Rust ingest: batch size and concurrency sweep.
-- [ ] **Post:** "Reciprocal Rank Fusion in one formula."
+- [ ] **Build:** a Next.js page: question box, streamed answer, clickable citations.
+- [ ] **Build:** a trace view: steps, tools, cost and latency for each answer.
+- [ ] **Rust:** gateway: a token-bucket rate limit.
 
 ## Done when
-- [ ] a results table with BM25, dense, hybrid-RRF and hybrid-weighted (nDCG@10, Recall@100, p50 ms).
+- [ ] the full flow works locally from question to trace.
 
 ## Log
 - **Done:**
@@ -24,3 +23,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Day 39 in the old order.

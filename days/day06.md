@@ -27,3 +27,5 @@ hours: 0
 ## Notes
 
 Note 2026-12-07: Raschka ch. 4 moved to Day 5. Use the Learn block for the GPT build.
+
+Note 2026-12-23: Agents-first replan. The GPT build has a fixed limit: it ends on Day 7, with the best loss that you have.

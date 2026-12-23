@@ -6,7 +6,7 @@ last_check:
 last_checked:
 review_step: 0
 next_review: 2026-12-13
-related_days: 10, 13, 16
+related_days: 38, 40
 ---
 
 # KV cache: prefill, decode and memory math

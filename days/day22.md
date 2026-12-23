@@ -1,22 +1,21 @@
 ---
 day: 22
 date: 2027-01-08
-week: 2
-title: Mini SLM router (2 of 2)
+week: 3
+title: Agent evals: the task set
 type: core
 hours: 0
 ---
 
-# Day 22 · Fri 8 Jan — Mini SLM router (2 of 2)
+# Day 22 · Fri 8 Jan — Agent evals: the task set
 
 ## Plan
-- [ ] **Build:** score the answers with an LLM judge.
-- [ ] **Build (stretch):** add a fourth config, the Forksome cascade: cheap model first, escalate to the strong model only when schema validation fails.
-- [ ] **Rust:** run loadgen against local Ollama and an API. Read vLLM's Rust client vllm-bench for ideas.
-- [ ] **Post:** "I cut API cost by X% by routing easy prompts to my laptop."
+- [ ] **Learn:** RLHF Book course, Lecture 12, The Evolution of Frontier Model Evaluation (https://rlhfbook.com/teach/course/lec12-chap16-evals/).
+- [ ] **Build:** w4-agent-evals/ — 40 tasks with a checkable result. Use the Day 20 failure tags to choose them. Hold out 10.
+- [ ] **Rust:** a tool-argument validator (serde + JSON Schema), part 1.
 
 ## Done when
-- [ ] a table of quality, cost and latency for always-local, always-API and routed.
+- [ ] each task has an input, an expected result and a grader type.
 
 ## Log
 - **Done:**
@@ -24,3 +23,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Day 37 in the old order.

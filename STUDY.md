@@ -26,7 +26,7 @@ pages_url: https://naval200.github.io/ai-study/
 
 ## Goal
 
-Get hired as a remote LLM / AI engineer by building four measured, public portfolio projects. (Private constraints: `private.md`, not committed.)
+Get hired as a remote LLM / AI engineer by building measured, public portfolio projects. Agents come first: a tool-calling agent with evals is live by Day 35, and applications start on Day 34. (Private constraints: `private.md`, not committed.)
 
 ## Learner profile
 
@@ -43,7 +43,7 @@ Get hired as a remote LLM / AI engineer by building four measured, public portfo
 | 07:00–08:30 | Learn (1.5h) | Reading or video, notes in my own words |
 | 08:45–10:45 | Build (2h) | Code toward the week's deliverable; commit before stopping |
 | 10:45–11:15 | Post + Log (0.5h) | One post (any format — `/study-coach share`); fill the day's Log section |
-| 18:00–19:30 | Rust (1.5h) | The day's Rust line |
+| 18:00–19:30 | Rust (1.5h) | The day's Rust line. From Day 34: applications and interview practice |
 | 21:00–22:00 | Optional | Watch list only. Never replaces a block above |
 
 Since the 2026-10-07 replan, each day holds about 2/3 of the old load. If you finish early, go deeper on the day's topic; do not start the next day.

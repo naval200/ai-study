@@ -1,21 +1,21 @@
 ---
 day: 44
 date: 2027-01-30
-week: 4
-title: Ask FiQA write-up (light day)
-type: light
+week: 5
+title: Post-training overview
+type: core
 hours: 0
 ---
 
-# Day 44 · Sat 30 Jan — Ask FiQA write-up (light day)
+# Day 44 · Sat 30 Jan — Post-training overview
 
 ## Plan
-- [ ] **Write:** blog post #4, "Building Ask FiQA: a measured RAG system end to end".
-- [ ] **Write:** a 3–5 minute YouTube walkthrough.
-- [ ] **Review:** scorecard.
+- [ ] **Learn (stretch):** RLHF Book course, Lecture 1 (overview) and Lecture 5 (reasoning models).
+- [ ] **Build:** close the largest item in the Day 34 gap list, part 1.
+- [ ] **Apply:** two targeted applications.
 
 ## Done when
-- [ ] both are published.
+- [ ] you can say in one minute each what SFT, DPO and RL do.
 
 ## Log
 - **Done:**
@@ -23,3 +23,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): new item.

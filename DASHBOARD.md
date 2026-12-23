@@ -5,8 +5,8 @@
 ## Where you are
 
 - **Day 6 of 47** · Wed 2026-12-23 · Week 1: Build the GPT
-- **Overall:** ███░░░░░░░░░░░░░░░░░ 13% (28/210 required items)
-- **Pace:** 🔴 **Behind** — 10 item(s) owed across 5 day(s)
+- **Overall:** ███░░░░░░░░░░░░░░░░░ 14% (31/216 required items)
+- **Pace:** 🔴 **Behind** — 7 item(s) owed across 3 day(s)
 - **Streak:** 6 day(s) logged in a row
 - **Extensions:** 1 taken · 1 extra day(s) (Day 4 +1)
 - **Exit test:** 0/9 (pass ≥ 7)
@@ -47,9 +47,6 @@ Start with (from Day 5's log): _Day 6: draw the GPT block with the shape at each
 - Day 0 · **Budget:** ~$15–25 of rented GPU time (Days 16–18) plus a few dollars of API calls.
 - Day 2 · **Post:** "An LLM is a next-token probability table. Here's the smallest one."
 - Day 2 · your bigram model samples name-like strings, and you can explain why cross-entropy is the loss.
-- Day 3 · **Rust:** Comprehensive Rust Day 1 afternoon.
-- Day 4 · **Rust:** rustlings 81–85.
-- Day 5 · **Rust:** Comprehensive Rust Day 2 morning.
 - Day 5 · **Post:** "Q, K, V explained with a library-search analogy."
 - Day 5 · you can draw the GPT block from memory (embeddings → N × [LayerNorm, attention, residual, LayerNorm, MLP, r…
 
@@ -57,25 +54,28 @@ Start with (from Day 5's log): _Day 6: draw the GPT block with the shape at each
 
 | Week | Days done | Logged | Items | Hours (target 30-35) | Posts | Commits |
 |---|---|---|---|---|---|---|
-| 1 | 1/12 | 5 | 24/57 | 0 | 0 | 45 |
-| 2 | 0/11 | 0 | 0/47 | 0 | 0 | – |
-| 3 | 0/10 | 0 | 0/45 | 0 | 0 | – |
-| 4 | 0/14 | 0 | 0/54 | 0 | 0 | – |
+| 1 | 3/14 | 5 | 27/73 | 0 | 0 | 46 |
+| 2 | 0/7 | 0 | 0/33 | 0 | 0 | – |
+| 3 | 0/7 | 0 | 0/29 | 0 | 0 | – |
+| 4 | 0/7 | 0 | 0/28 | 0 | 0 | – |
+| 5 | 0/12 | 0 | 0/46 | 0 | 0 | – |
 
 ## Calendar
 
 ✅ done · 🟡 partial · ❌ missed · 👉 today · · upcoming · +N extended
 
 - **Setup:** 🟡 0
-- **Week 1:** ✅ 1  🟡 2  🟡 3  🟡 4 +1  🟡 5  👉 6  · 7  · 8  · 9  · 10  · 11  · 14
-- **Week 2:** · 12  · 13  · 15  · 16  · 17  · 18  · 19  · 20  · 21  · 22  · 28
-- **Week 3:** · 23  · 24  · 25  · 26  · 27  · 29  · 30  · 31  · 32  · 35
-- **Week 4:** · 33  · 34  · 36  · 37  · 38  · 39  · 40  · 41  · 42  · 43  · 44  · 45  · 46  · 47
+- **Week 1:** ✅ 1  🟡 2  ✅ 3  ✅ 4 +1  🟡 5  👉 6  · 7  · 8  · 9  · 10  · 11  · 12  · 13  · 14
+- **Week 2:** · 15  · 16  · 17  · 18  · 19  · 20  · 21
+- **Week 3:** · 22  · 23  · 24  · 25  · 26  · 27  · 28
+- **Week 4:** · 29  · 30  · 31  · 32  · 33  · 34  · 35
+- **Week 5:** · 36  · 37  · 38  · 39  · 40  · 41  · 42  · 43  · 44  · 45  · 46  · 47
 
 ## Courses & books
 
 - `█░░░░░░░░░░░` Comprehensive Rust (Google) — 1/11 parts
 - `██████░░░░░░` Karpathy — Neural Networks: Zero to Hero — 2/4 parts
+- `░░░░░░░░░░░░` RLHF Book course (Nathan Lambert), selected lectures — 0/2 parts
 - `██████████░░` rustlings — 80/94 exercises
 - `░░░░░░░░░░░░` Build a Reasoning Model (From Scratch) (Raschka) — 0/4 chapters
 - `█████████░░░` Build a Large Language Model (From Scratch) (Raschka) — 3/4 chapters
@@ -106,8 +106,8 @@ Start with (from Day 5's log): _Day 6: draw the GPT block with the shape at each
 
 ## Plan changes
 
-- 15 change(s) logged · last: 2026-12-23 — All dates from Day 6 shifted +13 days (Day 6 = Wed 23 Dec; Day 47 = Tue 2 Feb 2027). Days 1–5 unchanged. Roadmap dates shifted +13 days. STUDY.md `start` is now 2026-12-18, `end` is 2027-02-02. Open Day 5 items stay open; no later day pulled forward
-- 5 proposal(s) waiting for the next review
+- 17 change(s) logged · 1 goal change(s) · last: 2026-12-23 — Days 7–47 have a new order; dates and the end date (2 Feb 2027) do not change. Agent loop, traces and MCP (from Days 48–61 and 90–103) → Days 10–13. Hybrid search → Days 15–19. Agent evals → Days 20–28. Deploy and applications → Days 29–35. RLHF Book course: Lectures 11 and 12 core, 1 and 5 optional
+- 2 proposal(s) waiting for the next review
 
 ## Collected
 

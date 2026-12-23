@@ -10,8 +10,8 @@ hours: 0
 # Day 14 · Thu 31 Dec — Week 1 write-up (light day)
 
 ## Plan
-- [ ] **Write:** blog post #1, "Building a GPT from scratch on an M1", with the loss curve and the KV-cache numbers.
-- [ ] **Review:** fill the scorecard; tidy w1-gpt/ with a README.
+- [ ] **Write:** blog post #1, "A tool-calling agent from scratch, with traces".
+- [ ] **Review:** fill the scorecard; add a README to w1-gpt/ and w2-agent/.
 - [ ] **Rust (if behind):** catch-up only if behind.
 
 ## Done when

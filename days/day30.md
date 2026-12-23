@@ -1,20 +1,23 @@
 ---
 day: 30
 date: 2027-01-16
-week: 3
-title: Error analysis (1 of 2)
+week: 4
+title: Eval page and guardrails
 type: core
 hours: 0
 ---
 
-# Day 30 · Sat 16 Jan — Error analysis (1 of 2)
+# Day 30 · Sat 16 Jan — Eval page and guardrails
 
 ## Plan
-- [ ] **Learn:** Hamel Husain, Your AI Product Needs Evals (the error-analysis parts).
-- [ ] **Build:** read 30 queries where hybrid misses; tag each failure (vocabulary gap, multi-part question, label noise, etc.) and count them.
-- [ ] **Rust:** start rust/gateway with axum: a health route.
+- [ ] **Build:** an /evals page that shows eval_report.json as charts.
+- [ ] **Build:** max-token and cost caps, and input limits.
+- [ ] **Build:** index into the Qdrant Cloud free tier.
+- [ ] **Rust:** gateway records p50/p95 latency per route at /metrics.
+- [ ] **Post:** "The page that proves my agent works."
 
 ## Done when
+- [ ] a run that reaches its cost cap stops with a clear message.
 
 ## Log
 - **Done:**
@@ -22,3 +25,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Days 40–41 in the old order.

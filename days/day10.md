@@ -2,22 +2,21 @@
 day: 10
 date: 2026-12-27
 week: 1
-title: KV cache and a real modern model
+title: Tools and the agent loop (1 of 2)
 type: core
 hours: 0
 ---
 
-# Day 10 · Sun 27 Dec — KV cache and a real modern model
+# Day 10 · Sun 27 Dec — Tools and the agent loop (1 of 2)
 
 ## Plan
-- [ ] **Learn:** Build a Reasoning Model appendix C (Qwen3 source code), RMSNorm and grouped-query attention parts only. RoPE: find it in the code and match it to Vizuara lecture 10.
-- [ ] **Build:** add a KV cache to your GPT and measure tokens/sec with and without it.
-- [ ] **Build:** run the book's from-scratch Qwen3 0.6B on MPS and time it the same way.
-- [ ] **Rust:** Comprehensive Rust Day 3 morning.
-- [ ] **Post:** "The KV cache made my model N× faster. Here's why."
+- [ ] **Learn:** RLHF Book course, Lecture 11, Tool Use, Function Calling and the Road to Agents: parts 1 and 2 only (https://rlhfbook.com/teach/course/lec11-chap13-tools/). Skip part 3, training for tool use.
+- [ ] **Build:** a tool registry: name, JSON Schema, function. Validate the arguments before each call.
+- [ ] **Build:** two tools: a calculator and a market-data API.
+- [ ] **Rust:** Comprehensive Rust Day 1 afternoon.
 
 ## Done when
-- [ ] you have both speedup numbers and can say why decode time grows without the cache.
+- [ ] a bad argument gives a clear tool error, not a crash.
 
 ## Log
 - **Done:**
@@ -25,3 +24,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was in Days 48–61 in the old order.

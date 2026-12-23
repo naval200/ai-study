@@ -1,13 +1,13 @@
 # Day 47 exit test
 
-Pass at least 7 of 9 to move on to agents in Days 48–77. Fewer than 7 means Days 48–54 close the gaps first.
+Pass at least 7 of 9 to move on to Days 48–77. Fewer than 7 means Days 48–54 close the gaps first. Score the agent items on Day 35 also.
 
-- [ ] Ask FiQA is live at a public URL, with an eval page
-- [ ] Four public repos: w1-gpt, w2-inference, w3-retrieval, w4-ask-fiqa
-- [ ] Four blog posts published, plus one YouTube walkthrough
-- [ ] At least 20 posts published (any format: LinkedIn, X, carousel, YouTube; logged in `posts/published.md`)
+- [ ] The finance agent is live at a public URL, with a trace view and an eval page
+- [ ] Four public repos: w1-gpt, w2-agent, w3-retrieval, w4-agent-evals
+- [ ] Four blog posts published, plus one demo video
+- [ ] At least 15 posts published (any format: LinkedIn, X, carousel, YouTube; logged in `posts/published.md`)
+- [ ] Write a tool-calling agent loop from memory: schema validation, tool errors, step budget, stop rules
+- [ ] State your agent's pass rate and pass^k on the 40 tasks, its largest failure group, and the effect of one fix
+- [ ] State your nDCG@10 for BM25, dense and hybrid, and what each cost in latency
 - [ ] Explain from memory why decode speed is limited by memory bandwidth, and estimate tokens/sec for a 7B model on the M1
-- [ ] State your nDCG@10 for BM25, hybrid and hybrid + rerank, and what each cost in latency
-- [ ] State your self-hosting break-even point vs an API, in requests per day
-- [ ] Rust: rustlings 96/96, Comprehensive Rust Fundamentals + Concurrency done; loadgen, scorer CLI and gateway published
-- [ ] Portfolio site live; LinkedIn and GitHub updated; gap list written
+- [ ] Portfolio site live; LinkedIn, GitHub and CV updated; gap list written; at least 15 targeted applications sent

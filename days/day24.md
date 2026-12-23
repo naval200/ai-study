@@ -2,21 +2,21 @@
 day: 24
 date: 2027-01-10
 week: 3
-title: Lexical search (2 of 2) · Dense (start)
+title: Repeated runs
 type: core
 hours: 0
 ---
 
-# Day 24 · Sun 10 Jan — Lexical search (2 of 2) · Dense (start)
+# Day 24 · Sun 10 Jan — Repeated runs
 
 ## Plan
-- [ ] **Learn:** Sentence Transformers docs on semantic search and bi-encoders. Browse the MTEB leaderboard to pick models.
-- [ ] **Build:** score the baseline: nDCG@10, Recall@100 and MRR@10 with ranx.
-- [ ] **Rust:** the Rust BM25 scorer scores 1,000 FiQA docs.
-- [ ] **Post:** "BM25 is 30 years old and still hard to beat."
+- [ ] **Learn:** τ-bench paper: abstract, and the part on the pass^k metric.
+- [ ] **Build:** run each task 5 times. Report pass rate, pass@k, pass^k, cost and latency, with an error range.
+- [ ] **Rust:** the validator: tests and a small CLI.
+- [ ] **Post:** "My agent passed once. Did it pass five times?"
 
 ## Done when
-- [ ] baseline numbers are in results.csv.
+- [ ] one table shows the average score and the reliability score side by side.
 
 ## Log
 - **Done:**
@@ -24,3 +24,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): new item.

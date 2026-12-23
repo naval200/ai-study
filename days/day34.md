@@ -2,20 +2,20 @@
 day: 34
 date: 2027-01-20
 week: 4
-title: Reranking (2 of 2) · ColBERT (start)
+title: Job posts and first applications
 type: core
 hours: 0
 ---
 
-# Day 34 · Wed 20 Jan — Reranking (2 of 2) · ColBERT (start)
+# Day 34 · Wed 20 Jan — Job posts and first applications
 
 ## Plan
-- [ ] **Learn:** ColBERT paper, sections 1–3.
-- [ ] **Build:** the same with BAAI/bge-reranker-base. Record the nDCG@10 gain and added latency of both.
-- [ ] **Post:** "Reranking: run the slow, smart model on only the top 50."
+- [ ] **Research:** read 10 remote agent / LLM engineer job posts at your level. List the skills that you cannot yet show.
+- [ ] **Apply:** send the first five targeted applications (by hand).
+- [ ] **Practice:** one agent system-design question, 45 minutes, out loud.
 
 ## Done when
-- [ ] two new rows in results.csv.
+- [ ] the gap list is written and five applications are sent.
 
 ## Log
 - **Done:**
@@ -23,3 +23,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Days 46 and 62 in the old order.

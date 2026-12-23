@@ -6,7 +6,7 @@ last_check:
 last_checked:
 review_step: 0
 next_review: 2026-10-11
-related_days: 13
+related_days: 48
 ---
 
 # Model cascades and routing

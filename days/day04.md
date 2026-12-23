@@ -16,7 +16,7 @@ extended: 1
 - [x] **Check:** attention shapes, 5 minutes, before any code (Q, K, V, scores, weights, output; per head).
 - [x] **Build:** scaled dot-product attention with a causal mask, with shape asserts in a test file.
 - [x] **Build:** multi-head attention, with shape asserts in the test file. (moved from Day 5)
-- [ ] **Rust:** rustlings 81–85.
+- [-] **Rust:** rustlings 81–85. (moved to Day 8)
 
 ## Done when
 - [x] the causal-mask test passes: no weight above the diagonal, and each row sums to 1.

@@ -2,22 +2,22 @@
 day: 16
 date: 2027-01-02
 week: 2
-title: Serving theory and the first GPU
+title: Dense retrieval
 type: core
 hours: 0
 ---
 
-# Day 16 · Sat 2 Jan — Serving theory and the first GPU
+# Day 16 · Sat 2 Jan — Dense retrieval
 
 ## Plan
-- [ ] **Learn:** PagedAttention / vLLM paper, sections 1–4.
-- [ ] **Learn:** Anyscale, continuous batching.
-- [ ] **Build:** rent one 24 GB GPU (RTX 4090, L4 or A10). Follow the vLLM quickstart: vllm serve Qwen/Qwen2.5-7B-Instruct. Call it from llm.py.
-- [ ] **Rust:** Comprehensive Rust Concurrency, morning (threads, channels, Send/Sync).
-- [ ] **Post:** "Serving 1 user and 50 users are different problems."
+- [ ] **Learn:** Sentence Transformers docs on semantic search and bi-encoders.
+- [ ] **Build:** embed the corpus on MPS with one small model (BAAI/bge-small-en-v1.5). Note the embedding time per 1,000 docs.
+- [ ] **Build:** exact search in NumPy; evaluate.
+- [ ] **Rust:** Comprehensive Rust Day 4 morning.
+- [ ] **Post:** "Keyword search vs meaning search: where each one fails."
 
 ## Done when
-- [ ] the server answers and you've logged single-request TTFT and tokens/sec. Pod terminated.
+- [ ] dense numbers sit next to BM25 in results.csv, with 10 queries where they disagree.
 
 ## Log
 - **Done:**
@@ -25,3 +25,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Day 25 in the old order.

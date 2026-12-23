@@ -13,7 +13,7 @@ hours: 0
 - [-] **Learn:** Paper: Attention Is All You Need, section 3 only.
 - [x] **Learn:** Raj Dandekar (Vizuara), Build a Small Language Model (SLM) From Scratch — https://www.youtube.com/watch?v=pOFcwcwtv3k (replaces Karpathy, Let's build GPT)
 - [x] **Learn:** Raschka ch. 4, Implementing a GPT Model from Scratch. (moved from Day 6)
-- [ ] **Rust:** Comprehensive Rust Day 2 morning.
+- [-] **Rust:** Comprehensive Rust Day 2 morning. (moved to Day 11)
 - [ ] **Post:** "Q, K, V explained with a library-search analogy."
 
 ## Done when

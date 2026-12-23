@@ -2,21 +2,20 @@
 day: 27
 date: 2027-01-13
 week: 3
-title: Qdrant (2 of 2) · Fusion (start)
+title: Research question
 type: core
 hours: 0
 ---
 
-# Day 27 · Wed 13 Jan — Qdrant (2 of 2) · Fusion (start)
+# Day 27 · Wed 13 Jan — Research question
 
 ## Plan
-- [ ] **Learn:** the original Reciprocal Rank Fusion paper (two pages).
-- [ ] **Build:** upsert the full corpus; query each vector type separately.
-- [ ] **Rust:** time your Rust ingest against the Python one.
-- [ ] **Post:** "Running a vector database on my laptop."
+- [ ] **Read:** three recent papers on agent evaluation. For each one, write the claim, the method and one gap.
+- [ ] **Write:** a one-page research note: question, hypothesis, baseline, metric, and the evidence that you have from Days 24–26.
+- [ ] **Rust:** gateway: a route that forwards to the Python agent and passes the stream through.
 
 ## Done when
-- [ ] both query types return the same top-10 as Days 23–25 (or you can explain why not).
+- [ ] a reader can say what result would prove the hypothesis wrong.
 
 ## Log
 - **Done:**
@@ -24,3 +23,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): new item.

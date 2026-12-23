@@ -2,20 +2,20 @@
 day: 26
 date: 2027-01-12
 week: 3
-title: Qdrant (1 of 2)
+title: Failure analysis and one fix
 type: core
 hours: 0
 ---
 
-# Day 26 · Tue 12 Jan — Qdrant (1 of 2)
+# Day 26 · Tue 12 Jan — Failure analysis and one fix
 
 ## Plan
-- [ ] **Learn:** Qdrant Hybrid Queries docs.
-- [ ] **Learn:** re-skim LLM Engineer's Handbook ch. 4, RAG Feature Pipeline, for how it uses Qdrant.
-- [ ] **Build:** Qdrant in Docker; one collection with a named dense vector and a sparse BM25 vector (via FastEmbed).
-- [ ] **Rust:** an ingest tool using the Qdrant Rust client that upserts from JSONL.
+- [ ] **Build:** tag all failed runs. Fix the largest failure group. Run the eval again, then run the held-out tasks once.
+- [ ] **Rust:** start rust/gateway with axum: a health route.
+- [ ] **Post:** "One fix, measured: before and after."
 
 ## Done when
+- [ ] a before/after number on the held-out tasks, even if the fix did not help.
 
 ## Log
 - **Done:**
@@ -23,3 +23,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Day 31 in the old order.

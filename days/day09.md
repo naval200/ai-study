@@ -2,21 +2,20 @@
 day: 9
 date: 2026-12-26
 week: 1
-title: Sampling · KV cache (start)
+title: Calling models (2 of 2): logs
 type: core
 hours: 0
 ---
 
-# Day 9 · Sat 26 Dec — Sampling · KV cache (start)
+# Day 9 · Sat 26 Dec — Calling models (2 of 2): logs
 
 ## Plan
-- [ ] **Learn:** Build a Reasoning Model ch. 2, Generating Text with a Pre-trained LLM.
-- [ ] **Build:** temperature, top-k and top-p sampling, and a sampling comparison table.
-- [ ] **Rust:** rustlings 91–96 (done).
-- [ ] **Post:** "Temperature, top-k, top-p: same model, three personalities."
+- [ ] **Build:** a JSONL log in llm.py: model, tokens in/out, time to first token (TTFT), tokens/sec and cost. Use the gen_ai.* names for the log fields.
+- [ ] **Rust:** rustlings 91–94 (done).
+- [ ] **Post:** "Every LLM call has four numbers: TTFT, tokens/sec, tokens, cost."
 
 ## Done when
-- [ ] the model writes coherent three-sentence stories, and you have a sampling comparison table.
+- [ ] 20 calls are logged with gen_ai.* field names.
 
 ## Log
 - **Done:**
@@ -24,3 +23,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Day 13 in the old order.

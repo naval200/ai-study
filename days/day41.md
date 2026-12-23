@@ -1,22 +1,21 @@
 ---
 day: 41
 date: 2027-01-27
-week: 4
-title: Guardrails (2 of 2) · Deploy (start)
+week: 5
+title: Cross-encoder reranking
 type: core
 hours: 0
 ---
 
-# Day 41 · Wed 27 Jan — Guardrails (2 of 2) · Deploy (start)
+# Day 41 · Wed 27 Jan — Cross-encoder reranking
 
 ## Plan
-- [ ] **Build:** in Python: max-token caps and a "no good source found" reply when the top retrieval score is low.
-- [ ] **Build:** show the gateway /metrics on the evals page.
-- [ ] **Build:** index into Qdrant Cloud's free tier (1 GB RAM, enough for FiQA with a small embedding model).
-- [ ] **Post:** "The page that proves my RAG works."
+- [ ] **Learn:** Sentence Transformers cross-encoder usage and Retrieve & Re-Rank.
+- [ ] **Build:** rerank hybrid top-50 → top-10 with cross-encoder/ms-marco-MiniLM-L6-v2 on MPS.
+- [ ] **Apply:** two targeted applications.
 
 ## Done when
-- [ ] a weak question gets the fallback reply, not a made-up answer.
+- [ ] a new row in results.csv with the nDCG@10 gain and the added latency.
 
 ## Log
 - **Done:**
@@ -24,3 +23,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Day 33 in the old order.

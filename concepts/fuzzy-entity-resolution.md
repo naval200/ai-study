@@ -6,7 +6,7 @@ last_check:
 last_checked:
 review_step: 0
 next_review: 2026-10-18
-related_days: 15, 16
+related_days: 15
 ---
 
 # Layered entity resolution (alias → fuzzy → LLM)

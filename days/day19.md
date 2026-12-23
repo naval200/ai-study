@@ -2,22 +2,20 @@
 day: 19
 date: 2027-01-05
 week: 2
-title: Speed tricks and cost
+title: Search as an agent tool
 type: core
 hours: 0
 ---
 
-# Day 19 · Tue 5 Jan — Speed tricks and cost
+# Day 19 · Tue 5 Jan — Search as an agent tool
 
 ## Plan
-- [ ] **Learn:** Speculative decoding paper: abstract, figure 1, section 3.
-- [ ] **Build:** a cost notebook — dollars per 1M output tokens for the M1, the rented GPU (hourly price ÷ measured throughput) and two API models; break-even requests/day for self-hosting.
-- [ ] **Build (stretch):** speculative decoding in MLX LM with a small draft model.
-- [ ] **Rust:** rust/loadgen v1 — reqwest + tokio, firing N concurrent chat requests at any OpenAI-compatible URL.
-- [ ] **Post:** "When does self-hosting beat the API? My break-even math."
+- [ ] **Build:** a search tool over the hybrid index. The agent answers with numbered citations.
+- [ ] **Build:** a "no good source found" reply when the evidence is weak.
+- [ ] **Rust:** Comprehensive Rust Concurrency, afternoon (async/await).
 
 ## Done when
-- [ ] one chart comparing cost per 1M tokens across the three options.
+- [ ] 10 sample questions return cited answers that you trust, with a trace for each one.
 
 ## Log
 - **Done:**
@@ -25,3 +23,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Days 32 and 41 in the old order.

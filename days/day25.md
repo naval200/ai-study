@@ -2,21 +2,20 @@
 day: 25
 date: 2027-01-11
 week: 3
-title: Dense retrieval
+title: Compare configurations
 type: core
 hours: 0
 ---
 
-# Day 25 · Mon 11 Jan — Dense retrieval
+# Day 25 · Mon 11 Jan — Compare configurations
 
 ## Plan
-- [ ] **Build:** embed the corpus on MPS with two small models (e.g. BAAI/bge-small-en-v1.5 and all-MiniLM-L6-v2). Note embedding time per 1,000 docs.
-- [ ] **Build:** exact search in NumPy; evaluate.
-- [ ] **Rust:** finish the BM25 scorer; check its top-10 matches bm25s on 20 queries.
-- [ ] **Post:** "Keyword search vs meaning search: where each one fails."
+- [ ] **Build:** compare three setups: BM25 or hybrid search, small or large model, with or without retries. Change one thing at a time.
+- [ ] **Build:** a make eval command that writes eval_report.json.
+- [ ] **Rust:** publish the validator.
 
 ## Done when
-- [ ] dense numbers sit next to BM25 in results.csv, with 10 queries where they disagree.
+- [ ] one command runs the eval, and the report names each setup.
 
 ## Log
 - **Done:**
@@ -24,3 +23,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Day 38 in the old order.

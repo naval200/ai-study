@@ -13,7 +13,7 @@ hours: 0
 - [x] **Learn:** Raschka ch. 2, Working with Text Data.
 - [x] **Build:** the sliding-window dataset and embedding layer from ch. 2.
 - [x] **Rust:** rustlings 76–80.
-- [ ] **Rust:** Comprehensive Rust Day 1 afternoon.
+- [-] **Rust:** Comprehensive Rust Day 1 afternoon. (moved to Day 10)
 
 ## Done when
 - [x] the sliding-window loader yields (input, target) pairs shifted by one token.

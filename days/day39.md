@@ -1,22 +1,22 @@
 ---
 day: 39
 date: 2027-01-25
-week: 4
-title: The product UI
+week: 5
+title: Tokenizers
 type: core
 hours: 0
 ---
 
-# Day 39 · Mon 25 Jan — The product UI
+# Day 39 · Mon 25 Jan — Tokenizers
 
 ## Plan
-- [ ] **Build:** a Next.js front end: question box, streamed answer, clickable citations that open the source post.
-- [ ] **Build:** a mode switch (BM25 / hybrid / hybrid + rerank), and per-stage latency and cost under each answer.
-- [ ] **Rust:** gateway adds an in-memory cache for repeat questions and a token-bucket rate limit.
-- [ ] **Post:** a 60-second screen recording of the app answering a real question.
+- [ ] **Learn:** Karpathy, Let's build the GPT Tokenizer (2h13m, at 1.5×).
+- [ ] **Learn:** Play with Tiktokenizer.
+- [ ] **Build (stretch):** BPE train/encode/decode following minbpe.
+- [ ] **Apply:** two targeted applications.
 
 ## Done when
-- [ ] the full flow works locally end to end, through the gateway.
+- [ ] you can explain why one word can become several tokens.
 
 ## Log
 - **Done:**
@@ -24,3 +24,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Day 11 in the old order.

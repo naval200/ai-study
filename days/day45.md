@@ -1,21 +1,21 @@
 ---
 day: 45
 date: 2027-01-31
-week: 4
-title: Portfolio and profile (1 of 2)
+week: 5
+title: Close the gap list
 type: core
 hours: 0
 ---
 
-# Day 45 · Sun 31 Jan — Portfolio and profile (1 of 2)
+# Day 45 · Sun 31 Jan — Close the gap list
 
 ## Plan
-- [ ] **Build:** personal site with /projects (4 entries) and /blog (4 posts).
-- [ ] **Build:** GitHub profile README with pinned repos.
-- [ ] **Build:** LinkedIn headline along the lines of "Senior product engineer building LLM systems: RAG, inference, evals".
-- [ ] **Rust:** gateway README.
+- [ ] **Build:** the Day 34 gap list, part 2.
+- [ ] **Practice:** one agent system-design question and one evals question, out loud.
+- [ ] **Apply:** two targeted applications.
 
 ## Done when
+- [ ] one gap has public evidence.
 
 ## Log
 - **Done:**
@@ -23,3 +23,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): new item.

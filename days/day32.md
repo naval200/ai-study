@@ -1,23 +1,21 @@
 ---
 day: 32
 date: 2027-01-18
-week: 3
-title: From search to answers
-type: core
+week: 4
+title: Buffer and launch write-up (light day)
+type: light
 hours: 0
 ---
 
-# Day 32 · Mon 18 Jan — From search to answers
+# Day 32 · Mon 18 Jan — Buffer and launch write-up (light day)
 
 ## Plan
-- [ ] **Learn:** Anthropic, Contextual Retrieval.
-- [ ] **Build:** a FastAPI /ask endpoint — hybrid top-10, a prompt with numbered sources, a streamed answer with [1][2] citations via llm.py.
-- [ ] **Build:** let your Week 2 router choose local or API.
-- [ ] **Rust:** gateway forwards POST /ask to FastAPI and passes the stream through.
-- [ ] **Post:** "From search to answers: RAG in 80 lines."
+- [ ] **Catch-up (if behind):** the dashboard catch-up queue, Builds first.
+- [ ] **Write:** blog post #4, "A measured finance agent, end to end", and a 3-minute demo video.
+- [ ] **Rust (if behind):** catch-up only if behind.
 
 ## Done when
-- [ ] 10 sample questions return cited answers you'd trust, through the gateway.
+- [ ] the write-up and the demo are public.
 
 ## Log
 - **Done:**
@@ -25,3 +23,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Day 44 in the old order.

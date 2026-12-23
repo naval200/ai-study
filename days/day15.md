@@ -2,22 +2,21 @@
 day: 15
 date: 2027-01-01
 week: 2
-title: Local inference on the M1
+title: Lexical search on FiQA
 type: core
 hours: 0
 ---
 
-# Day 15 · Fri 1 Jan — Local inference on the M1
+# Day 15 · Fri 1 Jan — Lexical search on FiQA
 
 ## Plan
-- [ ] **Learn:** The quantization section of the llama.cpp README.
-- [ ] **Build:** run one 3B instruct model through Ollama at Q4_K_M and Q8_0, and through MLX LM at 4-bit. Record TTFT, tokens/sec and peak RAM.
-- [ ] **Build:** point llm.py at Ollama's OpenAI-compatible endpoint.
-- [ ] **Rust:** Comprehensive Rust Day 4 afternoon (Fundamentals done).
-- [ ] **Post:** "My M1 runs a 3B model at X tokens/sec. Here's the memory math."
+- [ ] **Learn:** Introduction to IR ch. 11, the Okapi BM25 section.
+- [ ] **Build:** w3-retrieval/ — load FiQA and run a BM25 baseline with bm25s.
+- [ ] **Build:** score the baseline: nDCG@10, Recall@100 and MRR@10 with ranx.
+- [ ] **Rust:** Comprehensive Rust Day 3 afternoon.
 
 ## Done when
-- [ ] a table of at least four configs, and your predicted decode speed (memory bandwidth ÷ model size in bytes) lands within 2× of measured.
+- [ ] baseline numbers are in results.csv.
 
 ## Log
 - **Done:**
@@ -25,3 +24,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Days 23–24 in the old order.

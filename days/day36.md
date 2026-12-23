@@ -1,23 +1,21 @@
 ---
 day: 36
 date: 2027-01-22
-week: 4
-title: Late interaction (ColBERT)
+week: 5
+title: Pretraining
 type: core
 hours: 0
 ---
 
-# Day 36 · Fri 22 Jan — Late interaction (ColBERT)
+# Day 36 · Fri 22 Jan — Pretraining
 
 ## Plan
-- [ ] **Learn:** Qdrant tutorials: Multivectors and Late Interaction, and Hybrid Search with Reranking.
-- [ ] **Build:** a ColBERT rescoring stage inside one Qdrant query (hybrid prefetch 50 → ColBERT top 10) using FastEmbed's ColBERT.
-- [ ] **Build:** compare with the cross-encoder on quality, latency and index size.
-- [ ] **Rust:** make the scorer match ranx to 4 decimal places.
-- [ ] **Post:** "Cross-encoder vs ColBERT: speed vs quality, measured."
+- [ ] **Learn:** Raschka ch. 5, Pretraining on Unlabeled Data (loss curves, temperature, top-k).
+- [ ] **Build:** switch the data to TinyStories (a 50–100 MB subset) and train a ~10M-parameter model.
+- [ ] **Apply:** two targeted applications.
 
 ## Done when
-- [ ] the results table has every retrieval config you've tried, sorted by nDCG@10.
+- [ ] a loss curve for the TinyStories run.
 
 ## Log
 - **Done:**
@@ -25,3 +23,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Day 8 in the old order.

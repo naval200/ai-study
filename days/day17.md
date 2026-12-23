@@ -2,20 +2,21 @@
 day: 17
 date: 2027-01-03
 week: 2
-title: Benchmark day (1 of 2)
+title: Qdrant
 type: core
 hours: 0
 ---
 
-# Day 17 · Sun 3 Jan — Benchmark day (1 of 2)
+# Day 17 · Sun 3 Jan — Qdrant
 
 ## Plan
-- [ ] **Learn:** vLLM Benchmark CLI docs.
-- [ ] **Learn:** Build a Reasoning Model appendix E, Batching and Throughput-Oriented Execution.
-- [ ] **Build:** vllm bench serve at concurrency 1, 4, 16 and 64 for the FP16 model. Record throughput, p50/p95 TTFT, inter-token latency and GPU memory. Terminate the pod.
-- [ ] **Rust:** Comprehensive Rust Concurrency, afternoon (async/await).
+- [ ] **Learn:** Qdrant Hybrid Queries docs.
+- [ ] **Build:** Qdrant in Docker; one collection with a named dense vector and a sparse BM25 vector (via FastEmbed).
+- [ ] **Build:** upsert the full corpus; query each vector type separately.
+- [ ] **Rust:** Comprehensive Rust Day 4 afternoon (Fundamentals done).
 
 ## Done when
+- [ ] both query types return results that you can compare with Days 15–16.
 
 ## Log
 - **Done:**
@@ -23,3 +24,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Days 26–27 in the old order.

@@ -1,22 +1,21 @@
 ---
 day: 43
 date: 2027-01-29
-week: 4
-title: Deploy
+week: 5
+title: Reranking inside the agent
 type: core
 hours: 0
 ---
 
-# Day 43 · Fri 29 Jan — Deploy
+# Day 43 · Fri 29 Jan — Reranking inside the agent
 
 ## Plan
-- [ ] **Build:** gateway and backend on Fly.io or Render; front end on Vercel; spend caps on every API key.
-- [ ] **Build:** a README with an architecture diagram, the results table and local setup steps.
-- [ ] **Rust:** gateway deployed in front of the backend (part of the Build today).
-- [ ] **Post:** "Ask FiQA is live. Try to break it."
+- [ ] **Build:** add the reranker to the search tool. Run make eval before and after.
+- [ ] **Post:** "Better search did not always mean a better agent." (change the title to match your result)
+- [ ] **Apply:** two targeted applications.
 
 ## Done when
-- [ ] the public URL works from your phone.
+- [ ] one table shows the retrieval gain and the agent gain.
 
 ## Log
 - **Done:**
@@ -24,3 +23,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): new item.

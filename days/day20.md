@@ -2,20 +2,21 @@
 day: 20
 date: 2027-01-06
 week: 2
-title: Mini SLM router (1 of 2)
+title: Read the traces
 type: core
 hours: 0
 ---
 
-# Day 20 · Wed 6 Jan — Mini SLM router (1 of 2)
+# Day 20 · Wed 6 Jan — Read the traces
 
 ## Plan
-- [ ] **Learn:** RouteLLM paper, sections 1–3.
-- [ ] **Build:** a 60-prompt test set (20 factual, 20 extraction, 20 reasoning).
-- [ ] **Build:** a router (rules + the local 3B model as a cheap classifier) that sends each prompt to the local model or an API model.
-- [ ] **Rust:** loadgen v2 — p50/p95 latency, clap CLI.
+- [ ] **Learn:** Hamel Husain, Your AI Product Needs Evals (the error-analysis parts).
+- [ ] **Build:** read 30 traces; tag each failure (wrong tool, bad argument, bad retrieval, wrong answer, no stop) and count them.
+- [ ] **Rust:** Tokio tutorial, first three sections.
+- [ ] **Post:** "I read 30 agent traces by hand. Here is what broke."
 
 ## Done when
+- [ ] a failure taxonomy with counts.
 
 ## Log
 - **Done:**
@@ -23,3 +24,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-23 (agents first): was Day 30 in the old order.
