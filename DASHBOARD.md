@@ -54,7 +54,7 @@ Start with (from Day 5's log): _Day 6: draw the GPT block with the shape at each
 
 | Week | Days done | Logged | Items | Hours (target 30-35) | Posts | Commits |
 |---|---|---|---|---|---|---|
-| 1 | 3/14 | 5 | 27/73 | 0 | 0 | 46 |
+| 1 | 3/14 | 5 | 27/73 | 0 | 0 | 47 |
 | 2 | 0/7 | 0 | 0/33 | 0 | 0 | – |
 | 3 | 0/7 | 0 | 0/29 | 0 | 0 | – |
 | 4 | 0/7 | 0 | 0/28 | 0 | 0 | – |
