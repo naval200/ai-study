@@ -170,7 +170,7 @@ window.STUDY_REPORT = {
    "itemsDone": 19,
    "hours": null,
    "posts": 0,
-   "commits": 44,
+   "commits": 45,
    "review": null
   },
   {

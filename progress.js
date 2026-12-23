@@ -146,7 +146,7 @@ window.STUDY_PROGRESS = {
  "weekStats": {
   "1": {
    "posts": 0,
-   "commits": 44
+   "commits": 45
   },
   "2": {
    "posts": 0,
