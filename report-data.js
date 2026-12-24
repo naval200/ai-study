@@ -1,5 +1,5 @@
 window.STUDY_REPORT = {
- "generated": "2026-12-23",
+ "generated": "2026-12-25",
  "posts": 0,
  "concepts": [
   {
@@ -165,12 +165,12 @@ window.STUDY_REPORT = {
    "state": "current",
    "days": 14,
    "daysDone": 3,
-   "daysLogged": 5,
+   "daysLogged": 7,
    "items": 73,
-   "itemsDone": 19,
+   "itemsDone": 24,
    "hours": null,
-   "posts": 0,
-   "commits": 47,
+   "posts": 1,
+   "commits": 49,
    "review": null
   },
   {

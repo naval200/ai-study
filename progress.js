@@ -1,14 +1,14 @@
 window.STUDY_PROGRESS = {
- "generated": "2026-12-23",
+ "generated": "2026-12-25",
  "timezone": "Asia/Kolkata",
  "curriculum": "AI Study Plan — Days 1–47",
  "start": "2026-12-18",
  "end": "2027-02-02",
- "dayNum": 6,
+ "dayNum": 8,
  "totalDays": 47,
- "pace": "🔴 Behind — 7 item(s) owed across 3 day(s)",
+ "pace": "🔴 Behind — 10 item(s) owed across 5 day(s)",
  "paceKind": "behind",
- "streak": 6,
+ "streak": 8,
  "missedRun": 0,
  "extensions": {
   "times": 1,
@@ -21,7 +21,7 @@ window.STUDY_PROGRESS = {
   ]
  },
  "overall": {
-  "done": 31,
+  "done": 36,
   "total": 216
  },
  "exit": {
@@ -149,8 +149,8 @@ window.STUDY_PROGRESS = {
  },
  "weekStats": {
   "1": {
-   "posts": 0,
-   "commits": 47
+   "posts": 1,
+   "commits": 49
   },
   "2": {
    "posts": 0,
@@ -624,33 +624,33 @@ window.STUDY_PROGRESS = {
    "title": "Build the GPT",
    "type": "core",
    "hours": 0,
-   "status": "today",
+   "status": "partial",
    "file": "days/day06.md",
    "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
+    "done": "A full GPT (10.7M parameters, character level) in `projects/w1-gpt/gpt/simple-gpt.ipynb`, compared with the Colab notebook. Training on Tiny Shakespeare on MPS, with 10% held out.",
+    "blocked": "Rustlings 86–90 is still open.",
+    "next": "Day 8: read the Claude tool use overview. Then start `llm.py`."
    },
    "items": [
     {
      "text": "**Build:** a full GPT (embeddings, blocks, LayerNorm, residuals).",
      "label": "Build",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": false
     },
     {
      "text": "**Check:** compare your GPT with the Colab notebook from the Day 5 SLM video (link in its YouTube description). Write yours first, then diff.",
      "label": "Check",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": false
     },
     {
      "text": "**Build:** train it on Tiny Shakespeare on MPS. Hold out 10% and print the validation loss.",
      "label": "Build",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": false
     },
     {
@@ -664,7 +664,7 @@ window.STUDY_PROGRESS = {
      "text": "**Post:** \"I trained a GPT on my MacBook. Here's what it wrote.\"",
      "label": "Post",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": false
     },
     {
@@ -686,33 +686,33 @@ window.STUDY_PROGRESS = {
    "title": "Finish the GPT (light day)",
    "type": "light",
    "hours": 0,
-   "status": "upcoming",
+   "status": "partial",
    "file": "days/day07.md",
    "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
+    "done": "GPT training run. One LLM API account with a spend cap. Catch-up time.",
+    "blocked": "Nothing reported.",
+    "next": "Day 8: read the Claude tool use overview. Then start `llm.py`."
    },
    "items": [
     {
      "text": "**Build (if behind):** finish the Day 6 training run. Stop at the end of the day, with the best validation loss that you have.",
      "label": "Build (if behind)",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": true
     },
     {
      "text": "**Accounts:** create one LLM API account with a spend cap (by hand). Use local Ollama until then.",
      "label": "Accounts",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": false
     },
     {
      "text": "**Catch-up (if behind):** the dashboard catch-up queue, Builds first.",
      "label": "Catch-up (if behind)",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": true
     },
     {
@@ -748,7 +748,7 @@ window.STUDY_PROGRESS = {
    "title": "Calling models like an engineer (1 of 2)",
    "type": "core",
    "hours": 0,
-   "status": "upcoming",
+   "status": "today",
    "file": "days/day08.md",
    "log": {
     "done": "",

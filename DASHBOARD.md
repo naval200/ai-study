@@ -1,13 +1,13 @@
 # Dashboard — AI Study Plan — Days 1–47
 
-> Generated 2026-12-23 by study-coach. Don't edit by hand — run `/study-coach status`.
+> Generated 2026-12-25 by study-coach. Don't edit by hand — run `/study-coach status`.
 
 ## Where you are
 
-- **Day 6 of 47** · Wed 2026-12-23 · Week 1: Build the GPT
-- **Overall:** ███░░░░░░░░░░░░░░░░░ 14% (31/216 required items)
-- **Pace:** 🔴 **Behind** — 7 item(s) owed across 3 day(s)
-- **Streak:** 6 day(s) logged in a row
+- **Day 8 of 47** · Fri 2026-12-25 · Week 1: Calling models like an engineer (1 of 2)
+- **Overall:** ███░░░░░░░░░░░░░░░░░ 17% (36/216 required items)
+- **Pace:** 🔴 **Behind** — 10 item(s) owed across 5 day(s)
+- **Streak:** 8 day(s) logged in a row
 - **Extensions:** 1 taken · 1 extra day(s) (Day 4 +1)
 - **Exit test:** 0/9 (pass ≥ 7)
 - **Online:** https://naval200.github.io/ai-study/
@@ -29,16 +29,16 @@
 
 ## Today
 
-**Build the GPT** — `days/day06.md`
+**Calling models like an engineer (1 of 2)** — `days/day08.md`
 
-Start with (from Day 5's log): _Day 6: draw the GPT block with the shape at each arrow. Then start the GPT build._
+Start with (from Day 7's log): _Day 8: read the Claude tool use overview. Then start `llm.py`._
 
-- [ ] **Build:** a full GPT (embeddings, blocks, LayerNorm, residuals).
-- [ ] **Check:** compare your GPT with the Colab notebook from the Day 5 SLM video (link in its YouTube description). Write yours first, then diff.
-- [ ] **Build:** train it on Tiny Shakespeare on MPS. Hold out 10% and print the validation loss.
-- [ ] **Rust:** rustlings 86–90.
-- [ ] **Post:** "I trained a GPT on my MacBook. Here's what it wrote."
-- [ ] validation loss below about 2.0 and the samples look like play dialogue.
+- [ ] **Learn:** Claude tool use overview.
+- [ ] **Learn:** OpenTelemetry semantic conventions for generative AI (the gen_ai.* span attributes).
+- [ ] **Learn:** 15-min refresher only: `concepts/structured-outputs.md` (known from Forksome).
+- [ ] **Build:** w2-agent/llm.py — one client function with streaming and Pydantic structured output. Point it at an API model and at local Ollama.
+- [ ] **Rust:** rustlings 81–85. (moved from Day 4)
+- [ ] one function calls both models, and one structured extraction validates against its schema.
 
 ## Catch-up queue (goes to Sunday)
 
@@ -49,12 +49,15 @@ Start with (from Day 5's log): _Day 6: draw the GPT block with the shape at each
 - Day 2 · your bigram model samples name-like strings, and you can explain why cross-entropy is the loss.
 - Day 5 · **Post:** "Q, K, V explained with a library-search analogy."
 - Day 5 · you can draw the GPT block from memory (embeddings → N × [LayerNorm, attention, residual, LayerNorm, MLP, r…
+- Day 6 · **Rust:** rustlings 86–90.
+- Day 6 · validation loss below about 2.0 and the samples look like play dialogue.
+- Day 7 · the GPT code, the loss number and one sample are committed.
 
 ## Weekly scorecard
 
 | Week | Days done | Logged | Items | Hours (target 30-35) | Posts | Commits |
 |---|---|---|---|---|---|---|
-| 1 | 3/14 | 5 | 27/73 | 0 | 0 | 47 |
+| 1 | 3/14 | 7 | 32/73 | 0 | 1 | 49 |
 | 2 | 0/7 | 0 | 0/33 | 0 | 0 | – |
 | 3 | 0/7 | 0 | 0/29 | 0 | 0 | – |
 | 4 | 0/7 | 0 | 0/28 | 0 | 0 | – |
@@ -65,7 +68,7 @@ Start with (from Day 5's log): _Day 6: draw the GPT block with the shape at each
 ✅ done · 🟡 partial · ❌ missed · 👉 today · · upcoming · +N extended
 
 - **Setup:** 🟡 0
-- **Week 1:** ✅ 1  🟡 2  ✅ 3  ✅ 4 +1  🟡 5  👉 6  · 7  · 8  · 9  · 10  · 11  · 12  · 13  · 14
+- **Week 1:** ✅ 1  🟡 2  ✅ 3  ✅ 4 +1  🟡 5  🟡 6  🟡 7  👉 8  · 9  · 10  · 11  · 12  · 13  · 14
 - **Week 2:** · 15  · 16  · 17  · 18  · 19  · 20  · 21
 - **Week 3:** · 22  · 23  · 24  · 25  · 26  · 27  · 28
 - **Week 4:** · 29  · 30  · 31  · 32  · 33  · 34  · 35
@@ -100,9 +103,9 @@ Start with (from Day 5's log): _Day 6: draw the GPT block with the shape at each
 
 ## Recent log
 
+- **Day 7** (2026-12-24) — done: GPT training run. One LLM API account with a spend cap. Catch-up time. · blocked: Nothing reported.
+- **Day 6** (2026-12-23) — done: A full GPT (10.7M parameters, character level) in `projects/w1-gpt/gpt/simple-gpt.ipynb`, compared with the Colab notebook. Training on Tiny Shakespeare on MPS, with 10% held out. · blocked: Rustlings 86–90 is still open.
 - **Day 5** (2026-12-09) — done: Learn: the Vizuara SLM-from-scratch video and Raschka ch. 4. · blocked: Nothing reported. Rust, the Post and the GPT-block drawing are still open.
-- **Day 4** (2026-12-07) — done: Shape check before code. Scaled dot-product attention with a causal mask and multi-head attention, both with shape asserts. The causal-mask test passes. Multi-head output matches F.scaled_dot_product_attention within 1e-5. · blocked: Nothing. Rustlings 81–85 is still open.
-- **Day 3** (2026-10-21) — done: Learn — Raschka ch. 2. Build — sliding-window dataset, DataLoader and token plus position embedding, in `projects/w1-gpt/text-data/ch02_text_data.ipynb`. The notebook tests pass (sliding window, dataloader, embedding). Rust — rustlings 76–80 (80/94). · blocked: Comprehensive Rust Day 1 afternoon is open.
 
 ## Plan changes
 
