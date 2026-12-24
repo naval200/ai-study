@@ -5,7 +5,7 @@
 ## Where you are
 
 - **Day 8 of 47** · Fri 2026-12-25 · Week 1: Calling models like an engineer (1 of 2)
-- **Overall:** ███░░░░░░░░░░░░░░░░░ 17% (37/216 required items)
+- **Overall:** ███░░░░░░░░░░░░░░░░░ 17% (37/217 required items)
 - **Pace:** 🔴 **Behind** — 9 item(s) owed across 5 day(s)
 - **Streak:** 8 day(s) logged in a row
 - **Extensions:** 1 taken · 1 extra day(s) (Day 4 +1)
@@ -56,10 +56,10 @@ Start with (from Day 7's log): _Day 8: read the Claude tool use overview. Then s
 
 | Week | Days done | Logged | Items | Hours (target 30-35) | Posts | Commits |
 |---|---|---|---|---|---|---|
-| 1 | 3/14 | 7 | 33/73 | 0 | 1 | 50 |
-| 2 | 0/7 | 0 | 0/33 | 0 | 0 | – |
-| 3 | 0/7 | 0 | 0/29 | 0 | 0 | – |
-| 4 | 0/7 | 0 | 0/28 | 0 | 0 | – |
+| 1 | 3/14 | 7 | 33/71 | 0 | 1 | 51 |
+| 2 | 0/7 | 0 | 0/32 | 0 | 0 | – |
+| 3 | 0/7 | 0 | 0/32 | 0 | 0 | – |
+| 4 | 0/7 | 0 | 0/29 | 0 | 0 | – |
 | 5 | 0/12 | 0 | 0/46 | 0 | 0 | – |
 
 ## Calendar
@@ -80,7 +80,7 @@ Start with (from Day 7's log): _Day 8: read the Claude tool use overview. Then s
 - `░░░░░░░░░░░░` RLHF Book course (Nathan Lambert), selected lectures — 0/2 parts
 - `██████████░░` rustlings — 80/94 exercises
 - `░░░░░░░░░░░░` Build a Reasoning Model (From Scratch) (Raschka) — 0/4 chapters
-- `█████████░░░` Build a Large Language Model (From Scratch) (Raschka) — 3/4 chapters
+- `██████░░░░░░` Build a Large Language Model (From Scratch) (Raschka) — 3/6 chapters
 - `░░░░░░░░░░░░` Introduction to Information Retrieval (Manning, Raghavan & Schütze) — 0/2 chapters
 - `█████░░░░░░░` LLM Engineer's Handbook (Iusztin & Labonne) — 4/10 chapters
 
@@ -108,7 +108,7 @@ Start with (from Day 7's log): _Day 8: read the Claude tool use overview. Then s
 
 ## Plan changes
 
-- 17 change(s) logged · 1 goal change(s) · last: 2026-12-23 — Days 7–47 have a new order; dates and the end date (2 Feb 2027) do not change. Agent loop, traces and MCP (from Days 48–61 and 90–103) → Days 10–13. Hybrid search → Days 15–19. Agent evals → Days 20–28. Deploy and applications → Days 29–35. RLHF Book course: Lectures 11 and 12 core, 1 and 5 optional
+- 18 change(s) logged · 1 goal change(s) · last: 2026-12-25 — Two tracks: agent days and concept days alternate from Day 8 until the Raschka book ends on Day 18. Concept days: 9 (ch. 5), 11 (sampling), 13 (ch. 6), 16 and 18 (ch. 7). A Vizuara lesson can replace the reading on a concept day. From Day 19 the agent track runs every day. The end date does not change
 - 2 proposal(s) waiting for the next review
 
 ## Collected

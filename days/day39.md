@@ -2,21 +2,21 @@
 day: 39
 date: 2027-01-25
 week: 5
-title: Tokenizers
-type: core
+title: Launch write-up (light day)
+type: light
 hours: 0
 ---
 
-# Day 39 · Mon 25 Jan — Tokenizers
+# Day 39 · Mon 25 Jan — Launch write-up (light day)
 
 ## Plan
-- [ ] **Learn:** Karpathy, Let's build the GPT Tokenizer (2h13m, at 1.5×).
-- [ ] **Learn:** Play with Tiktokenizer.
-- [ ] **Build (stretch):** BPE train/encode/decode following minbpe.
-- [ ] **Apply:** two targeted applications.
+- [ ] **Catch-up (if behind):** the dashboard catch-up queue, Builds first.
+- [ ] **Write:** launch post, "A measured finance agent, end to end", and a 3-minute demo video.
+- [ ] **Rust (if behind):** catch-up only if behind.
+- [ ] **Decide:** set the order of Days 40–46 from the job-post gap list.
 
 ## Done when
-- [ ] you can explain why one word can become several tokens.
+- [ ] the write-up and the demo are public.
 
 ## Log
 - **Done:**
@@ -25,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Day 11 in the old order.
+Replan 2026-12-25 (two tracks): was Days 32 and 35.

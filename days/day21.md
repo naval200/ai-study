@@ -10,12 +10,13 @@ hours: 0
 # Day 21 · Thu 7 Jan — Week 2 write-up (light day)
 
 ## Plan
-- [ ] **Write:** blog post #2, "BM25 vs dense vs hybrid as an agent tool: real numbers".
-- [ ] **Review:** scorecard; README for w3-retrieval/.
+- [ ] **Write:** blog post #2, "A tool-calling agent from scratch, with traces".
+- [ ] **Review:** fill the scorecard; add a README to w2-agent/.
+- [ ] **Review (stretch):** the concept reviews that are due.
 - [ ] **Rust (if behind):** catch-up only if behind.
 
 ## Done when
-- [ ] the post is published.
+- [ ] the post is published and the repo is public.
 
 ## Log
 - **Done:**
@@ -23,3 +24,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-25 (two tracks): was Day 14.

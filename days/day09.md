@@ -2,20 +2,21 @@
 day: 9
 date: 2026-12-26
 week: 1
-title: Calling models (2 of 2): logs
+title: Concept · Finish Raschka ch. 5 (pretraining)
 type: core
 hours: 0
 ---
 
-# Day 9 · Sat 26 Dec — Calling models (2 of 2): logs
+# Day 9 · Sat 26 Dec — Concept: Finish Raschka ch. 5 (pretraining)
 
 ## Plan
-- [ ] **Build:** a JSONL log in llm.py: model, tokens in/out, time to first token (TTFT), tokens/sec and cost. Use the gen_ai.* names for the log fields.
+- [ ] **Learn:** Raschka, Build a Large Language Model (From Scratch), ch. 5: finish the chapter (loss, training loop, temperature, top-k, pretrained weights).
+- [ ] **Build:** load the pretrained GPT-2 weights into a GPT-2-size version of your model, as ch. 5 does.
 - [ ] **Rust:** rustlings 91–94 (done).
-- [ ] **Post:** "Every LLM call has four numbers: TTFT, tokens/sec, tokens, cost."
+- [ ] **Learn (alternative):** a Vizuara lesson on the same topic can replace the chapter reading. Use one of the two, not both. (stretch)
 
 ## Done when
-- [ ] 20 calls are logged with gen_ai.* field names.
+- [ ] the model with GPT-2 weights writes a readable paragraph, and you can explain why cross-entropy is its loss.
 
 ## Log
 - **Done:**
@@ -24,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Day 13 in the old order.
+Replan 2026-12-25 (two tracks): was Day 36; the TinyStories run is already done.

@@ -2,20 +2,21 @@
 day: 43
 date: 2027-01-29
 week: 5
-title: Reranking inside the agent
+title: Concept · Tokenizers
 type: core
 hours: 0
 ---
 
-# Day 43 · Fri 29 Jan — Reranking inside the agent
+# Day 43 · Fri 29 Jan — Concept: Tokenizers
 
 ## Plan
-- [ ] **Build:** add the reranker to the search tool. Run make eval before and after.
-- [ ] **Post:** "Better search did not always mean a better agent." (change the title to match your result)
+- [ ] **Learn:** Karpathy, Let's build the GPT Tokenizer (2h13m, at 1.5×).
+- [ ] **Learn:** Play with Tiktokenizer.
+- [ ] **Build (stretch):** BPE train/encode/decode following minbpe.
 - [ ] **Apply:** two targeted applications.
 
 ## Done when
-- [ ] one table shows the retrieval gain and the agent gain.
+- [ ] you can explain why one word can become several tokens.
 
 ## Log
 - **Done:**
@@ -24,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): new item.
+Replan 2026-12-25 (two tracks): was Day 39.

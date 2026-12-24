@@ -2,20 +2,21 @@
 day: 29
 date: 2027-01-15
 week: 4
-title: Agent UI
+title: Agent · Evals: graders
 type: core
 hours: 0
 ---
 
-# Day 29 · Fri 15 Jan — Agent UI
+# Day 29 · Fri 15 Jan — Agent: Evals: graders
 
 ## Plan
-- [ ] **Build:** a Next.js page: question box, streamed answer, clickable citations.
-- [ ] **Build:** a trace view: steps, tools, cost and latency for each answer.
+- [ ] **Learn:** LLM Engineer's Handbook ch. 7, Evaluating LLMs.
+- [ ] **Build:** code graders first: final answer, tool choice, arguments, step count.
+- [ ] **Build:** an LLM judge only where code cannot grade. Compare it with 20 labels that you make by hand.
 - [ ] **Rust:** gateway: a token-bucket rate limit.
 
 ## Done when
-- [ ] the full flow works locally from question to trace.
+- [ ] you know the judge agreement with your own labels.
 
 ## Log
 - **Done:**
@@ -24,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Day 39 in the old order.
+Replan 2026-12-25 (two tracks): was Day 23.

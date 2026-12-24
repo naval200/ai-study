@@ -2,20 +2,21 @@
 day: 35
 date: 2027-01-21
 week: 4
-title: Agent checkpoint (light day)
+title: Week 4 write-up (light day)
 type: light
 hours: 0
 ---
 
-# Day 35 · Thu 21 Jan — Agent checkpoint (light day)
+# Day 35 · Thu 21 Jan — Week 4 write-up (light day)
 
 ## Plan
-- [ ] **Review:** score the agent items in `exit-test.md`.
-- [ ] **Decide:** set the order of Days 36–47 from the job-post gap list.
+- [ ] **Write:** blog post #4, "How reliable is my agent? 40 tasks, 5 runs each".
+- [ ] **Review:** scorecard; README for w4-agent-evals/.
 - [ ] **Rust (if behind):** catch-up only if behind.
+- [ ] **Review:** score the agent items in `exit-test.md` that you can already show.
 
 ## Done when
-- [ ] the next 12 days have a confirmed order.
+- [ ] the post is published with the results table.
 
 ## Log
 - **Done:**
@@ -23,3 +24,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-25 (two tracks): was Days 28 and 35.

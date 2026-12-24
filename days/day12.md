@@ -2,21 +2,21 @@
 day: 12
 date: 2026-12-29
 week: 1
-title: Errors, retries and traces
+title: Agent · Tools and the agent loop (1 of 2)
 type: core
 hours: 0
 ---
 
-# Day 12 · Tue 29 Dec — Errors, retries and traces
+# Day 12 · Tue 29 Dec — Agent: Tools and the agent loop (1 of 2)
 
 ## Plan
-- [ ] **Learn:** ReAct paper: abstract, figure 1, section 2.
-- [ ] **Build:** return tool errors to the model; add retries with backoff and a timeout for each tool.
-- [ ] **Build:** one trace per run: each step, its input, output, tokens, cost and latency, with gen_ai.* names.
+- [ ] **Learn:** RLHF Book course, Lecture 11, Tool Use, Function Calling and the Road to Agents: parts 1 and 2 only (https://rlhfbook.com/teach/course/lec11-chap13-tools/). Skip part 3, training for tool use.
+- [ ] **Build:** a tool registry: name, JSON Schema, function. Validate the arguments before each call.
+- [ ] **Build:** two tools: a calculator and a market-data API.
 - [ ] **Rust:** Comprehensive Rust Day 2 afternoon.
 
 ## Done when
-- [ ] a forced tool failure shows in the trace, and the run recovers or stops cleanly.
+- [ ] a bad argument gives a clear tool error, not a crash.
 
 ## Log
 - **Done:**
@@ -25,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was in Days 48–61 in the old order.
+Replan 2026-12-25 (two tracks): was Day 10.

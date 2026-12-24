@@ -13,7 +13,6 @@ hours: 0
 - [ ] **Build:** a personal site with /projects and /blog.
 - [ ] **Build:** GitHub profile README with pinned repos.
 - [ ] **Build:** a LinkedIn headline and a one-page CV that lead with agents, retrieval and evals, with your numbers.
-- [ ] **Rust:** gateway README.
 
 ## Done when
 - [ ] site live, profiles and CV updated.
@@ -25,4 +24,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Day 45 in the old order.
+Replan 2026-12-25 (two tracks): was Day 33.

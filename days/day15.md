@@ -2,21 +2,22 @@
 day: 15
 date: 2027-01-01
 week: 2
-title: Lexical search on FiQA
+title: Agent · Tools and the agent loop (2 of 2)
 type: core
 hours: 0
 ---
 
-# Day 15 · Fri 1 Jan — Lexical search on FiQA
+# Day 15 · Fri 1 Jan — Agent: Tools and the agent loop (2 of 2)
 
 ## Plan
-- [ ] **Learn:** Introduction to IR ch. 11, the Okapi BM25 section.
-- [ ] **Build:** w3-retrieval/ — load FiQA and run a BM25 baseline with bm25s.
-- [ ] **Build:** score the baseline: nDCG@10, Recall@100 and MRR@10 with ranx.
+- [ ] **Learn:** Anthropic, Building Effective Agents, the agent part only.
+- [ ] **Build:** the agent loop without a framework: call the model, run the tools, append the results, repeat.
+- [ ] **Build:** a step budget and stop rules.
 - [ ] **Rust:** Comprehensive Rust Day 3 afternoon.
+- [ ] **Post:** "An agent is a while loop. Here is mine."
 
 ## Done when
-- [ ] baseline numbers are in results.csv.
+- [ ] the agent answers a question that needs both tools, and it stops at the step budget.
 
 ## Log
 - **Done:**
@@ -25,4 +26,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Days 23–24 in the old order.
+Replan 2026-12-25 (two tracks): was Day 11.

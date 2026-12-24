@@ -2,20 +2,20 @@
 day: 32
 date: 2027-01-18
 week: 4
-title: Buffer and launch write-up (light day)
-type: light
+title: Agent · Failure analysis and one fix
+type: core
 hours: 0
 ---
 
-# Day 32 · Mon 18 Jan — Buffer and launch write-up (light day)
+# Day 32 · Mon 18 Jan — Agent: Failure analysis and one fix
 
 ## Plan
-- [ ] **Catch-up (if behind):** the dashboard catch-up queue, Builds first.
-- [ ] **Write:** blog post #4, "A measured finance agent, end to end", and a 3-minute demo video.
-- [ ] **Rust (if behind):** catch-up only if behind.
+- [ ] **Build:** tag all failed runs. Fix the largest failure group. Run the eval again, then run the held-out tasks once.
+- [ ] **Rust:** gateway README.
+- [ ] **Post:** "One fix, measured: before and after."
 
 ## Done when
-- [ ] the write-up and the demo are public.
+- [ ] a before/after number on the held-out tasks, even if the fix did not help.
 
 ## Log
 - **Done:**
@@ -24,4 +24,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Day 44 in the old order.
+Replan 2026-12-25 (two tracks): was Day 26.

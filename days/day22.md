@@ -2,20 +2,22 @@
 day: 22
 date: 2027-01-08
 week: 3
-title: Agent evals: the task set
+title: Agent · Dense retrieval
 type: core
 hours: 0
 ---
 
-# Day 22 · Fri 8 Jan — Agent evals: the task set
+# Day 22 · Fri 8 Jan — Agent: Dense retrieval
 
 ## Plan
-- [ ] **Learn:** RLHF Book course, Lecture 12, The Evolution of Frontier Model Evaluation (https://rlhfbook.com/teach/course/lec12-chap16-evals/).
-- [ ] **Build:** w4-agent-evals/ — 40 tasks with a checkable result. Use the Day 20 failure tags to choose them. Hold out 10.
+- [ ] **Learn:** Sentence Transformers docs on semantic search and bi-encoders.
+- [ ] **Build:** embed the corpus on MPS with one small model (BAAI/bge-small-en-v1.5). Note the embedding time per 1,000 docs.
+- [ ] **Build:** exact search in NumPy; evaluate.
 - [ ] **Rust:** a tool-argument validator (serde + JSON Schema), part 1.
+- [ ] **Post:** "Keyword search vs meaning search: where each one fails."
 
 ## Done when
-- [ ] each task has an input, an expected result and a grader type.
+- [ ] dense numbers sit next to BM25 in results.csv, with 10 queries where they disagree.
 
 ## Log
 - **Done:**
@@ -24,4 +26,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Day 37 in the old order.
+Replan 2026-12-25 (two tracks): was Day 16.

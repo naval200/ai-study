@@ -2,20 +2,19 @@
 day: 36
 date: 2027-01-22
 week: 5
-title: Pretraining
+title: Agent · UI
 type: core
 hours: 0
 ---
 
-# Day 36 · Fri 22 Jan — Pretraining
+# Day 36 · Fri 22 Jan — Agent: UI
 
 ## Plan
-- [ ] **Learn:** Raschka ch. 5, Pretraining on Unlabeled Data (loss curves, temperature, top-k).
-- [ ] **Build:** switch the data to TinyStories (a 50–100 MB subset) and train a ~10M-parameter model.
-- [ ] **Apply:** two targeted applications.
+- [ ] **Build:** a Next.js page: question box, streamed answer, clickable citations.
+- [ ] **Build:** a trace view: steps, tools, cost and latency for each answer.
 
 ## Done when
-- [ ] a loss curve for the TinyStories run.
+- [ ] the full flow works locally from question to trace.
 
 ## Log
 - **Done:**
@@ -24,4 +23,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Day 8 in the old order.
+Replan 2026-12-25 (two tracks): was Day 29.

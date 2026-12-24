@@ -10,7 +10,7 @@ hours: 0
 # Day 46 · Mon 1 Feb — Research note or interview prep
 
 ## Plan
-- [ ] **Write:** turn the Day 27 note into a two-page proposal with your results, or do two mock interviews. Choose the one that is live.
+- [ ] **Write:** turn the Day 40 note into a two-page proposal with your results, or do two mock interviews. Choose the one that is live.
 - [ ] **Apply:** two targeted applications.
 
 ## Done when
@@ -23,4 +23,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): new item.
+Replan 2026-12-25 (two tracks): was Day 46.

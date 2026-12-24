@@ -2,22 +2,23 @@
 day: 11
 date: 2026-12-28
 week: 1
-title: Tools and the agent loop (2 of 2)
+title: Concept · Sampling
 type: core
 hours: 0
 ---
 
-# Day 11 · Mon 28 Dec — Tools and the agent loop (2 of 2)
+# Day 11 · Mon 28 Dec — Concept: Sampling
 
 ## Plan
-- [ ] **Learn:** Anthropic, Building Effective Agents, the agent part only.
-- [ ] **Build:** the agent loop without a framework: call the model, run the tools, append the results, repeat.
-- [ ] **Build:** a step budget and stop rules.
+- [ ] **Learn:** Build a Reasoning Model ch. 2, Generating Text with a Pre-trained LLM.
+- [ ] **Build:** temperature, top-k and top-p sampling, and a sampling comparison table.
 - [ ] **Rust:** Comprehensive Rust Day 2 morning.
-- [ ] **Post:** "An agent is a while loop. Here is mine."
+- [ ] **Post:** "Temperature, top-k, top-p: same model, three personalities."
+- [ ] **Apply:** two targeted applications.
+- [ ] **Learn (alternative):** a Vizuara lesson on the same topic can replace the chapter reading. Use one of the two, not both. (stretch)
 
 ## Done when
-- [ ] the agent answers a question that needs both tools, and it stops at the step budget.
+- [ ] you have a sampling comparison table for your GPT, and you can say what each setting changes.
 
 ## Log
 - **Done:**
@@ -26,4 +27,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was in Days 48–61 in the old order.
+Replan 2026-12-25 (two tracks): was Day 37.

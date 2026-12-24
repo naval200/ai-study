@@ -2,20 +2,21 @@
 day: 26
 date: 2027-01-12
 week: 3
-title: Failure analysis and one fix
+title: Agent · Read the traces
 type: core
 hours: 0
 ---
 
-# Day 26 · Tue 12 Jan — Failure analysis and one fix
+# Day 26 · Tue 12 Jan — Agent: Read the traces
 
 ## Plan
-- [ ] **Build:** tag all failed runs. Fix the largest failure group. Run the eval again, then run the held-out tasks once.
+- [ ] **Learn:** Hamel Husain, Your AI Product Needs Evals (the error-analysis parts).
+- [ ] **Build:** read 30 traces; tag each failure (wrong tool, bad argument, bad retrieval, wrong answer, no stop) and count them.
 - [ ] **Rust:** start rust/gateway with axum: a health route.
-- [ ] **Post:** "One fix, measured: before and after."
+- [ ] **Post:** "I read 30 agent traces by hand. Here is what broke."
 
 ## Done when
-- [ ] a before/after number on the held-out tasks, even if the fix did not help.
+- [ ] a failure taxonomy with counts.
 
 ## Log
 - **Done:**
@@ -24,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Day 31 in the old order.
+Replan 2026-12-25 (two tracks): was Day 20.

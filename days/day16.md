@@ -2,22 +2,21 @@
 day: 16
 date: 2027-01-02
 week: 2
-title: Dense retrieval
+title: Concept · Raschka ch. 7 (instruction fine-tuning, 1 of 2)
 type: core
 hours: 0
 ---
 
-# Day 16 · Sat 2 Jan — Dense retrieval
+# Day 16 · Sat 2 Jan — Concept: Raschka ch. 7 (instruction fine-tuning, 1 of 2)
 
 ## Plan
-- [ ] **Learn:** Sentence Transformers docs on semantic search and bi-encoders.
-- [ ] **Build:** embed the corpus on MPS with one small model (BAAI/bge-small-en-v1.5). Note the embedding time per 1,000 docs.
-- [ ] **Build:** exact search in NumPy; evaluate.
+- [ ] **Learn:** Raschka, Build a Large Language Model (From Scratch), ch. 7, first half: the instruction data, the prompt format, the batches and the loss mask.
+- [ ] **Build:** the instruction dataset and its data loader, with a shape check.
 - [ ] **Rust:** Comprehensive Rust Day 4 morning.
-- [ ] **Post:** "Keyword search vs meaning search: where each one fails."
+- [ ] **Learn (alternative):** a Vizuara lesson on the same topic can replace the chapter reading. Use one of the two, not both. (stretch)
 
 ## Done when
-- [ ] dense numbers sit next to BM25 in results.csv, with 10 queries where they disagree.
+- [ ] you can say which tokens count in the loss, and why the others do not.
 
 ## Log
 - **Done:**
@@ -26,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Day 25 in the old order.
+Replan 2026-12-25 (two tracks): new.

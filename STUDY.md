@@ -26,7 +26,7 @@ pages_url: https://naval200.github.io/ai-study/
 
 ## Goal
 
-Get hired as a remote LLM / AI engineer by building measured, public portfolio projects. Agents come first: a tool-calling agent with evals is live by Day 35, and applications start on Day 34. (Private constraints: `private.md`, not committed.)
+Get hired as a remote LLM / AI engineer by building measured, public portfolio projects. Agents come first: a tool-calling agent with evals is live by Day 38, and applications start on Day 34. (Private constraints: `private.md`, not committed.)
 
 ## Learner profile
 

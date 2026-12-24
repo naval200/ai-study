@@ -2,21 +2,21 @@
 day: 23
 date: 2027-01-09
 week: 3
-title: Agent evals: graders
+title: Agent · Qdrant
 type: core
 hours: 0
 ---
 
-# Day 23 · Sat 9 Jan — Agent evals: graders
+# Day 23 · Sat 9 Jan — Agent: Qdrant
 
 ## Plan
-- [ ] **Learn:** LLM Engineer's Handbook ch. 7, Evaluating LLMs.
-- [ ] **Build:** code graders first: final answer, tool choice, arguments, step count.
-- [ ] **Build:** an LLM judge only where code cannot grade. Compare it with 20 labels that you make by hand.
+- [ ] **Learn:** Qdrant Hybrid Queries docs.
+- [ ] **Build:** Qdrant in Docker; one collection with a named dense vector and a sparse BM25 vector (via FastEmbed).
+- [ ] **Build:** upsert the full corpus; query each vector type separately.
 - [ ] **Rust:** the validator, part 2.
 
 ## Done when
-- [ ] you know the judge agreement with your own labels.
+- [ ] both query types return results that you can compare with Days 20 and 22.
 
 ## Log
 - **Done:**
@@ -25,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Days 37–38 in the old order.
+Replan 2026-12-25 (two tracks): was Day 17.

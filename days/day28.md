@@ -10,12 +10,12 @@ hours: 0
 # Day 28 · Thu 14 Jan — Week 3 write-up (light day)
 
 ## Plan
-- [ ] **Write:** blog post #3, "How reliable is my agent? 40 tasks, 5 runs each".
-- [ ] **Review:** scorecard; README for w4-agent-evals/.
+- [ ] **Write:** blog post #3, "BM25 vs dense vs hybrid as an agent tool: real numbers".
+- [ ] **Review:** scorecard; README for w3-retrieval/.
 - [ ] **Rust (if behind):** catch-up only if behind.
 
 ## Done when
-- [ ] the post is published with the results table.
+- [ ] the post is published.
 
 ## Log
 - **Done:**
@@ -23,3 +23,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-25 (two tracks): was Day 21.

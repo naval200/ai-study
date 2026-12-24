@@ -2,21 +2,21 @@
 day: 20
 date: 2027-01-06
 week: 2
-title: Read the traces
+title: Agent · Lexical search on FiQA
 type: core
 hours: 0
 ---
 
-# Day 20 · Wed 6 Jan — Read the traces
+# Day 20 · Wed 6 Jan — Agent: Lexical search on FiQA
 
 ## Plan
-- [ ] **Learn:** Hamel Husain, Your AI Product Needs Evals (the error-analysis parts).
-- [ ] **Build:** read 30 traces; tag each failure (wrong tool, bad argument, bad retrieval, wrong answer, no stop) and count them.
+- [ ] **Learn:** Introduction to IR ch. 11, the Okapi BM25 section.
+- [ ] **Build:** w3-retrieval/ — load FiQA and run a BM25 baseline with bm25s.
+- [ ] **Build:** score the baseline: nDCG@10, Recall@100 and MRR@10 with ranx.
 - [ ] **Rust:** Tokio tutorial, first three sections.
-- [ ] **Post:** "I read 30 agent traces by hand. Here is what broke."
 
 ## Done when
-- [ ] a failure taxonomy with counts.
+- [ ] baseline numbers are in results.csv.
 
 ## Log
 - **Done:**
@@ -25,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Day 30 in the old order.
+Replan 2026-12-25 (two tracks): was Day 15.

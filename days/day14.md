@@ -10,12 +10,13 @@ hours: 0
 # Day 14 · Thu 31 Dec — Week 1 write-up (light day)
 
 ## Plan
-- [ ] **Write:** blog post #1, "A tool-calling agent from scratch, with traces".
-- [ ] **Review:** fill the scorecard; add a README to w1-gpt/ and w2-agent/.
+- [ ] **Write:** blog post #1, "I built a GPT from scratch on a MacBook", with your loss numbers and samples.
+- [ ] **Review:** fill the scorecard; add a README to w1-gpt/.
+- [ ] **Review (stretch):** the concept reviews that are due.
 - [ ] **Rust (if behind):** catch-up only if behind.
 
 ## Done when
-- [ ] the post is published and the repo is public.
+- [ ] the post is published.
 
 ## Log
 - **Done:**
@@ -23,3 +24,5 @@ hours: 0
 - **Tomorrow's first task:**
 
 ## Notes
+
+Replan 2026-12-25 (two tracks): new title; the agent post moved to Day 21.

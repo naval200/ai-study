@@ -2,22 +2,21 @@
 day: 30
 date: 2027-01-16
 week: 4
-title: Eval page and guardrails
+title: Agent · Repeated runs
 type: core
 hours: 0
 ---
 
-# Day 30 · Sat 16 Jan — Eval page and guardrails
+# Day 30 · Sat 16 Jan — Agent: Repeated runs
 
 ## Plan
-- [ ] **Build:** an /evals page that shows eval_report.json as charts.
-- [ ] **Build:** max-token and cost caps, and input limits.
-- [ ] **Build:** index into the Qdrant Cloud free tier.
+- [ ] **Learn:** τ-bench paper: abstract, and the part on the pass^k metric.
+- [ ] **Build:** run each task 5 times. Report pass rate, pass@k, pass^k, cost and latency, with an error range.
 - [ ] **Rust:** gateway records p50/p95 latency per route at /metrics.
-- [ ] **Post:** "The page that proves my agent works."
+- [ ] **Post:** "My agent passed once. Did it pass five times?"
 
 ## Done when
-- [ ] a run that reaches its cost cap stops with a clear message.
+- [ ] one table shows the average score and the reliability score side by side.
 
 ## Log
 - **Done:**
@@ -26,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Days 40–41 in the old order.
+Replan 2026-12-25 (two tracks): was Day 24.

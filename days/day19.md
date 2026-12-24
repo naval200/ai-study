@@ -2,20 +2,21 @@
 day: 19
 date: 2027-01-05
 week: 2
-title: Search as an agent tool
+title: Agent · MCP server
 type: core
 hours: 0
 ---
 
-# Day 19 · Tue 5 Jan — Search as an agent tool
+# Day 19 · Tue 5 Jan — Agent: MCP server
 
 ## Plan
-- [ ] **Build:** a search tool over the hybrid index. The agent answers with numbered citations.
-- [ ] **Build:** a "no good source found" reply when the evidence is weak.
+- [ ] **Learn:** the MCP docs: hosts, clients, servers and tools.
+- [ ] **Build:** expose your two tools through a small MCP server. Connect it to one existing MCP host.
 - [ ] **Rust:** Comprehensive Rust Concurrency, afternoon (async/await).
+- [ ] **Post:** "I put my agent tools behind MCP. What changed, and what did not."
 
 ## Done when
-- [ ] 10 sample questions return cited answers that you trust, with a trace for each one.
+- [ ] an MCP host lists your tools and calls one.
 
 ## Log
 - **Done:**
@@ -24,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Days 32 and 41 in the old order.
+Replan 2026-12-25 (two tracks): was Day 13.

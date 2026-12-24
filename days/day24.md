@@ -2,21 +2,21 @@
 day: 24
 date: 2027-01-10
 week: 3
-title: Repeated runs
+title: Agent · Hybrid search
 type: core
 hours: 0
 ---
 
-# Day 24 · Sun 10 Jan — Repeated runs
+# Day 24 · Sun 10 Jan — Agent: Hybrid search
 
 ## Plan
-- [ ] **Learn:** τ-bench paper: abstract, and the part on the pass^k metric.
-- [ ] **Build:** run each task 5 times. Report pass rate, pass@k, pass^k, cost and latency, with an error range.
+- [ ] **Learn:** the original Reciprocal Rank Fusion paper (two pages).
+- [ ] **Build:** hybrid search using Qdrant prefetch + RRF. Add p50 latency per method.
 - [ ] **Rust:** the validator: tests and a small CLI.
-- [ ] **Post:** "My agent passed once. Did it pass five times?"
+- [ ] **Post:** "Reciprocal Rank Fusion in one formula."
 
 ## Done when
-- [ ] one table shows the average score and the reliability score side by side.
+- [ ] a results table with BM25, dense and hybrid-RRF (nDCG@10, Recall@100, p50 ms).
 
 ## Log
 - **Done:**
@@ -25,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): new item.
+Replan 2026-12-25 (two tracks): was Day 18.

@@ -24,4 +24,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Days 46 and 62 in the old order.
+Replan 2026-12-25 (two tracks): was Day 34.

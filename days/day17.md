@@ -2,21 +2,21 @@
 day: 17
 date: 2027-01-03
 week: 2
-title: Qdrant
+title: Agent · Errors, retries and traces
 type: core
 hours: 0
 ---
 
-# Day 17 · Sun 3 Jan — Qdrant
+# Day 17 · Sun 3 Jan — Agent: Errors, retries and traces
 
 ## Plan
-- [ ] **Learn:** Qdrant Hybrid Queries docs.
-- [ ] **Build:** Qdrant in Docker; one collection with a named dense vector and a sparse BM25 vector (via FastEmbed).
-- [ ] **Build:** upsert the full corpus; query each vector type separately.
+- [ ] **Learn:** ReAct paper: abstract, figure 1, section 2.
+- [ ] **Build:** return tool errors to the model; add retries with backoff and a timeout for each tool.
+- [ ] **Build:** one trace per run: each step, its input, output, tokens, cost and latency, with gen_ai.* names.
 - [ ] **Rust:** Comprehensive Rust Day 4 afternoon (Fundamentals done).
 
 ## Done when
-- [ ] both query types return results that you can compare with Days 15–16.
+- [ ] a forced tool failure shows in the trace, and the run recovers or stops cleanly.
 
 ## Log
 - **Done:**
@@ -25,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Days 26–27 in the old order.
+Replan 2026-12-25 (two tracks): was Day 12.

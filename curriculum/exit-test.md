@@ -1,6 +1,6 @@
 # Day 47 exit test
 
-Pass at least 7 of 9 to move on to Days 48–77. Fewer than 7 means Days 48–54 close the gaps first. Score the agent items on Day 35 also.
+Pass at least 7 of 9 to move on to Days 48–77. Fewer than 7 means Days 48–54 close the gaps first. Score the agent items on Day 35 also, except the live URL (Day 38).
 
 - [ ] The finance agent is live at a public URL, with a trace view and an eval page
 - [ ] Four public repos: w1-gpt, w2-agent, w3-retrieval, w4-agent-evals

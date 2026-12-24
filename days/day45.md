@@ -10,8 +10,9 @@ hours: 0
 # Day 45 · Sun 31 Jan — Close the gap list
 
 ## Plan
-- [ ] **Build:** the Day 34 gap list, part 2.
+- [ ] **Build:** the largest item in the Day 34 gap list.
 - [ ] **Practice:** one agent system-design question and one evals question, out loud.
+- [ ] **Learn (stretch):** RLHF Book course, Lecture 1 (overview) and Lecture 5 (reasoning models).
 - [ ] **Apply:** two targeted applications.
 
 ## Done when
@@ -24,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): new item.
+Replan 2026-12-25 (two tracks): was Days 44–45.

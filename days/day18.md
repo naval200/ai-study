@@ -2,21 +2,21 @@
 day: 18
 date: 2027-01-04
 week: 2
-title: Hybrid search
+title: Concept · Raschka ch. 7 (instruction fine-tuning, 2 of 2)
 type: core
 hours: 0
 ---
 
-# Day 18 · Mon 4 Jan — Hybrid search
+# Day 18 · Mon 4 Jan — Concept: Raschka ch. 7 (instruction fine-tuning, 2 of 2)
 
 ## Plan
-- [ ] **Learn:** the original Reciprocal Rank Fusion paper (two pages).
-- [ ] **Build:** hybrid search using Qdrant prefetch + RRF. Add p50 latency per method.
+- [ ] **Learn:** Raschka, Build a Large Language Model (From Scratch), ch. 7, second half: the fine-tuning run and the evaluation of the answers.
+- [ ] **Build:** fine-tune the smallest model that fits your M1. Compare 10 answers before and after.
 - [ ] **Rust:** Comprehensive Rust Concurrency, morning (threads, channels, Send/Sync).
-- [ ] **Post:** "Reciprocal Rank Fusion in one formula."
+- [ ] **Learn (stretch):** RLHF Book course, Lecture 2, the instruction fine-tuning part only.
 
 ## Done when
-- [ ] a results table with BM25, dense and hybrid-RRF (nDCG@10, Recall@100, p50 ms).
+- [ ] the book is finished, and one table shows the 10 answers before and after.
 
 ## Log
 - **Done:**
@@ -25,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was Day 29 in the old order.
+Replan 2026-12-25 (two tracks): new.

@@ -22,7 +22,7 @@ window.STUDY_PROGRESS = {
  },
  "overall": {
   "done": 37,
-  "total": 216
+  "total": 217
  },
  "exit": {
   "done": 0,
@@ -128,29 +128,29 @@ window.STUDY_PROGRESS = {
  "weeks": {
   "1": {
    "title": "LLM fundamentals and the agent loop",
-   "goal": "By Day 14 you have a GPT you wrote yourself, one LLM client with logs, and a tool-calling agent without a framework: schema validation, retries, a step budget, stop rules, traces and a small MCP server."
+   "goal": "By Day 14 you have a GPT you wrote yourself, pretrained GPT-2 weights in your own code, a fine-tuned classifier, one LLM client with logs, and a tool registry."
   },
   "2": {
-   "title": "Search as an agent tool",
-   "goal": "By Day 21 your agent answers finance questions with a measured hybrid search tool over FiQA (57,638 finance forum posts, 648 test queries), cites its sources and leaves a trace for each run. Everything runs on the M1; Qdrant runs in Docker."
+   "title": "Agent loop, and the end of the Raschka book",
+   "goal": "By Day 18 you finish the Raschka book, with a model that you fine-tuned to follow instructions. By Day 21 you have a tool-calling agent without a framework: schema validation, retries, a step budget, stop rules, traces and a small MCP server. From Day 19 the agent track runs every day."
   },
   "3": {
-   "title": "Agent evals",
-   "goal": "By Day 28 you can say, with your own numbers, how often your agent succeeds, how reliable it is over repeated runs, and what breaks it. The same results feed a one-page research note."
+   "title": "Search as an agent tool",
+   "goal": "By Day 28 your agent answers finance questions with a measured hybrid search tool over FiQA (57,638 finance forum posts, 648 test queries), cites its sources and leaves a trace for each run. Everything runs on the M1; Qdrant runs in Docker."
   },
   "4": {
-   "title": "Ship and apply",
-   "goal": "By Day 35 the agent is live with an eval page (Portfolio #1), your profile leads with it, and the first applications are sent."
+   "title": "Agent evals and first applications",
+   "goal": "By Day 35 you can say, with your own numbers, how often your agent succeeds, how reliable it is over repeated runs, and what breaks it. Your profile shows these numbers, and the first applications are sent."
   },
   "5": {
-   "title": "Concepts and depth",
-   "goal": "These are the model-internals topics that moved from Weeks 1–2, plus reranking. Applications continue. The Day 34 gap list can change the order. The daily Rust block now goes to applications and interview practice."
+   "title": "Ship, then depth",
+   "goal": "By Day 38 the agent is live with an eval page (Portfolio #1). Then the KV cache, tokenizers and local inference fill the last model topics. Applications continue."
   }
  },
  "weekStats": {
   "1": {
    "posts": 1,
-   "commits": 50
+   "commits": 51
   },
   "2": {
    "posts": 0,
@@ -209,7 +209,7 @@ window.STUDY_PROGRESS = {
    "file": "books/build-an-llm-from-scratch.md",
    "title": "Build a Large Language Model (From Scratch) (Raschka)",
    "done": 3,
-   "total": 4,
+   "total": 6,
    "unit": "chapters"
   },
   {
@@ -807,11 +807,66 @@ window.STUDY_PROGRESS = {
    "extended": 0,
    "weekday": "Sat",
    "week": 1,
-   "title": "Calling models (2 of 2): logs",
+   "title": "Concept · Finish Raschka ch. 5 (pretraining)",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
    "file": "days/day09.md",
+   "log": {
+    "done": "",
+    "blocked": "",
+    "next": ""
+   },
+   "items": [
+    {
+     "text": "**Learn:** Raschka, Build a Large Language Model (From Scratch), ch. 5: finish the chapter (loss, training loop, temperature, top-k, pretrained weights).",
+     "label": "Learn",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Build:** load the pretrained GPT-2 weights into a GPT-2-size version of your model, as ch. 5 does.",
+     "label": "Build",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Rust:** rustlings 91–94 (done).",
+     "label": "Rust",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Learn (alternative):** a Vizuara lesson on the same topic can replace the chapter reading. Use one of the two, not both. (stretch)",
+     "label": "Learn (alternative)",
+     "section": "Plan",
+     "state": "todo",
+     "optional": true
+    },
+    {
+     "text": "the model with GPT-2 weights writes a readable paragraph, and you can explain why cross-entropy is its loss.",
+     "label": "Done when",
+     "section": "Done when",
+     "state": "todo",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "date": "2026-12-27",
+   "until": "2026-12-27",
+   "extended": 0,
+   "weekday": "Sun",
+   "week": 1,
+   "title": "Agent · Calling models (2 of 2): logs",
+   "type": "core",
+   "hours": 0,
+   "status": "upcoming",
+   "file": "days/day10.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -826,7 +881,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Rust:** rustlings 91–94 (done).",
+     "text": "**Rust:** Comprehensive Rust Day 1 afternoon.",
      "label": "Rust",
      "section": "Plan",
      "state": "todo",
@@ -849,17 +904,86 @@ window.STUDY_PROGRESS = {
    ]
   },
   {
-   "day": 10,
-   "date": "2026-12-27",
-   "until": "2026-12-27",
+   "day": 11,
+   "date": "2026-12-28",
+   "until": "2026-12-28",
    "extended": 0,
-   "weekday": "Sun",
+   "weekday": "Mon",
    "week": 1,
-   "title": "Tools and the agent loop (1 of 2)",
+   "title": "Concept · Sampling",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
-   "file": "days/day10.md",
+   "file": "days/day11.md",
+   "log": {
+    "done": "",
+    "blocked": "",
+    "next": ""
+   },
+   "items": [
+    {
+     "text": "**Learn:** Build a Reasoning Model ch. 2, Generating Text with a Pre-trained LLM.",
+     "label": "Learn",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Build:** temperature, top-k and top-p sampling, and a sampling comparison table.",
+     "label": "Build",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Rust:** Comprehensive Rust Day 2 morning.",
+     "label": "Rust",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Post:** \"Temperature, top-k, top-p: same model, three personalities.\"",
+     "label": "Post",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Apply:** two targeted applications.",
+     "label": "Apply",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Learn (alternative):** a Vizuara lesson on the same topic can replace the chapter reading. Use one of the two, not both. (stretch)",
+     "label": "Learn (alternative)",
+     "section": "Plan",
+     "state": "todo",
+     "optional": true
+    },
+    {
+     "text": "you have a sampling comparison table for your GPT, and you can say what each setting changes.",
+     "label": "Done when",
+     "section": "Done when",
+     "state": "todo",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "day": 12,
+   "date": "2026-12-29",
+   "until": "2026-12-29",
+   "extended": 0,
+   "weekday": "Tue",
+   "week": 1,
+   "title": "Agent · Tools and the agent loop (1 of 2)",
+   "type": "core",
+   "hours": 0,
+   "status": "upcoming",
+   "file": "days/day12.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -888,7 +1012,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Rust:** Comprehensive Rust Day 1 afternoon.",
+     "text": "**Rust:** Comprehensive Rust Day 2 afternoon.",
      "label": "Rust",
      "section": "Plan",
      "state": "todo",
@@ -904,17 +1028,127 @@ window.STUDY_PROGRESS = {
    ]
   },
   {
-   "day": 11,
-   "date": "2026-12-28",
-   "until": "2026-12-28",
+   "day": 13,
+   "date": "2026-12-30",
+   "until": "2026-12-30",
    "extended": 0,
-   "weekday": "Mon",
+   "weekday": "Wed",
    "week": 1,
-   "title": "Tools and the agent loop (2 of 2)",
+   "title": "Concept · Raschka ch. 6 (fine-tune a classifier)",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
-   "file": "days/day11.md",
+   "file": "days/day13.md",
+   "log": {
+    "done": "",
+    "blocked": "",
+    "next": ""
+   },
+   "items": [
+    {
+     "text": "**Learn:** Raschka, Build a Large Language Model (From Scratch), ch. 6, Finetuning for Text Classification.",
+     "label": "Learn",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Build:** replace the output head and fine-tune on the spam data from the chapter. Print the test accuracy.",
+     "label": "Build",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Rust:** Comprehensive Rust Day 3 morning.",
+     "label": "Rust",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Learn (alternative):** a Vizuara lesson on the same topic can replace the chapter reading. Use one of the two, not both. (stretch)",
+     "label": "Learn (alternative)",
+     "section": "Plan",
+     "state": "todo",
+     "optional": true
+    },
+    {
+     "text": "you have a test accuracy, and you can say which layers you trained and why.",
+     "label": "Done when",
+     "section": "Done when",
+     "state": "todo",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "day": 14,
+   "date": "2026-12-31",
+   "until": "2026-12-31",
+   "extended": 0,
+   "weekday": "Thu",
+   "week": 1,
+   "title": "Week 1 write-up (light day)",
+   "type": "light",
+   "hours": 0,
+   "status": "upcoming",
+   "file": "days/day14.md",
+   "log": {
+    "done": "",
+    "blocked": "",
+    "next": ""
+   },
+   "items": [
+    {
+     "text": "**Write:** blog post #1, \"I built a GPT from scratch on a MacBook\", with your loss numbers and samples.",
+     "label": "Write",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Review:** fill the scorecard; add a README to w1-gpt/.",
+     "label": "Review",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Review (stretch):** the concept reviews that are due.",
+     "label": "Review (stretch)",
+     "section": "Plan",
+     "state": "todo",
+     "optional": true
+    },
+    {
+     "text": "**Rust (if behind):** catch-up only if behind.",
+     "label": "Rust (if behind)",
+     "section": "Plan",
+     "state": "todo",
+     "optional": true
+    },
+    {
+     "text": "the post is published.",
+     "label": "Done when",
+     "section": "Done when",
+     "state": "todo",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "day": 15,
+   "date": "2027-01-01",
+   "until": "2027-01-01",
+   "extended": 0,
+   "weekday": "Fri",
+   "week": 2,
+   "title": "Agent · Tools and the agent loop (2 of 2)",
+   "type": "core",
+   "hours": 0,
+   "status": "upcoming",
+   "file": "days/day15.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -943,7 +1177,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Rust:** Comprehensive Rust Day 2 morning.",
+     "text": "**Rust:** Comprehensive Rust Day 3 afternoon.",
      "label": "Rust",
      "section": "Plan",
      "state": "todo",
@@ -966,17 +1200,72 @@ window.STUDY_PROGRESS = {
    ]
   },
   {
-   "day": 12,
-   "date": "2026-12-29",
-   "until": "2026-12-29",
+   "day": 16,
+   "date": "2027-01-02",
+   "until": "2027-01-02",
    "extended": 0,
-   "weekday": "Tue",
-   "week": 1,
-   "title": "Errors, retries and traces",
+   "weekday": "Sat",
+   "week": 2,
+   "title": "Concept · Raschka ch. 7 (instruction fine-tuning, 1 of 2)",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
-   "file": "days/day12.md",
+   "file": "days/day16.md",
+   "log": {
+    "done": "",
+    "blocked": "",
+    "next": ""
+   },
+   "items": [
+    {
+     "text": "**Learn:** Raschka, Build a Large Language Model (From Scratch), ch. 7, first half: the instruction data, the prompt format, the batches and the loss mask.",
+     "label": "Learn",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Build:** the instruction dataset and its data loader, with a shape check.",
+     "label": "Build",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Rust:** Comprehensive Rust Day 4 morning.",
+     "label": "Rust",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Learn (alternative):** a Vizuara lesson on the same topic can replace the chapter reading. Use one of the two, not both. (stretch)",
+     "label": "Learn (alternative)",
+     "section": "Plan",
+     "state": "todo",
+     "optional": true
+    },
+    {
+     "text": "you can say which tokens count in the loss, and why the others do not.",
+     "label": "Done when",
+     "section": "Done when",
+     "state": "todo",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "day": 17,
+   "date": "2027-01-03",
+   "until": "2027-01-03",
+   "extended": 0,
+   "weekday": "Sun",
+   "week": 2,
+   "title": "Agent · Errors, retries and traces",
+   "type": "core",
+   "hours": 0,
+   "status": "upcoming",
+   "file": "days/day17.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -1005,7 +1294,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Rust:** Comprehensive Rust Day 2 afternoon.",
+     "text": "**Rust:** Comprehensive Rust Day 4 afternoon (Fundamentals done).",
      "label": "Rust",
      "section": "Plan",
      "state": "todo",
@@ -1021,17 +1310,72 @@ window.STUDY_PROGRESS = {
    ]
   },
   {
-   "day": 13,
-   "date": "2026-12-30",
-   "until": "2026-12-30",
+   "day": 18,
+   "date": "2027-01-04",
+   "until": "2027-01-04",
    "extended": 0,
-   "weekday": "Wed",
-   "week": 1,
-   "title": "MCP server",
+   "weekday": "Mon",
+   "week": 2,
+   "title": "Concept · Raschka ch. 7 (instruction fine-tuning, 2 of 2)",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
-   "file": "days/day13.md",
+   "file": "days/day18.md",
+   "log": {
+    "done": "",
+    "blocked": "",
+    "next": ""
+   },
+   "items": [
+    {
+     "text": "**Learn:** Raschka, Build a Large Language Model (From Scratch), ch. 7, second half: the fine-tuning run and the evaluation of the answers.",
+     "label": "Learn",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Build:** fine-tune the smallest model that fits your M1. Compare 10 answers before and after.",
+     "label": "Build",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Rust:** Comprehensive Rust Concurrency, morning (threads, channels, Send/Sync).",
+     "label": "Rust",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Learn (stretch):** RLHF Book course, Lecture 2, the instruction fine-tuning part only.",
+     "label": "Learn (stretch)",
+     "section": "Plan",
+     "state": "todo",
+     "optional": true
+    },
+    {
+     "text": "the book is finished, and one table shows the 10 answers before and after.",
+     "label": "Done when",
+     "section": "Done when",
+     "state": "todo",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "day": 19,
+   "date": "2027-01-05",
+   "until": "2027-01-05",
+   "extended": 0,
+   "weekday": "Tue",
+   "week": 2,
+   "title": "Agent · MCP server",
+   "type": "core",
+   "hours": 0,
+   "status": "upcoming",
+   "file": "days/day19.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -1053,7 +1397,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Rust:** Comprehensive Rust Day 3 morning.",
+     "text": "**Rust:** Comprehensive Rust Concurrency, afternoon (async/await).",
      "label": "Rust",
      "section": "Plan",
      "state": "todo",
@@ -1076,65 +1420,17 @@ window.STUDY_PROGRESS = {
    ]
   },
   {
-   "day": 14,
-   "date": "2026-12-31",
-   "until": "2026-12-31",
+   "day": 20,
+   "date": "2027-01-06",
+   "until": "2027-01-06",
    "extended": 0,
-   "weekday": "Thu",
-   "week": 1,
-   "title": "Week 1 write-up (light day)",
-   "type": "light",
-   "hours": 0,
-   "status": "upcoming",
-   "file": "days/day14.md",
-   "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
-   },
-   "items": [
-    {
-     "text": "**Write:** blog post #1, \"A tool-calling agent from scratch, with traces\".",
-     "label": "Write",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Review:** fill the scorecard; add a README to w1-gpt/ and w2-agent/.",
-     "label": "Review",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Rust (if behind):** catch-up only if behind.",
-     "label": "Rust (if behind)",
-     "section": "Plan",
-     "state": "todo",
-     "optional": true
-    },
-    {
-     "text": "the post is published and the repo is public.",
-     "label": "Done when",
-     "section": "Done when",
-     "state": "todo",
-     "optional": false
-    }
-   ]
-  },
-  {
-   "day": 15,
-   "date": "2027-01-01",
-   "until": "2027-01-01",
-   "extended": 0,
-   "weekday": "Fri",
+   "weekday": "Wed",
    "week": 2,
-   "title": "Lexical search on FiQA",
+   "title": "Agent · Lexical search on FiQA",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
-   "file": "days/day15.md",
+   "file": "days/day20.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -1163,7 +1459,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Rust:** Comprehensive Rust Day 3 afternoon.",
+     "text": "**Rust:** Tokio tutorial, first three sections.",
      "label": "Rust",
      "section": "Plan",
      "state": "todo",
@@ -1179,17 +1475,72 @@ window.STUDY_PROGRESS = {
    ]
   },
   {
-   "day": 16,
-   "date": "2027-01-02",
-   "until": "2027-01-02",
+   "day": 21,
+   "date": "2027-01-07",
+   "until": "2027-01-07",
    "extended": 0,
-   "weekday": "Sat",
+   "weekday": "Thu",
    "week": 2,
-   "title": "Dense retrieval",
+   "title": "Week 2 write-up (light day)",
+   "type": "light",
+   "hours": 0,
+   "status": "upcoming",
+   "file": "days/day21.md",
+   "log": {
+    "done": "",
+    "blocked": "",
+    "next": ""
+   },
+   "items": [
+    {
+     "text": "**Write:** blog post #2, \"A tool-calling agent from scratch, with traces\".",
+     "label": "Write",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Review:** fill the scorecard; add a README to w2-agent/.",
+     "label": "Review",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Review (stretch):** the concept reviews that are due.",
+     "label": "Review (stretch)",
+     "section": "Plan",
+     "state": "todo",
+     "optional": true
+    },
+    {
+     "text": "**Rust (if behind):** catch-up only if behind.",
+     "label": "Rust (if behind)",
+     "section": "Plan",
+     "state": "todo",
+     "optional": true
+    },
+    {
+     "text": "the post is published and the repo is public.",
+     "label": "Done when",
+     "section": "Done when",
+     "state": "todo",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "day": 22,
+   "date": "2027-01-08",
+   "until": "2027-01-08",
+   "extended": 0,
+   "weekday": "Fri",
+   "week": 3,
+   "title": "Agent · Dense retrieval",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
-   "file": "days/day16.md",
+   "file": "days/day22.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -1218,7 +1569,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Rust:** Comprehensive Rust Day 4 morning.",
+     "text": "**Rust:** a tool-argument validator (serde + JSON Schema), part 1.",
      "label": "Rust",
      "section": "Plan",
      "state": "todo",
@@ -1241,17 +1592,17 @@ window.STUDY_PROGRESS = {
    ]
   },
   {
-   "day": 17,
-   "date": "2027-01-03",
-   "until": "2027-01-03",
+   "day": 23,
+   "date": "2027-01-09",
+   "until": "2027-01-09",
    "extended": 0,
-   "weekday": "Sun",
-   "week": 2,
-   "title": "Qdrant",
+   "weekday": "Sat",
+   "week": 3,
+   "title": "Agent · Qdrant",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
-   "file": "days/day17.md",
+   "file": "days/day23.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -1280,14 +1631,14 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Rust:** Comprehensive Rust Day 4 afternoon (Fundamentals done).",
+     "text": "**Rust:** the validator, part 2.",
      "label": "Rust",
      "section": "Plan",
      "state": "todo",
      "optional": false
     },
     {
-     "text": "both query types return results that you can compare with Days 15–16.",
+     "text": "both query types return results that you can compare with Days 20 and 22.",
      "label": "Done when",
      "section": "Done when",
      "state": "todo",
@@ -1296,17 +1647,17 @@ window.STUDY_PROGRESS = {
    ]
   },
   {
-   "day": 18,
-   "date": "2027-01-04",
-   "until": "2027-01-04",
+   "day": 24,
+   "date": "2027-01-10",
+   "until": "2027-01-10",
    "extended": 0,
-   "weekday": "Mon",
-   "week": 2,
-   "title": "Hybrid search",
+   "weekday": "Sun",
+   "week": 3,
+   "title": "Agent · Hybrid search",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
-   "file": "days/day18.md",
+   "file": "days/day24.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -1328,7 +1679,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Rust:** Comprehensive Rust Concurrency, morning (threads, channels, Send/Sync).",
+     "text": "**Rust:** the validator: tests and a small CLI.",
      "label": "Rust",
      "section": "Plan",
      "state": "todo",
@@ -1351,17 +1702,17 @@ window.STUDY_PROGRESS = {
    ]
   },
   {
-   "day": 19,
-   "date": "2027-01-05",
-   "until": "2027-01-05",
+   "day": 25,
+   "date": "2027-01-11",
+   "until": "2027-01-11",
    "extended": 0,
-   "weekday": "Tue",
-   "week": 2,
-   "title": "Search as an agent tool",
+   "weekday": "Mon",
+   "week": 3,
+   "title": "Agent · Search as an agent tool",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
-   "file": "days/day19.md",
+   "file": "days/day25.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -1383,7 +1734,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Rust:** Comprehensive Rust Concurrency, afternoon (async/await).",
+     "text": "**Rust:** publish the validator.",
      "label": "Rust",
      "section": "Plan",
      "state": "todo",
@@ -1399,17 +1750,17 @@ window.STUDY_PROGRESS = {
    ]
   },
   {
-   "day": 20,
-   "date": "2027-01-06",
-   "until": "2027-01-06",
+   "day": 26,
+   "date": "2027-01-12",
+   "until": "2027-01-12",
    "extended": 0,
-   "weekday": "Wed",
-   "week": 2,
-   "title": "Read the traces",
+   "weekday": "Tue",
+   "week": 3,
+   "title": "Agent · Read the traces",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
-   "file": "days/day20.md",
+   "file": "days/day26.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -1431,7 +1782,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Rust:** Tokio tutorial, first three sections.",
+     "text": "**Rust:** start rust/gateway with axum: a health route.",
      "label": "Rust",
      "section": "Plan",
      "state": "todo",
@@ -1454,17 +1805,17 @@ window.STUDY_PROGRESS = {
    ]
   },
   {
-   "day": 21,
-   "date": "2027-01-07",
-   "until": "2027-01-07",
+   "day": 27,
+   "date": "2027-01-13",
+   "until": "2027-01-13",
    "extended": 0,
-   "weekday": "Thu",
-   "week": 2,
-   "title": "Week 2 write-up (light day)",
-   "type": "light",
+   "weekday": "Wed",
+   "week": 3,
+   "title": "Agent · Evals: the task set",
+   "type": "core",
    "hours": 0,
    "status": "upcoming",
-   "file": "days/day21.md",
+   "file": "days/day27.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -1472,7 +1823,55 @@ window.STUDY_PROGRESS = {
    },
    "items": [
     {
-     "text": "**Write:** blog post #2, \"BM25 vs dense vs hybrid as an agent tool: real numbers\".",
+     "text": "**Learn:** RLHF Book course, Lecture 12, The Evolution of Frontier Model Evaluation (https://rlhfbook.com/teach/course/lec12-chap16-evals/).",
+     "label": "Learn",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Build:** w4-agent-evals/ — 40 tasks with a checkable result. Use the Day 26 failure tags to choose them. Hold out 10.",
+     "label": "Build",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Rust:** gateway: a route that forwards to the Python agent and passes the stream through.",
+     "label": "Rust",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "each task has an input, an expected result and a grader type.",
+     "label": "Done when",
+     "section": "Done when",
+     "state": "todo",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "day": 28,
+   "date": "2027-01-14",
+   "until": "2027-01-14",
+   "extended": 0,
+   "weekday": "Thu",
+   "week": 3,
+   "title": "Week 3 write-up (light day)",
+   "type": "light",
+   "hours": 0,
+   "status": "upcoming",
+   "file": "days/day28.md",
+   "log": {
+    "done": "",
+    "blocked": "",
+    "next": ""
+   },
+   "items": [
+    {
+     "text": "**Write:** blog post #3, \"BM25 vs dense vs hybrid as an agent tool: real numbers\".",
      "label": "Write",
      "section": "Plan",
      "state": "todo",
@@ -1502,65 +1901,17 @@ window.STUDY_PROGRESS = {
    ]
   },
   {
-   "day": 22,
-   "date": "2027-01-08",
-   "until": "2027-01-08",
+   "day": 29,
+   "date": "2027-01-15",
+   "until": "2027-01-15",
    "extended": 0,
    "weekday": "Fri",
-   "week": 3,
-   "title": "Agent evals: the task set",
+   "week": 4,
+   "title": "Agent · Evals: graders",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
-   "file": "days/day22.md",
-   "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
-   },
-   "items": [
-    {
-     "text": "**Learn:** RLHF Book course, Lecture 12, The Evolution of Frontier Model Evaluation (https://rlhfbook.com/teach/course/lec12-chap16-evals/).",
-     "label": "Learn",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Build:** w4-agent-evals/ — 40 tasks with a checkable result. Use the Day 20 failure tags to choose them. Hold out 10.",
-     "label": "Build",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Rust:** a tool-argument validator (serde + JSON Schema), part 1.",
-     "label": "Rust",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "each task has an input, an expected result and a grader type.",
-     "label": "Done when",
-     "section": "Done when",
-     "state": "todo",
-     "optional": false
-    }
-   ]
-  },
-  {
-   "day": 23,
-   "date": "2027-01-09",
-   "until": "2027-01-09",
-   "extended": 0,
-   "weekday": "Sat",
-   "week": 3,
-   "title": "Agent evals: graders",
-   "type": "core",
-   "hours": 0,
-   "status": "upcoming",
-   "file": "days/day23.md",
+   "file": "days/day29.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -1589,7 +1940,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Rust:** the validator, part 2.",
+     "text": "**Rust:** gateway: a token-bucket rate limit.",
      "label": "Rust",
      "section": "Plan",
      "state": "todo",
@@ -1605,17 +1956,17 @@ window.STUDY_PROGRESS = {
    ]
   },
   {
-   "day": 24,
-   "date": "2027-01-10",
-   "until": "2027-01-10",
+   "day": 30,
+   "date": "2027-01-16",
+   "until": "2027-01-16",
    "extended": 0,
-   "weekday": "Sun",
-   "week": 3,
-   "title": "Repeated runs",
+   "weekday": "Sat",
+   "week": 4,
+   "title": "Agent · Repeated runs",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
-   "file": "days/day24.md",
+   "file": "days/day30.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -1637,7 +1988,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Rust:** the validator: tests and a small CLI.",
+     "text": "**Rust:** gateway records p50/p95 latency per route at /metrics.",
      "label": "Rust",
      "section": "Plan",
      "state": "todo",
@@ -1660,17 +2011,17 @@ window.STUDY_PROGRESS = {
    ]
   },
   {
-   "day": 25,
-   "date": "2027-01-11",
-   "until": "2027-01-11",
+   "day": 31,
+   "date": "2027-01-17",
+   "until": "2027-01-17",
    "extended": 0,
-   "weekday": "Mon",
-   "week": 3,
-   "title": "Compare configurations",
+   "weekday": "Sun",
+   "week": 4,
+   "title": "Agent · Compare configurations",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
-   "file": "days/day25.md",
+   "file": "days/day31.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -1692,323 +2043,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Rust:** publish the validator.",
-     "label": "Rust",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
      "text": "one command runs the eval, and the report names each setup.",
-     "label": "Done when",
-     "section": "Done when",
-     "state": "todo",
-     "optional": false
-    }
-   ]
-  },
-  {
-   "day": 26,
-   "date": "2027-01-12",
-   "until": "2027-01-12",
-   "extended": 0,
-   "weekday": "Tue",
-   "week": 3,
-   "title": "Failure analysis and one fix",
-   "type": "core",
-   "hours": 0,
-   "status": "upcoming",
-   "file": "days/day26.md",
-   "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
-   },
-   "items": [
-    {
-     "text": "**Build:** tag all failed runs. Fix the largest failure group. Run the eval again, then run the held-out tasks once.",
-     "label": "Build",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Rust:** start rust/gateway with axum: a health route.",
-     "label": "Rust",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Post:** \"One fix, measured: before and after.\"",
-     "label": "Post",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "a before/after number on the held-out tasks, even if the fix did not help.",
-     "label": "Done when",
-     "section": "Done when",
-     "state": "todo",
-     "optional": false
-    }
-   ]
-  },
-  {
-   "day": 27,
-   "date": "2027-01-13",
-   "until": "2027-01-13",
-   "extended": 0,
-   "weekday": "Wed",
-   "week": 3,
-   "title": "Research question",
-   "type": "core",
-   "hours": 0,
-   "status": "upcoming",
-   "file": "days/day27.md",
-   "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
-   },
-   "items": [
-    {
-     "text": "**Read:** three recent papers on agent evaluation. For each one, write the claim, the method and one gap.",
-     "label": "Read",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Write:** a one-page research note: question, hypothesis, baseline, metric, and the evidence that you have from Days 24–26.",
-     "label": "Write",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Rust:** gateway: a route that forwards to the Python agent and passes the stream through.",
-     "label": "Rust",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "a reader can say what result would prove the hypothesis wrong.",
-     "label": "Done when",
-     "section": "Done when",
-     "state": "todo",
-     "optional": false
-    }
-   ]
-  },
-  {
-   "day": 28,
-   "date": "2027-01-14",
-   "until": "2027-01-14",
-   "extended": 0,
-   "weekday": "Thu",
-   "week": 3,
-   "title": "Week 3 write-up (light day)",
-   "type": "light",
-   "hours": 0,
-   "status": "upcoming",
-   "file": "days/day28.md",
-   "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
-   },
-   "items": [
-    {
-     "text": "**Write:** blog post #3, \"How reliable is my agent? 40 tasks, 5 runs each\".",
-     "label": "Write",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Review:** scorecard; README for w4-agent-evals/.",
-     "label": "Review",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Rust (if behind):** catch-up only if behind.",
-     "label": "Rust (if behind)",
-     "section": "Plan",
-     "state": "todo",
-     "optional": true
-    },
-    {
-     "text": "the post is published with the results table.",
-     "label": "Done when",
-     "section": "Done when",
-     "state": "todo",
-     "optional": false
-    }
-   ]
-  },
-  {
-   "day": 29,
-   "date": "2027-01-15",
-   "until": "2027-01-15",
-   "extended": 0,
-   "weekday": "Fri",
-   "week": 4,
-   "title": "Agent UI",
-   "type": "core",
-   "hours": 0,
-   "status": "upcoming",
-   "file": "days/day29.md",
-   "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
-   },
-   "items": [
-    {
-     "text": "**Build:** a Next.js page: question box, streamed answer, clickable citations.",
-     "label": "Build",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Build:** a trace view: steps, tools, cost and latency for each answer.",
-     "label": "Build",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Rust:** gateway: a token-bucket rate limit.",
-     "label": "Rust",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "the full flow works locally from question to trace.",
-     "label": "Done when",
-     "section": "Done when",
-     "state": "todo",
-     "optional": false
-    }
-   ]
-  },
-  {
-   "day": 30,
-   "date": "2027-01-16",
-   "until": "2027-01-16",
-   "extended": 0,
-   "weekday": "Sat",
-   "week": 4,
-   "title": "Eval page and guardrails",
-   "type": "core",
-   "hours": 0,
-   "status": "upcoming",
-   "file": "days/day30.md",
-   "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
-   },
-   "items": [
-    {
-     "text": "**Build:** an /evals page that shows eval_report.json as charts.",
-     "label": "Build",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Build:** max-token and cost caps, and input limits.",
-     "label": "Build",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Build:** index into the Qdrant Cloud free tier.",
-     "label": "Build",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Rust:** gateway records p50/p95 latency per route at /metrics.",
-     "label": "Rust",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Post:** \"The page that proves my agent works.\"",
-     "label": "Post",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "a run that reaches its cost cap stops with a clear message.",
-     "label": "Done when",
-     "section": "Done when",
-     "state": "todo",
-     "optional": false
-    }
-   ]
-  },
-  {
-   "day": 31,
-   "date": "2027-01-17",
-   "until": "2027-01-17",
-   "extended": 0,
-   "weekday": "Sun",
-   "week": 4,
-   "title": "Deploy",
-   "type": "core",
-   "hours": 0,
-   "status": "upcoming",
-   "file": "days/day31.md",
-   "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
-   },
-   "items": [
-    {
-     "text": "**Build:** the backend on Fly.io or Render; the front end on Vercel; spend caps on every API key.",
-     "label": "Build",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Build:** a README with an architecture diagram, the results table and local setup steps.",
-     "label": "Build",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Rust (stretch):** gateway deployed in front of the backend.",
-     "label": "Rust (stretch)",
-     "section": "Plan",
-     "state": "todo",
-     "optional": true
-    },
-    {
-     "text": "**Post:** \"My finance agent is live. Try to break it.\"",
-     "label": "Post",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "the public URL works from your phone.",
      "label": "Done when",
      "section": "Done when",
      "state": "todo",
@@ -2023,8 +2058,8 @@ window.STUDY_PROGRESS = {
    "extended": 0,
    "weekday": "Mon",
    "week": 4,
-   "title": "Buffer and launch write-up (light day)",
-   "type": "light",
+   "title": "Agent · Failure analysis and one fix",
+   "type": "core",
    "hours": 0,
    "status": "upcoming",
    "file": "days/day32.md",
@@ -2035,28 +2070,28 @@ window.STUDY_PROGRESS = {
    },
    "items": [
     {
-     "text": "**Catch-up (if behind):** the dashboard catch-up queue, Builds first.",
-     "label": "Catch-up (if behind)",
-     "section": "Plan",
-     "state": "todo",
-     "optional": true
-    },
-    {
-     "text": "**Write:** blog post #4, \"A measured finance agent, end to end\", and a 3-minute demo video.",
-     "label": "Write",
+     "text": "**Build:** tag all failed runs. Fix the largest failure group. Run the eval again, then run the held-out tasks once.",
+     "label": "Build",
      "section": "Plan",
      "state": "todo",
      "optional": false
     },
     {
-     "text": "**Rust (if behind):** catch-up only if behind.",
-     "label": "Rust (if behind)",
+     "text": "**Rust:** gateway README.",
+     "label": "Rust",
      "section": "Plan",
      "state": "todo",
-     "optional": true
+     "optional": false
     },
     {
-     "text": "the write-up and the demo are public.",
+     "text": "**Post:** \"One fix, measured: before and after.\"",
+     "label": "Post",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "a before/after number on the held-out tasks, even if the fix did not help.",
      "label": "Done when",
      "section": "Done when",
      "state": "todo",
@@ -2099,13 +2134,6 @@ window.STUDY_PROGRESS = {
     {
      "text": "**Build:** a LinkedIn headline and a one-page CV that lead with agents, retrieval and evals, with your numbers.",
      "label": "Build",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Rust:** gateway README.",
-     "label": "Rust",
      "section": "Plan",
      "state": "todo",
      "optional": false
@@ -2174,7 +2202,7 @@ window.STUDY_PROGRESS = {
    "extended": 0,
    "weekday": "Thu",
    "week": 4,
-   "title": "Agent checkpoint (light day)",
+   "title": "Week 4 write-up (light day)",
    "type": "light",
    "hours": 0,
    "status": "upcoming",
@@ -2186,15 +2214,15 @@ window.STUDY_PROGRESS = {
    },
    "items": [
     {
-     "text": "**Review:** score the agent items in `exit-test.md`.",
-     "label": "Review",
+     "text": "**Write:** blog post #4, \"How reliable is my agent? 40 tasks, 5 runs each\".",
+     "label": "Write",
      "section": "Plan",
      "state": "todo",
      "optional": false
     },
     {
-     "text": "**Decide:** set the order of Days 36–47 from the job-post gap list.",
-     "label": "Decide",
+     "text": "**Review:** scorecard; README for w4-agent-evals/.",
+     "label": "Review",
      "section": "Plan",
      "state": "todo",
      "optional": false
@@ -2207,7 +2235,14 @@ window.STUDY_PROGRESS = {
      "optional": true
     },
     {
-     "text": "the next 12 days have a confirmed order.",
+     "text": "**Review:** score the agent items in `exit-test.md` that you can already show.",
+     "label": "Review",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "the post is published with the results table.",
      "label": "Done when",
      "section": "Done when",
      "state": "todo",
@@ -2222,7 +2257,7 @@ window.STUDY_PROGRESS = {
    "extended": 0,
    "weekday": "Fri",
    "week": 5,
-   "title": "Pretraining",
+   "title": "Agent · UI",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
@@ -2234,28 +2269,21 @@ window.STUDY_PROGRESS = {
    },
    "items": [
     {
-     "text": "**Learn:** Raschka ch. 5, Pretraining on Unlabeled Data (loss curves, temperature, top-k).",
-     "label": "Learn",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Build:** switch the data to TinyStories (a 50–100 MB subset) and train a ~10M-parameter model.",
+     "text": "**Build:** a Next.js page: question box, streamed answer, clickable citations.",
      "label": "Build",
      "section": "Plan",
      "state": "todo",
      "optional": false
     },
     {
-     "text": "**Apply:** two targeted applications.",
-     "label": "Apply",
+     "text": "**Build:** a trace view: steps, tools, cost and latency for each answer.",
+     "label": "Build",
      "section": "Plan",
      "state": "todo",
      "optional": false
     },
     {
-     "text": "a loss curve for the TinyStories run.",
+     "text": "the full flow works locally from question to trace.",
      "label": "Done when",
      "section": "Done when",
      "state": "todo",
@@ -2270,7 +2298,7 @@ window.STUDY_PROGRESS = {
    "extended": 0,
    "weekday": "Sat",
    "week": 5,
-   "title": "Sampling",
+   "title": "Agent · Eval page and guardrails",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
@@ -2282,35 +2310,35 @@ window.STUDY_PROGRESS = {
    },
    "items": [
     {
-     "text": "**Learn:** Build a Reasoning Model ch. 2, Generating Text with a Pre-trained LLM.",
-     "label": "Learn",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Build:** temperature, top-k and top-p sampling, and a sampling comparison table.",
+     "text": "**Build:** an /evals page that shows eval_report.json as charts.",
      "label": "Build",
      "section": "Plan",
      "state": "todo",
      "optional": false
     },
     {
-     "text": "**Post:** \"Temperature, top-k, top-p: same model, three personalities.\"",
+     "text": "**Build:** max-token and cost caps, and input limits.",
+     "label": "Build",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Build:** index into the Qdrant Cloud free tier.",
+     "label": "Build",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Post:** \"The page that proves my agent works.\"",
      "label": "Post",
      "section": "Plan",
      "state": "todo",
      "optional": false
     },
     {
-     "text": "**Apply:** two targeted applications.",
-     "label": "Apply",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "the model writes coherent three-sentence stories, and you have a sampling comparison table.",
+     "text": "a run that reaches its cost cap stops with a clear message.",
      "label": "Done when",
      "section": "Done when",
      "state": "todo",
@@ -2325,11 +2353,162 @@ window.STUDY_PROGRESS = {
    "extended": 0,
    "weekday": "Sun",
    "week": 5,
-   "title": "KV cache and a real modern model",
+   "title": "Agent · Deploy",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
    "file": "days/day38.md",
+   "log": {
+    "done": "",
+    "blocked": "",
+    "next": ""
+   },
+   "items": [
+    {
+     "text": "**Build:** the backend on Fly.io or Render; the front end on Vercel; spend caps on every API key.",
+     "label": "Build",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Build:** a README with an architecture diagram, the results table and local setup steps.",
+     "label": "Build",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Rust (stretch):** gateway deployed in front of the backend.",
+     "label": "Rust (stretch)",
+     "section": "Plan",
+     "state": "todo",
+     "optional": true
+    },
+    {
+     "text": "**Post:** \"My finance agent is live. Try to break it.\"",
+     "label": "Post",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "the public URL works from your phone.",
+     "label": "Done when",
+     "section": "Done when",
+     "state": "todo",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "day": 39,
+   "date": "2027-01-25",
+   "until": "2027-01-25",
+   "extended": 0,
+   "weekday": "Mon",
+   "week": 5,
+   "title": "Launch write-up (light day)",
+   "type": "light",
+   "hours": 0,
+   "status": "upcoming",
+   "file": "days/day39.md",
+   "log": {
+    "done": "",
+    "blocked": "",
+    "next": ""
+   },
+   "items": [
+    {
+     "text": "**Catch-up (if behind):** the dashboard catch-up queue, Builds first.",
+     "label": "Catch-up (if behind)",
+     "section": "Plan",
+     "state": "todo",
+     "optional": true
+    },
+    {
+     "text": "**Write:** launch post, \"A measured finance agent, end to end\", and a 3-minute demo video.",
+     "label": "Write",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Rust (if behind):** catch-up only if behind.",
+     "label": "Rust (if behind)",
+     "section": "Plan",
+     "state": "todo",
+     "optional": true
+    },
+    {
+     "text": "**Decide:** set the order of Days 40–46 from the job-post gap list.",
+     "label": "Decide",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "the write-up and the demo are public.",
+     "label": "Done when",
+     "section": "Done when",
+     "state": "todo",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "day": 40,
+   "date": "2027-01-26",
+   "until": "2027-01-26",
+   "extended": 0,
+   "weekday": "Tue",
+   "week": 5,
+   "title": "Agent · Research question",
+   "type": "core",
+   "hours": 0,
+   "status": "upcoming",
+   "file": "days/day40.md",
+   "log": {
+    "done": "",
+    "blocked": "",
+    "next": ""
+   },
+   "items": [
+    {
+     "text": "**Read:** three recent papers on agent evaluation. For each one, write the claim, the method and one gap.",
+     "label": "Read",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Write:** a one-page research note: question, hypothesis, baseline, metric, and the evidence that you have from Days 30–32.",
+     "label": "Write",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "a reader can say what result would prove the hypothesis wrong.",
+     "label": "Done when",
+     "section": "Done when",
+     "state": "todo",
+     "optional": false
+    }
+   ]
+  },
+  {
+   "day": 41,
+   "date": "2027-01-27",
+   "until": "2027-01-27",
+   "extended": 0,
+   "weekday": "Wed",
+   "week": 5,
+   "title": "Concept · KV cache and a real modern model",
+   "type": "core",
+   "hours": 0,
+   "status": "upcoming",
+   "file": "days/day41.md",
    "log": {
     "done": "",
     "blocked": "",
@@ -2365,172 +2544,14 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
+     "text": "**Apply:** two targeted applications.",
+     "label": "Apply",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
      "text": "you have both speedup numbers and can say why decode time grows without the cache.",
-     "label": "Done when",
-     "section": "Done when",
-     "state": "todo",
-     "optional": false
-    }
-   ]
-  },
-  {
-   "day": 39,
-   "date": "2027-01-25",
-   "until": "2027-01-25",
-   "extended": 0,
-   "weekday": "Mon",
-   "week": 5,
-   "title": "Tokenizers",
-   "type": "core",
-   "hours": 0,
-   "status": "upcoming",
-   "file": "days/day39.md",
-   "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
-   },
-   "items": [
-    {
-     "text": "**Learn:** Karpathy, Let's build the GPT Tokenizer (2h13m, at 1.5×).",
-     "label": "Learn",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Learn:** Play with Tiktokenizer.",
-     "label": "Learn",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Build (stretch):** BPE train/encode/decode following minbpe.",
-     "label": "Build (stretch)",
-     "section": "Plan",
-     "state": "todo",
-     "optional": true
-    },
-    {
-     "text": "**Apply:** two targeted applications.",
-     "label": "Apply",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "you can explain why one word can become several tokens.",
-     "label": "Done when",
-     "section": "Done when",
-     "state": "todo",
-     "optional": false
-    }
-   ]
-  },
-  {
-   "day": 40,
-   "date": "2027-01-26",
-   "until": "2027-01-26",
-   "extended": 0,
-   "weekday": "Tue",
-   "week": 5,
-   "title": "Local inference on the M1",
-   "type": "core",
-   "hours": 0,
-   "status": "upcoming",
-   "file": "days/day40.md",
-   "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
-   },
-   "items": [
-    {
-     "text": "**Learn:** The quantization section of the llama.cpp README.",
-     "label": "Learn",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Learn:** kipply, Transformer Inference Arithmetic, memory-bandwidth section only (20-minute skim).",
-     "label": "Learn",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Build:** run one 3B instruct model through Ollama at Q4_K_M and Q8_0, and through MLX LM at 4-bit. Record TTFT, tokens/sec and peak RAM.",
-     "label": "Build",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Build:** point llm.py at Ollama's OpenAI-compatible endpoint.",
-     "label": "Build",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Post:** \"My M1 runs a 3B model at X tokens/sec. Here's the memory math.\"",
-     "label": "Post",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "a table of at least four configs, and your predicted decode speed (memory bandwidth ÷ model size in bytes) lands within 2× of measured.",
-     "label": "Done when",
-     "section": "Done when",
-     "state": "todo",
-     "optional": false
-    }
-   ]
-  },
-  {
-   "day": 41,
-   "date": "2027-01-27",
-   "until": "2027-01-27",
-   "extended": 0,
-   "weekday": "Wed",
-   "week": 5,
-   "title": "Cross-encoder reranking",
-   "type": "core",
-   "hours": 0,
-   "status": "upcoming",
-   "file": "days/day41.md",
-   "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
-   },
-   "items": [
-    {
-     "text": "**Learn:** Sentence Transformers cross-encoder usage and Retrieve & Re-Rank.",
-     "label": "Learn",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Build:** rerank hybrid top-50 → top-10 with cross-encoder/ms-marco-MiniLM-L6-v2 on MPS.",
-     "label": "Build",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "**Apply:** two targeted applications.",
-     "label": "Apply",
-     "section": "Plan",
-     "state": "todo",
-     "optional": false
-    },
-    {
-     "text": "a new row in results.csv with the nDCG@10 gain and the added latency.",
      "label": "Done when",
      "section": "Done when",
      "state": "todo",
@@ -2586,7 +2607,7 @@ window.STUDY_PROGRESS = {
    "extended": 0,
    "weekday": "Fri",
    "week": 5,
-   "title": "Reranking inside the agent",
+   "title": "Concept · Tokenizers",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
@@ -2598,18 +2619,25 @@ window.STUDY_PROGRESS = {
    },
    "items": [
     {
-     "text": "**Build:** add the reranker to the search tool. Run make eval before and after.",
-     "label": "Build",
+     "text": "**Learn:** Karpathy, Let's build the GPT Tokenizer (2h13m, at 1.5×).",
+     "label": "Learn",
      "section": "Plan",
      "state": "todo",
      "optional": false
     },
     {
-     "text": "**Post:** \"Better search did not always mean a better agent.\" (change the title to match your result)",
-     "label": "Post",
+     "text": "**Learn:** Play with Tiktokenizer.",
+     "label": "Learn",
      "section": "Plan",
      "state": "todo",
      "optional": false
+    },
+    {
+     "text": "**Build (stretch):** BPE train/encode/decode following minbpe.",
+     "label": "Build (stretch)",
+     "section": "Plan",
+     "state": "todo",
+     "optional": true
     },
     {
      "text": "**Apply:** two targeted applications.",
@@ -2619,7 +2647,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "one table shows the retrieval gain and the agent gain.",
+     "text": "you can explain why one word can become several tokens.",
      "label": "Done when",
      "section": "Done when",
      "state": "todo",
@@ -2634,7 +2662,7 @@ window.STUDY_PROGRESS = {
    "extended": 0,
    "weekday": "Sat",
    "week": 5,
-   "title": "Post-training overview",
+   "title": "Concept · Local inference on the M1",
    "type": "core",
    "hours": 0,
    "status": "upcoming",
@@ -2646,15 +2674,36 @@ window.STUDY_PROGRESS = {
    },
    "items": [
     {
-     "text": "**Learn (stretch):** RLHF Book course, Lecture 1 (overview) and Lecture 5 (reasoning models).",
-     "label": "Learn (stretch)",
+     "text": "**Learn:** The quantization section of the llama.cpp README.",
+     "label": "Learn",
      "section": "Plan",
      "state": "todo",
-     "optional": true
+     "optional": false
     },
     {
-     "text": "**Build:** close the largest item in the Day 34 gap list, part 1.",
+     "text": "**Learn:** kipply, Transformer Inference Arithmetic, memory-bandwidth section only (20-minute skim).",
+     "label": "Learn",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Build:** run one 3B instruct model through Ollama at Q4_K_M and Q8_0, and through MLX LM at 4-bit. Record TTFT, tokens/sec and peak RAM.",
      "label": "Build",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Build:** point llm.py at Ollama's OpenAI-compatible endpoint.",
+     "label": "Build",
+     "section": "Plan",
+     "state": "todo",
+     "optional": false
+    },
+    {
+     "text": "**Post:** \"My M1 runs a 3B model at X tokens/sec. Here's the memory math.\"",
+     "label": "Post",
      "section": "Plan",
      "state": "todo",
      "optional": false
@@ -2667,7 +2716,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "you can say in one minute each what SFT, DPO and RL do.",
+     "text": "a table of at least four configs, and your predicted decode speed (memory bandwidth ÷ model size in bytes) lands within 2× of measured.",
      "label": "Done when",
      "section": "Done when",
      "state": "todo",
@@ -2694,7 +2743,7 @@ window.STUDY_PROGRESS = {
    },
    "items": [
     {
-     "text": "**Build:** the Day 34 gap list, part 2.",
+     "text": "**Build:** the largest item in the Day 34 gap list.",
      "label": "Build",
      "section": "Plan",
      "state": "todo",
@@ -2706,6 +2755,13 @@ window.STUDY_PROGRESS = {
      "section": "Plan",
      "state": "todo",
      "optional": false
+    },
+    {
+     "text": "**Learn (stretch):** RLHF Book course, Lecture 1 (overview) and Lecture 5 (reasoning models).",
+     "label": "Learn (stretch)",
+     "section": "Plan",
+     "state": "todo",
+     "optional": true
     },
     {
      "text": "**Apply:** two targeted applications.",
@@ -2742,7 +2798,7 @@ window.STUDY_PROGRESS = {
    },
    "items": [
     {
-     "text": "**Write:** turn the Day 27 note into a two-page proposal with your results, or do two mock interviews. Choose the one that is live.",
+     "text": "**Write:** turn the Day 40 note into a two-page proposal with your results, or do two mock interviews. Choose the one that is live.",
      "label": "Write",
      "section": "Plan",
      "state": "todo",

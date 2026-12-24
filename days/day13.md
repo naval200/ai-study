@@ -2,21 +2,21 @@
 day: 13
 date: 2026-12-30
 week: 1
-title: MCP server
+title: Concept · Raschka ch. 6 (fine-tune a classifier)
 type: core
 hours: 0
 ---
 
-# Day 13 · Wed 30 Dec — MCP server
+# Day 13 · Wed 30 Dec — Concept: Raschka ch. 6 (fine-tune a classifier)
 
 ## Plan
-- [ ] **Learn:** the MCP docs: hosts, clients, servers and tools.
-- [ ] **Build:** expose your two tools through a small MCP server. Connect it to one existing MCP host.
+- [ ] **Learn:** Raschka, Build a Large Language Model (From Scratch), ch. 6, Finetuning for Text Classification.
+- [ ] **Build:** replace the output head and fine-tune on the spam data from the chapter. Print the test accuracy.
 - [ ] **Rust:** Comprehensive Rust Day 3 morning.
-- [ ] **Post:** "I put my agent tools behind MCP. What changed, and what did not."
+- [ ] **Learn (alternative):** a Vizuara lesson on the same topic can replace the chapter reading. Use one of the two, not both. (stretch)
 
 ## Done when
-- [ ] an MCP host lists your tools and calls one.
+- [ ] you have a test accuracy, and you can say which layers you trained and why.
 
 ## Log
 - **Done:**
@@ -25,4 +25,4 @@ hours: 0
 
 ## Notes
 
-Replan 2026-12-23 (agents first): was in Days 90–103 in the old order.
+Replan 2026-12-25 (two tracks): new.
