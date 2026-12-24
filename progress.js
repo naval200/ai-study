@@ -6,7 +6,7 @@ window.STUDY_PROGRESS = {
  "end": "2027-02-02",
  "dayNum": 8,
  "totalDays": 47,
- "pace": "🔴 Behind — 10 item(s) owed across 5 day(s)",
+ "pace": "🔴 Behind — 9 item(s) owed across 5 day(s)",
  "paceKind": "behind",
  "streak": 8,
  "missedRun": 0,
@@ -21,7 +21,7 @@ window.STUDY_PROGRESS = {
   ]
  },
  "overall": {
-  "done": 36,
+  "done": 37,
   "total": 216
  },
  "exit": {
@@ -150,7 +150,7 @@ window.STUDY_PROGRESS = {
  "weekStats": {
   "1": {
    "posts": 1,
-   "commits": 49
+   "commits": 50
   },
   "2": {
    "posts": 0,
@@ -671,7 +671,7 @@ window.STUDY_PROGRESS = {
      "text": "validation loss below about 2.0 and the samples look like play dialogue.",
      "label": "Done when",
      "section": "Done when",
-     "state": "todo",
+     "state": "done",
      "optional": false
     }
    ]

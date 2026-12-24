@@ -5,8 +5,8 @@
 ## Where you are
 
 - **Day 8 of 47** · Fri 2026-12-25 · Week 1: Calling models like an engineer (1 of 2)
-- **Overall:** ███░░░░░░░░░░░░░░░░░ 17% (36/216 required items)
-- **Pace:** 🔴 **Behind** — 10 item(s) owed across 5 day(s)
+- **Overall:** ███░░░░░░░░░░░░░░░░░ 17% (37/216 required items)
+- **Pace:** 🔴 **Behind** — 9 item(s) owed across 5 day(s)
 - **Streak:** 8 day(s) logged in a row
 - **Extensions:** 1 taken · 1 extra day(s) (Day 4 +1)
 - **Exit test:** 0/9 (pass ≥ 7)
@@ -50,14 +50,13 @@ Start with (from Day 7's log): _Day 8: read the Claude tool use overview. Then s
 - Day 5 · **Post:** "Q, K, V explained with a library-search analogy."
 - Day 5 · you can draw the GPT block from memory (embeddings → N × [LayerNorm, attention, residual, LayerNorm, MLP, r…
 - Day 6 · **Rust:** rustlings 86–90.
-- Day 6 · validation loss below about 2.0 and the samples look like play dialogue.
 - Day 7 · the GPT code, the loss number and one sample are committed.
 
 ## Weekly scorecard
 
 | Week | Days done | Logged | Items | Hours (target 30-35) | Posts | Commits |
 |---|---|---|---|---|---|---|
-| 1 | 3/14 | 7 | 32/73 | 0 | 1 | 49 |
+| 1 | 3/14 | 7 | 33/73 | 0 | 1 | 50 |
 | 2 | 0/7 | 0 | 0/33 | 0 | 0 | – |
 | 3 | 0/7 | 0 | 0/29 | 0 | 0 | – |
 | 4 | 0/7 | 0 | 0/28 | 0 | 0 | – |

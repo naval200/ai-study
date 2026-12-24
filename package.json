@@ -15,7 +15,7 @@
     "report": "node \".claude/skills/study-coach/scripts/report.mjs\" .",
     "status": "node \".claude/skills/study-coach/scripts/dashboard.mjs\" . --brief",
     "save": "node \".claude/skills/study-coach/scripts/sync.mjs\" . --yes",
-    "online": "claude \"/study-coach online\"",
+    "publish": "claude \"/study-coach publish\"",
     "coach": "claude",
     "py": "uv run python",
     "sync": "uv sync"

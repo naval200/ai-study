@@ -167,10 +167,10 @@ window.STUDY_REPORT = {
    "daysDone": 3,
    "daysLogged": 7,
    "items": 73,
-   "itemsDone": 24,
+   "itemsDone": 25,
    "hours": null,
    "posts": 1,
-   "commits": 49,
+   "commits": 50,
    "review": null
   },
   {
