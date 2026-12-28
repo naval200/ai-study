@@ -1,13 +1,13 @@
 ---
 day: 15
-date: 2027-01-01
+date: 2027-01-08
 week: 2
 title: Agent · Tools and the agent loop (2 of 2)
 type: core
 hours: 0
 ---
 
-# Day 15 · Fri 1 Jan — Agent: Tools and the agent loop (2 of 2)
+# Day 15 · Fri 8 Jan — Agent: Tools and the agent loop (2 of 2)
 
 ## Plan
 - [ ] **Learn:** Anthropic, Building Effective Agents, the agent part only.

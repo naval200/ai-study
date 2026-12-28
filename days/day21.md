@@ -1,13 +1,13 @@
 ---
 day: 21
-date: 2027-01-07
+date: 2027-01-14
 week: 2
 title: Week 2 write-up (light day)
 type: light
 hours: 0
 ---
 
-# Day 21 · Thu 7 Jan — Week 2 write-up (light day)
+# Day 21 · Thu 14 Jan — Week 2 write-up (light day)
 
 ## Plan
 - [ ] **Write:** blog post #2, "A tool-calling agent from scratch, with traces".

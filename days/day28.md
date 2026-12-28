@@ -1,13 +1,13 @@
 ---
 day: 28
-date: 2027-01-14
+date: 2027-01-21
 week: 3
 title: Week 3 write-up (light day)
 type: light
 hours: 0
 ---
 
-# Day 28 · Thu 14 Jan — Week 3 write-up (light day)
+# Day 28 · Thu 21 Jan — Week 3 write-up (light day)
 
 ## Plan
 - [ ] **Write:** blog post #3, "BM25 vs dense vs hybrid as an agent tool: real numbers".

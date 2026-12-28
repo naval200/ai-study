@@ -1,13 +1,13 @@
 ---
 day: 26
-date: 2027-01-12
+date: 2027-01-19
 week: 3
 title: Agent · Read the traces
 type: core
 hours: 0
 ---
 
-# Day 26 · Tue 12 Jan — Agent: Read the traces
+# Day 26 · Tue 19 Jan — Agent: Read the traces
 
 ## Plan
 - [ ] **Learn:** Hamel Husain, Your AI Product Needs Evals (the error-analysis parts).

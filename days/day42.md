@@ -1,13 +1,13 @@
 ---
 day: 42
-date: 2027-01-28
+date: 2027-02-04
 week: 5
 title: Catch-up (light day)
 type: light
 hours: 0
 ---
 
-# Day 42 · Thu 28 Jan — Catch-up (light day)
+# Day 42 · Thu 4 Feb — Catch-up (light day)
 
 ## Plan
 - [ ] **Catch-up (if behind):** the dashboard catch-up queue, Builds first.

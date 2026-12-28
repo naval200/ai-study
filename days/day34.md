@@ -1,13 +1,13 @@
 ---
 day: 34
-date: 2027-01-20
+date: 2027-01-27
 week: 4
 title: Job posts and first applications
 type: core
 hours: 0
 ---
 
-# Day 34 · Wed 20 Jan — Job posts and first applications
+# Day 34 · Wed 27 Jan — Job posts and first applications
 
 ## Plan
 - [ ] **Research:** read 10 remote agent / LLM engineer job posts at your level. List the skills that you cannot yet show.

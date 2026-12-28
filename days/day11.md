@@ -1,13 +1,13 @@
 ---
 day: 11
-date: 2026-12-28
+date: 2027-01-04
 week: 1
 title: Concept · Sampling
 type: core
 hours: 0
 ---
 
-# Day 11 · Mon 28 Dec — Concept: Sampling
+# Day 11 · Mon 4 Jan — Concept: Sampling
 
 ## Plan
 - [ ] **Learn:** Build a Reasoning Model ch. 2, Generating Text with a Pre-trained LLM.

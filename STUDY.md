@@ -2,7 +2,7 @@
 curriculum: AI Study Plan — Days 1–47
 plan: curriculum/plan.md
 start: 2026-12-18
-end: 2027-02-02
+end: 2027-02-09
 days: 47
 timezone: Asia/Kolkata
 hours_target_per_week: 30-35
@@ -49,6 +49,10 @@ Get hired as a remote LLM / AI engineer by building measured, public portfolio p
 Since the 2026-10-07 replan, each day holds about 2/3 of the old load. If you finish early, go deeper on the day's topic; do not start the next day.
 
 Sundays are light: one 3-hour block for the write-up and scorecard, plus Rust catch-up only if behind. No new material.
+
+## Pause (from 2026-12-28)
+
+The plan is on hold until the learner catches up. Day 10 holds the calendar, so no new day starts. Catch up in this order: Day 8, Day 9, Day 10, then the older open items. Day 11 starts on 2027-01-04. This date is provisional: move it if the catch-up needs more or less time. This pause is an exception to rule 1.
 
 ## Rules
 

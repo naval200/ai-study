@@ -1,13 +1,13 @@
 ---
 day: 27
-date: 2027-01-13
+date: 2027-01-20
 week: 3
 title: Agent · Evals: the task set
 type: core
 hours: 0
 ---
 
-# Day 27 · Wed 13 Jan — Agent: Evals: the task set
+# Day 27 · Wed 20 Jan — Agent: Evals: the task set
 
 ## Plan
 - [ ] **Learn:** RLHF Book course, Lecture 12, The Evolution of Frontier Model Evaluation (https://rlhfbook.com/teach/course/lec12-chap16-evals/).

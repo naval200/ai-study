@@ -1,13 +1,13 @@
 ---
 day: 32
-date: 2027-01-18
+date: 2027-01-25
 week: 4
 title: Agent · Failure analysis and one fix
 type: core
 hours: 0
 ---
 
-# Day 32 · Mon 18 Jan — Agent: Failure analysis and one fix
+# Day 32 · Mon 25 Jan — Agent: Failure analysis and one fix
 
 ## Plan
 - [ ] **Build:** tag all failed runs. Fix the largest failure group. Run the eval again, then run the held-out tasks once.

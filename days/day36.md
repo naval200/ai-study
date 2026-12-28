@@ -1,13 +1,13 @@
 ---
 day: 36
-date: 2027-01-22
+date: 2027-01-29
 week: 5
 title: Agent · UI
 type: core
 hours: 0
 ---
 
-# Day 36 · Fri 22 Jan — Agent: UI
+# Day 36 · Fri 29 Jan — Agent: UI
 
 ## Plan
 - [ ] **Build:** a Next.js page: question box, streamed answer, clickable citations.

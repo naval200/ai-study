@@ -1,13 +1,13 @@
 ---
 day: 31
-date: 2027-01-17
+date: 2027-01-24
 week: 4
 title: Agent · Compare configurations
 type: core
 hours: 0
 ---
 
-# Day 31 · Sun 17 Jan — Agent: Compare configurations
+# Day 31 · Sun 24 Jan — Agent: Compare configurations
 
 ## Plan
 - [ ] **Build:** compare three setups: BM25 or hybrid search, small or large model, with or without retries. Change one thing at a time.

@@ -1,13 +1,13 @@
 ---
 day: 44
-date: 2027-01-30
+date: 2027-02-06
 week: 5
 title: Concept · Local inference on the M1
 type: core
 hours: 0
 ---
 
-# Day 44 · Sat 30 Jan — Concept: Local inference on the M1
+# Day 44 · Sat 6 Feb — Concept: Local inference on the M1
 
 ## Plan
 - [ ] **Learn:** The quantization section of the llama.cpp README.

@@ -1,13 +1,13 @@
 ---
 day: 38
-date: 2027-01-24
+date: 2027-01-31
 week: 5
 title: Agent · Deploy
 type: core
 hours: 0
 ---
 
-# Day 38 · Sun 24 Jan — Agent: Deploy
+# Day 38 · Sun 31 Jan — Agent: Deploy
 
 ## Plan
 - [ ] **Build:** the backend on Fly.io or Render; the front end on Vercel; spend caps on every API key.

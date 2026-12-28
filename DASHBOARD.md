@@ -4,11 +4,11 @@
 
 ## Where you are
 
-- **Day 11 of 47** · Mon 2026-12-28 · Week 1: Concept · Sampling
+- **Day 10 of 47** · Mon 2026-12-28 · Week 1: Agent · Calling models (2 of 2): logs (extended +7, until 2027-01-03)
 - **Overall:** ████░░░░░░░░░░░░░░░░ 18% (39/217 required items)
-- **Pace:** 🔴 **Behind** — 21 item(s) owed across 7 day(s)
-- **Streak:** 0 day(s) logged in a row
-- **Extensions:** 1 taken · 1 extra day(s) (Day 4 +1)
+- **Pace:** 🔴 **Behind** — 17 item(s) owed across 6 day(s)
+- **Streak:** 1 day(s) logged in a row
+- **Extensions:** 2 taken · 8 extra day(s) (Day 4 +1, Day 10 +7)
 - **Exit test:** 0/9 (pass ≥ 7)
 - **Online:** https://naval200.github.io/ai-study/
 
@@ -29,17 +29,14 @@
 
 ## Today
 
-**Concept · Sampling** — `days/day11.md`
+**Agent · Calling models (2 of 2): logs** — `days/day10.md`
 
 Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-size version of your model._
 
-- [ ] **Learn:** Build a Reasoning Model ch. 2, Generating Text with a Pre-trained LLM.
-- [ ] **Build:** temperature, top-k and top-p sampling, and a sampling comparison table.
-- [ ] **Rust:** Comprehensive Rust Day 2 morning.
-- [ ] **Post:** "Temperature, top-k, top-p: same model, three personalities."
-- [ ] **Apply:** two targeted applications.
-- [ ] **Learn (alternative):** a Vizuara lesson on the same topic can replace the chapter reading. Use one of the two, not both. (stretch) _(optional)_
-- [ ] you have a sampling comparison table for your GPT, and you can say what each setting changes.
+- [ ] **Build:** a JSONL log in llm.py: model, tokens in/out, time to first token (TTFT), tokens/sec and cost. Use the gen_ai.* names for the log fields.
+- [ ] **Rust:** Comprehensive Rust Day 1 afternoon.
+- [ ] **Post:** "Every LLM call has four numbers: TTFT, tokens/sec, tokens, cost."
+- [ ] 20 calls are logged with gen_ai.* field names.
 
 ## Catch-up queue (goes to Sunday)
 
@@ -58,13 +55,13 @@ Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-s
 - Day 8 · **Rust:** rustlings 81–85. (moved from Day 4)
 - Day 8 · one function calls both models, and one structured extraction validates against its schema.
 - Day 9 · **Build:** load the pretrained GPT-2 weights into a GPT-2-size version of your model, as ch. 5 does.
-- …and 6 more
+- …and 2 more
 
 ## Weekly scorecard
 
 | Week | Days done | Logged | Items | Hours (target 30-35) | Posts | Commits |
 |---|---|---|---|---|---|---|
-| 1 | 4/14 | 8 | 35/71 | 0 | 1 | 53 |
+| 1 | 4/14 | 8 | 35/71 | 0 | 1 | 54 |
 | 2 | 0/7 | 0 | 0/32 | 0 | 0 | – |
 | 3 | 0/7 | 0 | 0/32 | 0 | 0 | – |
 | 4 | 0/7 | 0 | 0/29 | 0 | 0 | – |
@@ -75,7 +72,7 @@ Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-s
 ✅ done · 🟡 partial · ❌ missed · 👉 today · · upcoming · +N extended
 
 - **Setup:** 🟡 0
-- **Week 1:** ✅ 1  🟡 2  ✅ 3  ✅ 4 +1  🟡 5  🟡 6  ✅ 7  ❌ 8  🟡 9  ❌ 10  👉 11  · 12  · 13  · 14
+- **Week 1:** ✅ 1  🟡 2  ✅ 3  ✅ 4 +1  🟡 5  🟡 6  ✅ 7  ❌ 8  🟡 9  👉 10 +7  · 11  · 12  · 13  · 14
 - **Week 2:** · 15  · 16  · 17  · 18  · 19  · 20  · 21
 - **Week 3:** · 22  · 23  · 24  · 25  · 26  · 27  · 28
 - **Week 4:** · 29  · 30  · 31  · 32  · 33  · 34  · 35
@@ -116,7 +113,7 @@ Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-s
 
 ## Plan changes
 
-- 18 change(s) logged · 1 goal change(s) · last: 2026-12-25 — Two tracks: agent days and concept days alternate from Day 8 until the Raschka book ends on Day 18. Concept days: 9 (ch. 5), 11 (sampling), 13 (ch. 6), 16 and 18 (ch. 7). A Vizuara lesson can replace the reading on a concept day. From Day 19 the agent track runs every day. The end date does not change
+- 19 change(s) logged · 1 goal change(s) · last: 2026-12-28 — Pause: Day 10 +7 day(s); later days move 7 day(s). Day 10 now runs 27 Dec–3 Jan. Day 11 = Mon 4 Jan (provisional); Day 47 = Tue 9 Feb 2027. Roadmap dates +7 days. STUDY.md `end` is now 2027-02-09
 - 2 proposal(s) waiting for the next review
 
 ## Collected

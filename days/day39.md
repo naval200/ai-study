@@ -1,13 +1,13 @@
 ---
 day: 39
-date: 2027-01-25
+date: 2027-02-01
 week: 5
 title: Launch write-up (light day)
 type: light
 hours: 0
 ---
 
-# Day 39 · Mon 25 Jan — Launch write-up (light day)
+# Day 39 · Mon 1 Feb — Launch write-up (light day)
 
 ## Plan
 - [ ] **Catch-up (if behind):** the dashboard catch-up queue, Builds first.

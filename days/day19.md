@@ -1,13 +1,13 @@
 ---
 day: 19
-date: 2027-01-05
+date: 2027-01-12
 week: 2
 title: Agent · MCP server
 type: core
 hours: 0
 ---
 
-# Day 19 · Tue 5 Jan — Agent: MCP server
+# Day 19 · Tue 12 Jan — Agent: MCP server
 
 ## Plan
 - [ ] **Learn:** the MCP docs: hosts, clients, servers and tools.

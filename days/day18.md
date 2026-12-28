@@ -1,13 +1,13 @@
 ---
 day: 18
-date: 2027-01-04
+date: 2027-01-11
 week: 2
 title: Concept · Raschka ch. 7 (instruction fine-tuning, 2 of 2)
 type: core
 hours: 0
 ---
 
-# Day 18 · Mon 4 Jan — Concept: Raschka ch. 7 (instruction fine-tuning, 2 of 2)
+# Day 18 · Mon 11 Jan — Concept: Raschka ch. 7 (instruction fine-tuning, 2 of 2)
 
 ## Plan
 - [ ] **Learn:** Raschka, Build a Large Language Model (From Scratch), ch. 7, second half: the fine-tuning run and the evaluation of the answers.
