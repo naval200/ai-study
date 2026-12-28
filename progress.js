@@ -1,15 +1,15 @@
 window.STUDY_PROGRESS = {
- "generated": "2026-12-25",
+ "generated": "2026-12-28",
  "timezone": "Asia/Kolkata",
  "curriculum": "AI Study Plan — Days 1–47",
  "start": "2026-12-18",
  "end": "2027-02-02",
- "dayNum": 8,
+ "dayNum": 11,
  "totalDays": 47,
- "pace": "🔴 Behind — 9 item(s) owed across 5 day(s)",
+ "pace": "🔴 Behind — 21 item(s) owed across 7 day(s)",
  "paceKind": "behind",
- "streak": 8,
- "missedRun": 0,
+ "streak": 0,
+ "missedRun": 1,
  "extensions": {
   "times": 1,
   "days": 1,
@@ -21,7 +21,7 @@ window.STUDY_PROGRESS = {
   ]
  },
  "overall": {
-  "done": 37,
+  "done": 39,
   "total": 217
  },
  "exit": {
@@ -150,7 +150,7 @@ window.STUDY_PROGRESS = {
  "weekStats": {
   "1": {
    "posts": 1,
-   "commits": 51
+   "commits": 53
   },
   "2": {
    "posts": 0,
@@ -208,7 +208,7 @@ window.STUDY_PROGRESS = {
   {
    "file": "books/build-an-llm-from-scratch.md",
    "title": "Build a Large Language Model (From Scratch) (Raschka)",
-   "done": 3,
+   "done": 4,
    "total": 6,
    "unit": "chapters"
   },
@@ -686,10 +686,10 @@ window.STUDY_PROGRESS = {
    "title": "Finish the GPT (light day)",
    "type": "light",
    "hours": 0,
-   "status": "partial",
+   "status": "done",
    "file": "days/day07.md",
    "log": {
-    "done": "GPT training run. One LLM API account with a spend cap. Catch-up time.",
+    "done": "GPT training run: 5,000 steps, best validation loss 1.4496. The code, the loss and a sample are committed. Concept reviews. One LLM API account with a spend cap. Catch-up time.",
     "blocked": "Nothing reported.",
     "next": "Day 8: read the Claude tool use overview. Then start `llm.py`."
    },
@@ -719,7 +719,7 @@ window.STUDY_PROGRESS = {
      "text": "**Review (stretch):** the concept reviews that are due.",
      "label": "Review (stretch)",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": true
     },
     {
@@ -733,7 +733,7 @@ window.STUDY_PROGRESS = {
      "text": "the GPT code, the loss number and one sample are committed.",
      "label": "Done when",
      "section": "Done when",
-     "state": "todo",
+     "state": "done",
      "optional": false
     }
    ]
@@ -748,7 +748,7 @@ window.STUDY_PROGRESS = {
    "title": "Calling models like an engineer (1 of 2)",
    "type": "core",
    "hours": 0,
-   "status": "today",
+   "status": "missed",
    "file": "days/day08.md",
    "log": {
     "done": "",
@@ -810,19 +810,19 @@ window.STUDY_PROGRESS = {
    "title": "Concept · Finish Raschka ch. 5 (pretraining)",
    "type": "core",
    "hours": 0,
-   "status": "upcoming",
+   "status": "partial",
    "file": "days/day09.md",
    "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
+    "done": "Learn: Raschka ch. 5, finished.",
+    "blocked": "Nothing reported. The GPT-2 weights Build and Rust are still open.",
+    "next": "Load the pretrained GPT-2 weights into a GPT-2-size version of your model."
    },
    "items": [
     {
      "text": "**Learn:** Raschka, Build a Large Language Model (From Scratch), ch. 5: finish the chapter (loss, training loop, temperature, top-k, pretrained weights).",
      "label": "Learn",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": false
     },
     {
@@ -865,7 +865,7 @@ window.STUDY_PROGRESS = {
    "title": "Agent · Calling models (2 of 2): logs",
    "type": "core",
    "hours": 0,
-   "status": "upcoming",
+   "status": "missed",
    "file": "days/day10.md",
    "log": {
     "done": "",
@@ -913,7 +913,7 @@ window.STUDY_PROGRESS = {
    "title": "Concept · Sampling",
    "type": "core",
    "hours": 0,
-   "status": "upcoming",
+   "status": "today",
    "file": "days/day11.md",
    "log": {
     "done": "",
