@@ -110,7 +110,7 @@ Pause 2026-12-28: Day 10 holds until Sun 3 Jan while the learner catches up. Day
 
 ### Day 12 · Tue 5 Jan — Agent: Tools and the agent loop (1 of 2)
 - **Learn:** RLHF Book course, Lecture 11, Tool Use, Function Calling and the Road to Agents: parts 1 and 2 only (https://rlhfbook.com/teach/course/lec11-chap13-tools/). Skip part 3, training for tool use.
-- **Build:** a tool registry: name, JSON Schema, function. Validate the arguments before each call.
+- **Build:** a tool registry: name, JSON Schema, function. Validate the arguments before each call. Reference: Claude docs, Define tools (https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools).
 - **Build:** two tools: a calculator and a market-data API.
 - **Rust:** Comprehensive Rust Day 2 afternoon.
 - **Done when:** a bad argument gives a clear tool error, not a crash.
@@ -139,6 +139,7 @@ By Day 18 you finish the Raschka book, with a model that you fine-tuned to follo
 - **Learn:** Anthropic, Building Effective Agents, the agent part only.
 - **Build:** the agent loop without a framework: call the model, run the tools, append the results, repeat.
 - **Build:** a step budget and stop rules.
+- **Check:** compare your loop with the Claude docs tutorial, Build a tool-using agent (https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent). Do this after your own loop works. (stretch)
 - **Rust:** Comprehensive Rust Day 3 afternoon.
 - **Post:** "An agent is a while loop. Here is mine."
 - **Done when:** the agent answers a question that needs both tools, and it stops at the step budget.
@@ -152,7 +153,7 @@ By Day 18 you finish the Raschka book, with a model that you fine-tuned to follo
 
 ### Day 17 · Sun 10 Jan — Agent: Errors, retries and traces
 - **Learn:** ReAct paper: abstract, figure 1, section 2.
-- **Build:** return tool errors to the model; add retries with backoff and a timeout for each tool.
+- **Build:** return tool errors to the model; add retries with backoff and a timeout for each tool. Reference: Claude docs, Handle tool calls, the `is_error` part (https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls).
 - **Build:** one trace per run: each step, its input, output, tokens, cost and latency, with gen_ai.* names.
 - **Rust:** Comprehensive Rust Day 4 afternoon (Fundamentals done).
 - **Done when:** a forced tool failure shows in the trace, and the run recovers or stops cleanly.
@@ -214,7 +215,7 @@ By Day 28 your agent answers finance questions with a measured hybrid search too
 - **Done when:** a results table with BM25, dense and hybrid-RRF (nDCG@10, Recall@100, p50 ms).
 
 ### Day 25 · Mon 18 Jan — Agent: Search as an agent tool
-- **Build:** a search tool over the hybrid index. The agent answers with numbered citations.
+- **Build:** a search tool over the hybrid index. The agent answers with numbered citations. Reference: Claude docs, Search results (https://platform.claude.com/docs/en/build-with-claude/search-results).
 - **Build:** a "no good source found" reply when the evidence is weak.
 - **Rust:** publish the validator.
 - **Done when:** 10 sample questions return cited answers that you trust, with a trace for each one.
@@ -247,7 +248,7 @@ By Day 35 you can say, with your own numbers, how often your agent succeeds, how
 ### Day 29 · Fri 22 Jan — Agent: Evals: graders
 - **Learn:** LLM Engineer's Handbook ch. 7, Evaluating LLMs.
 - **Build:** code graders first: final answer, tool choice, arguments, step count.
-- **Build:** an LLM judge only where code cannot grade. Compare it with 20 labels that you make by hand.
+- **Build:** an LLM judge only where code cannot grade. Compare it with 20 labels that you make by hand. Reference: Claude docs, Define success criteria and build evaluations (https://platform.claude.com/docs/en/test-and-evaluate/develop-tests).
 - **Rust:** gateway: a token-bucket rate limit.
 - **Done when:** you know the judge agreement with your own labels.
 

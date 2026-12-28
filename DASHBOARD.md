@@ -1,10 +1,10 @@
 # Dashboard — AI Study Plan — Days 1–47
 
-> Generated 2026-12-28 by study-coach. Don't edit by hand — run `/study-coach status`.
+> Generated 2026-12-29 by study-coach. Don't edit by hand — run `/study-coach status`.
 
 ## Where you are
 
-- **Day 10 of 47** · Mon 2026-12-28 · Week 1: Agent · Calling models (2 of 2): logs (extended +7, until 2027-01-03)
+- **Day 10 of 47** · Tue 2026-12-29 · Week 1: Agent · Calling models (2 of 2): logs (extended +7, until 2027-01-03)
 - **Overall:** ████░░░░░░░░░░░░░░░░ 18% (39/217 required items)
 - **Pace:** 🔴 **Behind** — 17 item(s) owed across 6 day(s)
 - **Streak:** 1 day(s) logged in a row
@@ -61,7 +61,7 @@ Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-s
 
 | Week | Days done | Logged | Items | Hours (target 30-35) | Posts | Commits |
 |---|---|---|---|---|---|---|
-| 1 | 4/14 | 8 | 35/71 | 0 | 1 | 54 |
+| 1 | 4/14 | 8 | 35/71 | 0 | 1 | 55 |
 | 2 | 0/7 | 0 | 0/32 | 0 | 0 | – |
 | 3 | 0/7 | 0 | 0/32 | 0 | 0 | – |
 | 4 | 0/7 | 0 | 0/29 | 0 | 0 | – |
@@ -113,9 +113,9 @@ Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-s
 
 ## Plan changes
 
-- 19 change(s) logged · 1 goal change(s) · last: 2026-12-28 — Pause: Day 10 +7 day(s); later days move 7 day(s). Day 10 now runs 27 Dec–3 Jan. Day 11 = Mon 4 Jan (provisional); Day 47 = Tue 9 Feb 2027. Roadmap dates +7 days. STUDY.md `end` is now 2027-02-09
+- 20 change(s) logged · 1 goal change(s) · last: 2026-12-29 — Claude docs pages added as Build references on Days 12 (define tools), 17 (tool errors), 25 (search results with citations) and 29 (evaluations). Day 15 gets one stretch check against the docs tutorial
 - 2 proposal(s) waiting for the next review
 
 ## Collected
 
-- Ideas in inbox: 0 · Parking lot: 20 · Articles/papers noted: 2 · Concepts checked: 11 · Misses logged: 3
+- Ideas in inbox: 0 · Parking lot: 20 · Articles/papers noted: 3 · Concepts checked: 11 · Misses logged: 3

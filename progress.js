@@ -1,10 +1,10 @@
 window.STUDY_PROGRESS = {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "timezone": "Asia/Kolkata",
  "curriculum": "AI Study Plan — Days 1–47",
  "start": "2026-12-18",
  "end": "2027-02-09",
- "dayNum": 11,
+ "dayNum": 12,
  "totalDays": 47,
  "pace": "🔴 Behind — 17 item(s) owed across 6 day(s)",
  "paceKind": "behind",
@@ -154,7 +154,7 @@ window.STUDY_PROGRESS = {
  "weekStats": {
   "1": {
    "posts": 1,
-   "commits": 54
+   "commits": 55
   },
   "2": {
    "posts": 0,
@@ -1002,7 +1002,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Build:** a tool registry: name, JSON Schema, function. Validate the arguments before each call.",
+     "text": "**Build:** a tool registry: name, JSON Schema, function. Validate the arguments before each call. Reference: Claude docs, Define tools (https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools).",
      "label": "Build",
      "section": "Plan",
      "state": "todo",
@@ -1181,6 +1181,13 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
+     "text": "**Check:** compare your loop with the Claude docs tutorial, Build a tool-using agent (https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent). Do this after your own loop works. (stretch)",
+     "label": "Check",
+     "section": "Plan",
+     "state": "todo",
+     "optional": true
+    },
+    {
      "text": "**Rust:** Comprehensive Rust Day 3 afternoon.",
      "label": "Rust",
      "section": "Plan",
@@ -1284,7 +1291,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Build:** return tool errors to the model; add retries with backoff and a timeout for each tool.",
+     "text": "**Build:** return tool errors to the model; add retries with backoff and a timeout for each tool. Reference: Claude docs, Handle tool calls, the `is_error` part (https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls).",
      "label": "Build",
      "section": "Plan",
      "state": "todo",
@@ -1724,7 +1731,7 @@ window.STUDY_PROGRESS = {
    },
    "items": [
     {
-     "text": "**Build:** a search tool over the hybrid index. The agent answers with numbered citations.",
+     "text": "**Build:** a search tool over the hybrid index. The agent answers with numbered citations. Reference: Claude docs, Search results (https://platform.claude.com/docs/en/build-with-claude/search-results).",
      "label": "Build",
      "section": "Plan",
      "state": "todo",
@@ -1937,7 +1944,7 @@ window.STUDY_PROGRESS = {
      "optional": false
     },
     {
-     "text": "**Build:** an LLM judge only where code cannot grade. Compare it with 20 labels that you make by hand.",
+     "text": "**Build:** an LLM judge only where code cannot grade. Compare it with 20 labels that you make by hand. Reference: Claude docs, Define success criteria and build evaluations (https://platform.claude.com/docs/en/test-and-evaluate/develop-tests).",
      "label": "Build",
      "section": "Plan",
      "state": "todo",

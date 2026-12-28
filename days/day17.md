@@ -11,7 +11,7 @@ hours: 0
 
 ## Plan
 - [ ] **Learn:** ReAct paper: abstract, figure 1, section 2.
-- [ ] **Build:** return tool errors to the model; add retries with backoff and a timeout for each tool.
+- [ ] **Build:** return tool errors to the model; add retries with backoff and a timeout for each tool. Reference: Claude docs, Handle tool calls, the `is_error` part (https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls).
 - [ ] **Build:** one trace per run: each step, its input, output, tokens, cost and latency, with gen_ai.* names.
 - [ ] **Rust:** Comprehensive Rust Day 4 afternoon (Fundamentals done).
 

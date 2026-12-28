@@ -10,7 +10,7 @@ hours: 0
 # Day 25 · Mon 18 Jan — Agent: Search as an agent tool
 
 ## Plan
-- [ ] **Build:** a search tool over the hybrid index. The agent answers with numbered citations.
+- [ ] **Build:** a search tool over the hybrid index. The agent answers with numbered citations. Reference: Claude docs, Search results (https://platform.claude.com/docs/en/build-with-claude/search-results).
 - [ ] **Build:** a "no good source found" reply when the evidence is weak.
 - [ ] **Rust:** publish the validator.
 

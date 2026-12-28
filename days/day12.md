@@ -11,7 +11,7 @@ hours: 0
 
 ## Plan
 - [ ] **Learn:** RLHF Book course, Lecture 11, Tool Use, Function Calling and the Road to Agents: parts 1 and 2 only (https://rlhfbook.com/teach/course/lec11-chap13-tools/). Skip part 3, training for tool use.
-- [ ] **Build:** a tool registry: name, JSON Schema, function. Validate the arguments before each call.
+- [ ] **Build:** a tool registry: name, JSON Schema, function. Validate the arguments before each call. Reference: Claude docs, Define tools (https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools).
 - [ ] **Build:** two tools: a calculator and a market-data API.
 - [ ] **Rust:** Comprehensive Rust Day 2 afternoon.
 

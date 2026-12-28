@@ -12,7 +12,7 @@ hours: 0
 ## Plan
 - [ ] **Learn:** LLM Engineer's Handbook ch. 7, Evaluating LLMs.
 - [ ] **Build:** code graders first: final answer, tool choice, arguments, step count.
-- [ ] **Build:** an LLM judge only where code cannot grade. Compare it with 20 labels that you make by hand.
+- [ ] **Build:** an LLM judge only where code cannot grade. Compare it with 20 labels that you make by hand. Reference: Claude docs, Define success criteria and build evaluations (https://platform.claude.com/docs/en/test-and-evaluate/develop-tests).
 - [ ] **Rust:** gateway: a token-bucket rate limit.
 
 ## Done when

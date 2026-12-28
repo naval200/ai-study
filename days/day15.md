@@ -13,6 +13,7 @@ hours: 0
 - [ ] **Learn:** Anthropic, Building Effective Agents, the agent part only.
 - [ ] **Build:** the agent loop without a framework: call the model, run the tools, append the results, repeat.
 - [ ] **Build:** a step budget and stop rules.
+- [ ] **Check:** compare your loop with the Claude docs tutorial, Build a tool-using agent (https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent). Do this after your own loop works. (stretch)
 - [ ] **Rust:** Comprehensive Rust Day 3 afternoon.
 - [ ] **Post:** "An agent is a while loop. Here is mine."
 
