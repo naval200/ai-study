@@ -6,9 +6,9 @@ window.STUDY_PROGRESS = {
  "end": "2027-02-09",
  "dayNum": 12,
  "totalDays": 47,
- "pace": "🔴 Behind — 17 item(s) owed across 6 day(s)",
+ "pace": "🔴 Behind — 16 item(s) owed across 6 day(s)",
  "paceKind": "behind",
- "streak": 1,
+ "streak": 10,
  "missedRun": 0,
  "extensions": {
   "times": 2,
@@ -25,7 +25,7 @@ window.STUDY_PROGRESS = {
   ]
  },
  "overall": {
-  "done": 39,
+  "done": 40,
   "total": 217
  },
  "exit": {
@@ -154,7 +154,7 @@ window.STUDY_PROGRESS = {
  "weekStats": {
   "1": {
    "posts": 1,
-   "commits": 55
+   "commits": 56
   },
   "2": {
    "posts": 0,
@@ -752,19 +752,19 @@ window.STUDY_PROGRESS = {
    "title": "Calling models like an engineer (1 of 2)",
    "type": "core",
    "hours": 0,
-   "status": "missed",
+   "status": "partial",
    "file": "days/day08.md",
    "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
+    "done": "Learn: Claude tool use overview (read on 2026-12-29).",
+    "blocked": "Nothing reported. The other Learn items, the Build and Rust are still open.",
+    "next": "Start `w2-agent/llm.py`: one client function with streaming."
    },
    "items": [
     {
      "text": "**Learn:** Claude tool use overview.",
      "label": "Learn",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": false
     },
     {

@@ -10,7 +10,7 @@ for_day: 8
 # Claude Developer Platform docs
 
 ## Why I read it
-It supports the agent track. The learner has not named the pages yet.
+It supports the agent track. The learner read the page Tool use with Claude.
 
 ## Key ideas (my words)
 -

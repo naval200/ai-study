@@ -5,9 +5,9 @@
 ## Where you are
 
 - **Day 10 of 47** · Tue 2026-12-29 · Week 1: Agent · Calling models (2 of 2): logs (extended +7, until 2027-01-03)
-- **Overall:** ████░░░░░░░░░░░░░░░░ 18% (39/217 required items)
-- **Pace:** 🔴 **Behind** — 17 item(s) owed across 6 day(s)
-- **Streak:** 1 day(s) logged in a row
+- **Overall:** ████░░░░░░░░░░░░░░░░ 18% (40/217 required items)
+- **Pace:** 🔴 **Behind** — 16 item(s) owed across 6 day(s)
+- **Streak:** 10 day(s) logged in a row
 - **Extensions:** 2 taken · 8 extra day(s) (Day 4 +1, Day 10 +7)
 - **Exit test:** 0/9 (pass ≥ 7)
 - **Online:** https://naval200.github.io/ai-study/
@@ -48,20 +48,20 @@ Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-s
 - Day 5 · **Post:** "Q, K, V explained with a library-search analogy."
 - Day 5 · you can draw the GPT block from memory (embeddings → N × [LayerNorm, attention, residual, LayerNorm, MLP, r…
 - Day 6 · **Rust:** rustlings 86–90.
-- Day 8 · **Learn:** Claude tool use overview.
 - Day 8 · **Learn:** OpenTelemetry semantic conventions for generative AI (the gen_ai.* span attributes).
 - Day 8 · **Learn:** 15-min refresher only: `concepts/structured-outputs.md` (known from Forksome).
 - Day 8 · **Build:** w2-agent/llm.py — one client function with streaming and Pydantic structured output. Point it at…
 - Day 8 · **Rust:** rustlings 81–85. (moved from Day 4)
 - Day 8 · one function calls both models, and one structured extraction validates against its schema.
 - Day 9 · **Build:** load the pretrained GPT-2 weights into a GPT-2-size version of your model, as ch. 5 does.
-- …and 2 more
+- Day 9 · **Rust:** rustlings 91–94 (done).
+- …and 1 more
 
 ## Weekly scorecard
 
 | Week | Days done | Logged | Items | Hours (target 30-35) | Posts | Commits |
 |---|---|---|---|---|---|---|
-| 1 | 4/14 | 8 | 35/71 | 0 | 1 | 55 |
+| 1 | 4/14 | 9 | 36/71 | 0 | 1 | 56 |
 | 2 | 0/7 | 0 | 0/32 | 0 | 0 | – |
 | 3 | 0/7 | 0 | 0/32 | 0 | 0 | – |
 | 4 | 0/7 | 0 | 0/29 | 0 | 0 | – |
@@ -72,7 +72,7 @@ Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-s
 ✅ done · 🟡 partial · ❌ missed · 👉 today · · upcoming · +N extended
 
 - **Setup:** 🟡 0
-- **Week 1:** ✅ 1  🟡 2  ✅ 3  ✅ 4 +1  🟡 5  🟡 6  ✅ 7  ❌ 8  🟡 9  👉 10 +7  · 11  · 12  · 13  · 14
+- **Week 1:** ✅ 1  🟡 2  ✅ 3  ✅ 4 +1  🟡 5  🟡 6  ✅ 7  🟡 8  🟡 9  👉 10 +7  · 11  · 12  · 13  · 14
 - **Week 2:** · 15  · 16  · 17  · 18  · 19  · 20  · 21
 - **Week 3:** · 22  · 23  · 24  · 25  · 26  · 27  · 28
 - **Week 4:** · 29  · 30  · 31  · 32  · 33  · 34  · 35
@@ -108,8 +108,8 @@ Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-s
 ## Recent log
 
 - **Day 9** (2026-12-26) — done: Learn: Raschka ch. 5, finished. · blocked: Nothing reported. The GPT-2 weights Build and Rust are still open.
+- **Day 8** (2026-12-25) — done: Learn: Claude tool use overview (read on 2026-12-29). · blocked: Nothing reported. The other Learn items, the Build and Rust are still open.
 - **Day 7** (2026-12-24) — done: GPT training run: 5,000 steps, best validation loss 1.4496. The code, the loss and a sample are committed. Concept reviews. One LLM API account with a spend cap. Catch-up time. · blocked: Nothing reported.
-- **Day 6** (2026-12-23) — done: A full GPT (10.7M parameters, character level) in `projects/w1-gpt/gpt/simple-gpt.ipynb`, compared with the Colab notebook. Training on Tiny Shakespeare on MPS, with 10% held out. · blocked: Rustlings 86–90 is still open.
 
 ## Plan changes
 
