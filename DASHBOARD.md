@@ -60,7 +60,7 @@ Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-s
 
 | Week | Days done | Logged | Items | Hours (target 30-35) | Posts | Commits |
 |---|---|---|---|---|---|---|
-| 1 | 4/14 | 10 | 38/71 | 0 | 1 | 58 |
+| 1 | 4/14 | 10 | 38/71 | 0 | 1 | 59 |
 | 2 | 0/7 | 1 | 1/32 | 0 | 0 | – |
 | 3 | 0/7 | 0 | 0/32 | 0 | 0 | – |
 | 4 | 0/7 | 0 | 0/29 | 0 | 0 | – |
