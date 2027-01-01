@@ -1,13 +1,13 @@
 window.STUDY_PROGRESS = {
- "generated": "2026-12-29",
+ "generated": "2027-01-01",
  "timezone": "Asia/Kolkata",
  "curriculum": "AI Study Plan — Days 1–47",
  "start": "2026-12-18",
  "end": "2027-02-09",
- "dayNum": 12,
+ "dayNum": 15,
  "totalDays": 47,
- "pace": "🔴 Behind — 16 item(s) owed across 6 day(s)",
- "paceKind": "behind",
+ "pace": "🟠 Mixed — 15 item(s) owed from past days, 2 done ahead",
+ "paceKind": "mixed",
  "streak": 10,
  "missedRun": 0,
  "extensions": {
@@ -25,7 +25,7 @@ window.STUDY_PROGRESS = {
   ]
  },
  "overall": {
-  "done": 40,
+  "done": 43,
   "total": 217
  },
  "exit": {
@@ -154,7 +154,7 @@ window.STUDY_PROGRESS = {
  "weekStats": {
   "1": {
    "posts": 1,
-   "commits": 56
+   "commits": 57
   },
   "2": {
    "posts": 0,
@@ -212,7 +212,7 @@ window.STUDY_PROGRESS = {
   {
    "file": "books/build-an-llm-from-scratch.md",
    "title": "Build a Large Language Model (From Scratch) (Raschka)",
-   "done": 4,
+   "done": 5,
    "total": 6,
    "unit": "chapters"
   },
@@ -755,8 +755,8 @@ window.STUDY_PROGRESS = {
    "status": "partial",
    "file": "days/day08.md",
    "log": {
-    "done": "Learn: Claude tool use overview (read on 2026-12-29).",
-    "blocked": "Nothing reported. The other Learn items, the Build and Rust are still open.",
+    "done": "Learn: Claude tool use overview (read on 2026-12-29). The structured-outputs refresher.",
+    "blocked": "Nothing reported. The OpenTelemetry Learn item, the Build and Rust are still open.",
     "next": "Start `w2-agent/llm.py`: one client function with streaming."
    },
    "items": [
@@ -778,7 +778,7 @@ window.STUDY_PROGRESS = {
      "text": "**Learn:** 15-min refresher only: `concepts/structured-outputs.md` (known from Forksome).",
      "label": "Learn",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": false
     },
     {
@@ -817,7 +817,7 @@ window.STUDY_PROGRESS = {
    "status": "partial",
    "file": "days/day09.md",
    "log": {
-    "done": "Learn: Raschka ch. 5, finished.",
+    "done": "Learn: Raschka ch. 5, finished. A Vizuara lesson on the same topic.",
     "blocked": "Nothing reported. The GPT-2 weights Build and Rust are still open.",
     "next": "Load the pretrained GPT-2 weights into a GPT-2-size version of your model."
    },
@@ -847,7 +847,7 @@ window.STUDY_PROGRESS = {
      "text": "**Learn (alternative):** a Vizuara lesson on the same topic can replace the chapter reading. Use one of the two, not both. (stretch)",
      "label": "Learn (alternative)",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": true
     },
     {
@@ -1044,16 +1044,16 @@ window.STUDY_PROGRESS = {
    "status": "upcoming",
    "file": "days/day13.md",
    "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
+    "done": "Learn: Raschka ch. 6, read before the scheduled day (logged on 2027-01-01).",
+    "blocked": "Nothing reported. Only the reading is done. The Build and Rust are still open.",
+    "next": "Replace the output head and fine-tune on the spam data."
    },
    "items": [
     {
      "text": "**Learn:** Raschka, Build a Large Language Model (From Scratch), ch. 6, Finetuning for Text Classification.",
      "label": "Learn",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": false
     },
     {
@@ -1223,16 +1223,16 @@ window.STUDY_PROGRESS = {
    "status": "upcoming",
    "file": "days/day16.md",
    "log": {
-    "done": "",
-    "blocked": "",
-    "next": ""
+    "done": "Learn: Raschka ch. 7, first half, read before the scheduled day (logged on 2027-01-01).",
+    "blocked": "Nothing reported. Only the reading is done. The Build and Rust are still open.",
+    "next": "Build the instruction dataset and its data loader, with a shape check."
    },
    "items": [
     {
      "text": "**Learn:** Raschka, Build a Large Language Model (From Scratch), ch. 7, first half: the instruction data, the prompt format, the batches and the loss mask.",
      "label": "Learn",
      "section": "Plan",
-     "state": "todo",
+     "state": "done",
      "optional": false
     },
     {

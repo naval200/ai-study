@@ -1,12 +1,12 @@
 # Dashboard — AI Study Plan — Days 1–47
 
-> Generated 2026-12-29 by study-coach. Don't edit by hand — run `/study-coach status`.
+> Generated 2027-01-01 by study-coach. Don't edit by hand — run `/study-coach status`.
 
 ## Where you are
 
-- **Day 10 of 47** · Tue 2026-12-29 · Week 1: Agent · Calling models (2 of 2): logs (extended +7, until 2027-01-03)
-- **Overall:** ████░░░░░░░░░░░░░░░░ 18% (40/217 required items)
-- **Pace:** 🔴 **Behind** — 16 item(s) owed across 6 day(s)
+- **Day 10 of 47** · Fri 2027-01-01 · Week 1: Agent · Calling models (2 of 2): logs (extended +7, until 2027-01-03)
+- **Overall:** ████░░░░░░░░░░░░░░░░ 20% (43/217 required items)
+- **Pace:** 🟠 **Mixed** — 15 item(s) owed from past days, 2 done ahead
 - **Streak:** 10 day(s) logged in a row
 - **Extensions:** 2 taken · 8 extra day(s) (Day 4 +1, Day 10 +7)
 - **Exit test:** 0/9 (pass ≥ 7)
@@ -49,20 +49,19 @@ Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-s
 - Day 5 · you can draw the GPT block from memory (embeddings → N × [LayerNorm, attention, residual, LayerNorm, MLP, r…
 - Day 6 · **Rust:** rustlings 86–90.
 - Day 8 · **Learn:** OpenTelemetry semantic conventions for generative AI (the gen_ai.* span attributes).
-- Day 8 · **Learn:** 15-min refresher only: `concepts/structured-outputs.md` (known from Forksome).
 - Day 8 · **Build:** w2-agent/llm.py — one client function with streaming and Pydantic structured output. Point it at…
 - Day 8 · **Rust:** rustlings 81–85. (moved from Day 4)
 - Day 8 · one function calls both models, and one structured extraction validates against its schema.
 - Day 9 · **Build:** load the pretrained GPT-2 weights into a GPT-2-size version of your model, as ch. 5 does.
 - Day 9 · **Rust:** rustlings 91–94 (done).
-- …and 1 more
+- Day 9 · the model with GPT-2 weights writes a readable paragraph, and you can explain why cross-entropy is its loss.
 
 ## Weekly scorecard
 
 | Week | Days done | Logged | Items | Hours (target 30-35) | Posts | Commits |
 |---|---|---|---|---|---|---|
-| 1 | 4/14 | 9 | 36/71 | 0 | 1 | 56 |
-| 2 | 0/7 | 0 | 0/32 | 0 | 0 | – |
+| 1 | 4/14 | 10 | 38/71 | 0 | 1 | 57 |
+| 2 | 0/7 | 1 | 1/32 | 0 | 0 | – |
 | 3 | 0/7 | 0 | 0/32 | 0 | 0 | – |
 | 4 | 0/7 | 0 | 0/29 | 0 | 0 | – |
 | 5 | 0/12 | 0 | 0/46 | 0 | 0 | – |
@@ -85,7 +84,7 @@ Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-s
 - `░░░░░░░░░░░░` RLHF Book course (Nathan Lambert), selected lectures — 0/2 parts
 - `██████████░░` rustlings — 80/94 exercises
 - `░░░░░░░░░░░░` Build a Reasoning Model (From Scratch) (Raschka) — 0/4 chapters
-- `████████░░░░` Build a Large Language Model (From Scratch) (Raschka) — 4/6 chapters
+- `██████████░░` Build a Large Language Model (From Scratch) (Raschka) — 5/6 chapters
 - `░░░░░░░░░░░░` Introduction to Information Retrieval (Manning, Raghavan & Schütze) — 0/2 chapters
 - `█████░░░░░░░` LLM Engineer's Handbook (Iusztin & Labonne) — 4/10 chapters
 
@@ -107,8 +106,8 @@ Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-s
 
 ## Recent log
 
-- **Day 9** (2026-12-26) — done: Learn: Raschka ch. 5, finished. · blocked: Nothing reported. The GPT-2 weights Build and Rust are still open.
-- **Day 8** (2026-12-25) — done: Learn: Claude tool use overview (read on 2026-12-29). · blocked: Nothing reported. The other Learn items, the Build and Rust are still open.
+- **Day 9** (2026-12-26) — done: Learn: Raschka ch. 5, finished. A Vizuara lesson on the same topic. · blocked: Nothing reported. The GPT-2 weights Build and Rust are still open.
+- **Day 8** (2026-12-25) — done: Learn: Claude tool use overview (read on 2026-12-29). The structured-outputs refresher. · blocked: Nothing reported. The OpenTelemetry Learn item, the Build and Rust are still open.
 - **Day 7** (2026-12-24) — done: GPT training run: 5,000 steps, best validation loss 1.4496. The code, the loss and a sample are committed. Concept reviews. One LLM API account with a spend cap. Catch-up time. · blocked: Nothing reported.
 
 ## Plan changes

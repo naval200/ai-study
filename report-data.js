@@ -1,5 +1,5 @@
 window.STUDY_REPORT = {
- "generated": "2026-12-29",
+ "generated": "2027-01-01",
  "posts": 0,
  "concepts": [
   {
@@ -165,12 +165,12 @@ window.STUDY_REPORT = {
    "state": "current",
    "days": 14,
    "daysDone": 4,
-   "daysLogged": 9,
+   "daysLogged": 10,
    "items": 71,
-   "itemsDone": 28,
+   "itemsDone": 30,
    "hours": null,
    "posts": 1,
-   "commits": 56,
+   "commits": 57,
    "review": null
   },
   {
@@ -184,9 +184,9 @@ window.STUDY_REPORT = {
    "state": "upcoming",
    "days": 7,
    "daysDone": 0,
-   "daysLogged": 0,
+   "daysLogged": 1,
    "items": 32,
-   "itemsDone": 0,
+   "itemsDone": 1,
    "hours": null,
    "posts": null,
    "commits": null,

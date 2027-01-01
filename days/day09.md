@@ -13,13 +13,13 @@ hours: 0
 - [x] **Learn:** Raschka, Build a Large Language Model (From Scratch), ch. 5: finish the chapter (loss, training loop, temperature, top-k, pretrained weights).
 - [ ] **Build:** load the pretrained GPT-2 weights into a GPT-2-size version of your model, as ch. 5 does.
 - [ ] **Rust:** rustlings 91–94 (done).
-- [ ] **Learn (alternative):** a Vizuara lesson on the same topic can replace the chapter reading. Use one of the two, not both. (stretch)
+- [x] **Learn (alternative):** a Vizuara lesson on the same topic can replace the chapter reading. Use one of the two, not both. (stretch)
 
 ## Done when
 - [ ] the model with GPT-2 weights writes a readable paragraph, and you can explain why cross-entropy is its loss.
 
 ## Log
-- **Done:** Learn: Raschka ch. 5, finished.
+- **Done:** Learn: Raschka ch. 5, finished. A Vizuara lesson on the same topic.
 - **Blocked:** Nothing reported. The GPT-2 weights Build and Rust are still open.
 - **Tomorrow's first task:** Load the pretrained GPT-2 weights into a GPT-2-size version of your model.
 
