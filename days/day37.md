@@ -1,13 +1,13 @@
 ---
 day: 37
-date: 2027-01-30
+date: 2027-02-06
 week: 5
 title: Agent · Eval page and guardrails
 type: core
 hours: 0
 ---
 
-# Day 37 · Sat 30 Jan — Agent: Eval page and guardrails
+# Day 37 · Sat 6 Feb — Agent: Eval page and guardrails
 
 ## Plan
 - [ ] **Build:** an /evals page that shows eval_report.json as charts.

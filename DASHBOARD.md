@@ -4,11 +4,11 @@
 
 ## Where you are
 
-- **Day 10 of 47** · Fri 2027-01-01 · Week 1: Agent · Calling models (2 of 2): logs (extended +7, until 2027-01-03)
+- **Day 10 of 47** · Fri 2027-01-01 · Week 1: Agent · Calling models (2 of 2): logs (extended +14, until 2027-01-10)
 - **Overall:** ████░░░░░░░░░░░░░░░░ 20% (43/217 required items)
 - **Pace:** 🟠 **Mixed** — 15 item(s) owed from past days, 2 done ahead
 - **Streak:** 10 day(s) logged in a row
-- **Extensions:** 2 taken · 8 extra day(s) (Day 4 +1, Day 10 +7)
+- **Extensions:** 3 taken · 15 extra day(s) (Day 4 +1, Day 10 +14)
 - **Exit test:** 0/9 (pass ≥ 7)
 - **Online:** https://naval200.github.io/ai-study/
 
@@ -60,7 +60,7 @@ Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-s
 
 | Week | Days done | Logged | Items | Hours (target 30-35) | Posts | Commits |
 |---|---|---|---|---|---|---|
-| 1 | 4/14 | 10 | 38/71 | 0 | 1 | 57 |
+| 1 | 4/14 | 10 | 38/71 | 0 | 1 | 58 |
 | 2 | 0/7 | 1 | 1/32 | 0 | 0 | – |
 | 3 | 0/7 | 0 | 0/32 | 0 | 0 | – |
 | 4 | 0/7 | 0 | 0/29 | 0 | 0 | – |
@@ -71,7 +71,7 @@ Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-s
 ✅ done · 🟡 partial · ❌ missed · 👉 today · · upcoming · +N extended
 
 - **Setup:** 🟡 0
-- **Week 1:** ✅ 1  🟡 2  ✅ 3  ✅ 4 +1  🟡 5  🟡 6  ✅ 7  🟡 8  🟡 9  👉 10 +7  · 11  · 12  · 13  · 14
+- **Week 1:** ✅ 1  🟡 2  ✅ 3  ✅ 4 +1  🟡 5  🟡 6  ✅ 7  🟡 8  🟡 9  👉 10 +14  · 11  · 12  · 13  · 14
 - **Week 2:** · 15  · 16  · 17  · 18  · 19  · 20  · 21
 - **Week 3:** · 22  · 23  · 24  · 25  · 26  · 27  · 28
 - **Week 4:** · 29  · 30  · 31  · 32  · 33  · 34  · 35
@@ -112,7 +112,7 @@ Start with (from Day 9's log): _Load the pretrained GPT-2 weights into a GPT-2-s
 
 ## Plan changes
 
-- 20 change(s) logged · 1 goal change(s) · last: 2026-12-29 — Claude docs pages added as Build references on Days 12 (define tools), 17 (tool errors), 25 (search results with citations) and 29 (evaluations). Day 15 gets one stretch check against the docs tutorial
+- 21 change(s) logged · 1 goal change(s) · last: 2027-01-01 — Pause: Day 10 +7 more day(s); later days move 7 day(s). Day 10 now runs 27 Dec–10 Jan. Day 11 = Mon 11 Jan; Day 47 = Tue 16 Feb 2027. Roadmap dates +7 days. STUDY.md `end` is now 2027-02-16
 - 2 proposal(s) waiting for the next review
 
 ## Collected

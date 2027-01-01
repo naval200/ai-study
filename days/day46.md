@@ -1,13 +1,13 @@
 ---
 day: 46
-date: 2027-02-08
+date: 2027-02-15
 week: 5
 title: Research note or interview prep
 type: core
 hours: 0
 ---
 
-# Day 46 · Mon 8 Feb — Research note or interview prep
+# Day 46 · Mon 15 Feb — Research note or interview prep
 
 ## Plan
 - [ ] **Write:** turn the Day 40 note into a two-page proposal with your results, or do two mock interviews. Choose the one that is live.

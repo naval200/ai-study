@@ -1,13 +1,13 @@
 ---
 day: 24
-date: 2027-01-17
+date: 2027-01-24
 week: 3
 title: Agent · Hybrid search
 type: core
 hours: 0
 ---
 
-# Day 24 · Sun 17 Jan — Agent: Hybrid search
+# Day 24 · Sun 24 Jan — Agent: Hybrid search
 
 ## Plan
 - [ ] **Learn:** the original Reciprocal Rank Fusion paper (two pages).

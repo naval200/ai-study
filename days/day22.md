@@ -1,13 +1,13 @@
 ---
 day: 22
-date: 2027-01-15
+date: 2027-01-22
 week: 3
 title: Agent · Dense retrieval
 type: core
 hours: 0
 ---
 
-# Day 22 · Fri 15 Jan — Agent: Dense retrieval
+# Day 22 · Fri 22 Jan — Agent: Dense retrieval
 
 ## Plan
 - [ ] **Learn:** Sentence Transformers docs on semantic search and bi-encoders.

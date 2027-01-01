@@ -1,13 +1,13 @@
 ---
 day: 30
-date: 2027-01-23
+date: 2027-01-30
 week: 4
 title: Agent · Repeated runs
 type: core
 hours: 0
 ---
 
-# Day 30 · Sat 23 Jan — Agent: Repeated runs
+# Day 30 · Sat 30 Jan — Agent: Repeated runs
 
 ## Plan
 - [ ] **Learn:** τ-bench paper: abstract, and the part on the pass^k metric.

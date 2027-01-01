@@ -1,13 +1,13 @@
 ---
 day: 25
-date: 2027-01-18
+date: 2027-01-25
 week: 3
 title: Agent · Search as an agent tool
 type: core
 hours: 0
 ---
 
-# Day 25 · Mon 18 Jan — Agent: Search as an agent tool
+# Day 25 · Mon 25 Jan — Agent: Search as an agent tool
 
 ## Plan
 - [ ] **Build:** a search tool over the hybrid index. The agent answers with numbered citations. Reference: Claude docs, Search results (https://platform.claude.com/docs/en/build-with-claude/search-results).

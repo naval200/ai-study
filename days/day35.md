@@ -1,13 +1,13 @@
 ---
 day: 35
-date: 2027-01-28
+date: 2027-02-04
 week: 4
 title: Week 4 write-up (light day)
 type: light
 hours: 0
 ---
 
-# Day 35 · Thu 28 Jan — Week 4 write-up (light day)
+# Day 35 · Thu 4 Feb — Week 4 write-up (light day)
 
 ## Plan
 - [ ] **Write:** blog post #4, "How reliable is my agent? 40 tasks, 5 runs each".

@@ -1,13 +1,13 @@
 ---
 day: 47
-date: 2027-02-09
+date: 2027-02-16
 week: 5
 title: Exit test and next plan
 type: core
 hours: 0
 ---
 
-# Day 47 · Tue 9 Feb — Exit test and next plan
+# Day 47 · Tue 16 Feb — Exit test and next plan
 
 ## Plan
 - [ ] **Exit test:** run the exit test (`exit-test.md`) and score it honestly.

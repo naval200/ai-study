@@ -1,13 +1,13 @@
 ---
 day: 40
-date: 2027-02-02
+date: 2027-02-09
 week: 5
 title: Agent · Research question
 type: core
 hours: 0
 ---
 
-# Day 40 · Tue 2 Feb — Agent: Research question
+# Day 40 · Tue 9 Feb — Agent: Research question
 
 ## Plan
 - [ ] **Read:** three recent papers on agent evaluation. For each one, write the claim, the method and one gap.

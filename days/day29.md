@@ -1,13 +1,13 @@
 ---
 day: 29
-date: 2027-01-22
+date: 2027-01-29
 week: 4
 title: Agent · Evals: graders
 type: core
 hours: 0
 ---
 
-# Day 29 · Fri 22 Jan — Agent: Evals: graders
+# Day 29 · Fri 29 Jan — Agent: Evals: graders
 
 ## Plan
 - [ ] **Learn:** LLM Engineer's Handbook ch. 7, Evaluating LLMs.

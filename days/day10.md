@@ -5,7 +5,7 @@ week: 1
 title: Agent · Calling models (2 of 2): logs
 type: core
 hours: 0
-extended: 7
+extended: 14
 ---
 
 # Day 10 · Sun 27 Dec — Agent: Calling models (2 of 2): logs
@@ -28,3 +28,5 @@ extended: 7
 Replan 2026-12-25 (two tracks): was Day 9.
 
 Pause 2026-12-28: The learner paused the plan to catch up. Day 10 holds until Sun 3 Jan. Order: Day 8, Day 9, Day 10, then the older open items. The restart date (Day 11 = Mon 4 Jan) is provisional.
+
+Pause 2027-01-01: The learner asked for one more week. Day 10 holds until Sun 10 Jan. Day 11 = Mon 11 Jan.

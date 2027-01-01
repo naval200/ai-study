@@ -1,13 +1,13 @@
 ---
 day: 33
-date: 2027-01-26
+date: 2027-02-02
 week: 4
 title: Portfolio and profile
 type: core
 hours: 0
 ---
 
-# Day 33 · Tue 26 Jan — Portfolio and profile
+# Day 33 · Tue 2 Feb — Portfolio and profile
 
 ## Plan
 - [ ] **Build:** a personal site with /projects and /blog.

@@ -1,13 +1,13 @@
 ---
 day: 17
-date: 2027-01-10
+date: 2027-01-17
 week: 2
 title: Agent · Errors, retries and traces
 type: core
 hours: 0
 ---
 
-# Day 17 · Sun 10 Jan — Agent: Errors, retries and traces
+# Day 17 · Sun 17 Jan — Agent: Errors, retries and traces
 
 ## Plan
 - [ ] **Learn:** ReAct paper: abstract, figure 1, section 2.

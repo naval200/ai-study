@@ -1,13 +1,13 @@
 ---
 day: 12
-date: 2027-01-05
+date: 2027-01-12
 week: 1
 title: Agent · Tools and the agent loop (1 of 2)
 type: core
 hours: 0
 ---
 
-# Day 12 · Tue 5 Jan — Agent: Tools and the agent loop (1 of 2)
+# Day 12 · Tue 12 Jan — Agent: Tools and the agent loop (1 of 2)
 
 ## Plan
 - [ ] **Learn:** RLHF Book course, Lecture 11, Tool Use, Function Calling and the Road to Agents: parts 1 and 2 only (https://rlhfbook.com/teach/course/lec11-chap13-tools/). Skip part 3, training for tool use.

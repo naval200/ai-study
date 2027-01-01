@@ -1,13 +1,13 @@
 ---
 day: 45
-date: 2027-02-07
+date: 2027-02-14
 week: 5
 title: Close the gap list
 type: core
 hours: 0
 ---
 
-# Day 45 · Sun 7 Feb — Close the gap list
+# Day 45 · Sun 14 Feb — Close the gap list
 
 ## Plan
 - [ ] **Build:** the largest item in the Day 34 gap list.

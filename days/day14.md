@@ -1,13 +1,13 @@
 ---
 day: 14
-date: 2027-01-07
+date: 2027-01-14
 week: 1
 title: Week 1 write-up (light day)
 type: light
 hours: 0
 ---
 
-# Day 14 · Thu 7 Jan — Week 1 write-up (light day)
+# Day 14 · Thu 14 Jan — Week 1 write-up (light day)
 
 ## Plan
 - [ ] **Write:** blog post #1, "I built a GPT from scratch on a MacBook", with your loss numbers and samples.

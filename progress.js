@@ -3,7 +3,7 @@ window.STUDY_PROGRESS = {
  "timezone": "Asia/Kolkata",
  "curriculum": "AI Study Plan — Days 1–47",
  "start": "2026-12-18",
- "end": "2027-02-09",
+ "end": "2027-02-16",
  "dayNum": 15,
  "totalDays": 47,
  "pace": "🟠 Mixed — 15 item(s) owed from past days, 2 done ahead",
@@ -11,8 +11,8 @@ window.STUDY_PROGRESS = {
  "streak": 10,
  "missedRun": 0,
  "extensions": {
-  "times": 2,
-  "days": 8,
+  "times": 3,
+  "days": 15,
   "list": [
    {
     "day": 4,
@@ -20,7 +20,7 @@ window.STUDY_PROGRESS = {
    },
    {
     "day": 10,
-    "by": 7
+    "by": 14
    }
   ]
  },
@@ -154,7 +154,7 @@ window.STUDY_PROGRESS = {
  "weekStats": {
   "1": {
    "posts": 1,
-   "commits": 57
+   "commits": 58
   },
   "2": {
    "posts": 0,
@@ -862,8 +862,8 @@ window.STUDY_PROGRESS = {
   {
    "day": 10,
    "date": "2026-12-27",
-   "until": "2027-01-03",
-   "extended": 7,
+   "until": "2027-01-10",
+   "extended": 14,
    "weekday": "Sun",
    "week": 1,
    "title": "Agent · Calling models (2 of 2): logs",
@@ -909,8 +909,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 11,
-   "date": "2027-01-04",
-   "until": "2027-01-04",
+   "date": "2027-01-11",
+   "until": "2027-01-11",
    "extended": 0,
    "weekday": "Mon",
    "week": 1,
@@ -978,8 +978,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 12,
-   "date": "2027-01-05",
-   "until": "2027-01-05",
+   "date": "2027-01-12",
+   "until": "2027-01-12",
    "extended": 0,
    "weekday": "Tue",
    "week": 1,
@@ -1033,8 +1033,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 13,
-   "date": "2027-01-06",
-   "until": "2027-01-06",
+   "date": "2027-01-13",
+   "until": "2027-01-13",
    "extended": 0,
    "weekday": "Wed",
    "week": 1,
@@ -1088,8 +1088,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 14,
-   "date": "2027-01-07",
-   "until": "2027-01-07",
+   "date": "2027-01-14",
+   "until": "2027-01-14",
    "extended": 0,
    "weekday": "Thu",
    "week": 1,
@@ -1143,8 +1143,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 15,
-   "date": "2027-01-08",
-   "until": "2027-01-08",
+   "date": "2027-01-15",
+   "until": "2027-01-15",
    "extended": 0,
    "weekday": "Fri",
    "week": 2,
@@ -1212,8 +1212,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 16,
-   "date": "2027-01-09",
-   "until": "2027-01-09",
+   "date": "2027-01-16",
+   "until": "2027-01-16",
    "extended": 0,
    "weekday": "Sat",
    "week": 2,
@@ -1267,8 +1267,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 17,
-   "date": "2027-01-10",
-   "until": "2027-01-10",
+   "date": "2027-01-17",
+   "until": "2027-01-17",
    "extended": 0,
    "weekday": "Sun",
    "week": 2,
@@ -1322,8 +1322,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 18,
-   "date": "2027-01-11",
-   "until": "2027-01-11",
+   "date": "2027-01-18",
+   "until": "2027-01-18",
    "extended": 0,
    "weekday": "Mon",
    "week": 2,
@@ -1377,8 +1377,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 19,
-   "date": "2027-01-12",
-   "until": "2027-01-12",
+   "date": "2027-01-19",
+   "until": "2027-01-19",
    "extended": 0,
    "weekday": "Tue",
    "week": 2,
@@ -1432,8 +1432,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 20,
-   "date": "2027-01-13",
-   "until": "2027-01-13",
+   "date": "2027-01-20",
+   "until": "2027-01-20",
    "extended": 0,
    "weekday": "Wed",
    "week": 2,
@@ -1487,8 +1487,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 21,
-   "date": "2027-01-14",
-   "until": "2027-01-14",
+   "date": "2027-01-21",
+   "until": "2027-01-21",
    "extended": 0,
    "weekday": "Thu",
    "week": 2,
@@ -1542,8 +1542,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 22,
-   "date": "2027-01-15",
-   "until": "2027-01-15",
+   "date": "2027-01-22",
+   "until": "2027-01-22",
    "extended": 0,
    "weekday": "Fri",
    "week": 3,
@@ -1604,8 +1604,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 23,
-   "date": "2027-01-16",
-   "until": "2027-01-16",
+   "date": "2027-01-23",
+   "until": "2027-01-23",
    "extended": 0,
    "weekday": "Sat",
    "week": 3,
@@ -1659,8 +1659,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 24,
-   "date": "2027-01-17",
-   "until": "2027-01-17",
+   "date": "2027-01-24",
+   "until": "2027-01-24",
    "extended": 0,
    "weekday": "Sun",
    "week": 3,
@@ -1714,8 +1714,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 25,
-   "date": "2027-01-18",
-   "until": "2027-01-18",
+   "date": "2027-01-25",
+   "until": "2027-01-25",
    "extended": 0,
    "weekday": "Mon",
    "week": 3,
@@ -1762,8 +1762,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 26,
-   "date": "2027-01-19",
-   "until": "2027-01-19",
+   "date": "2027-01-26",
+   "until": "2027-01-26",
    "extended": 0,
    "weekday": "Tue",
    "week": 3,
@@ -1817,8 +1817,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 27,
-   "date": "2027-01-20",
-   "until": "2027-01-20",
+   "date": "2027-01-27",
+   "until": "2027-01-27",
    "extended": 0,
    "weekday": "Wed",
    "week": 3,
@@ -1865,8 +1865,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 28,
-   "date": "2027-01-21",
-   "until": "2027-01-21",
+   "date": "2027-01-28",
+   "until": "2027-01-28",
    "extended": 0,
    "weekday": "Thu",
    "week": 3,
@@ -1913,8 +1913,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 29,
-   "date": "2027-01-22",
-   "until": "2027-01-22",
+   "date": "2027-01-29",
+   "until": "2027-01-29",
    "extended": 0,
    "weekday": "Fri",
    "week": 4,
@@ -1968,8 +1968,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 30,
-   "date": "2027-01-23",
-   "until": "2027-01-23",
+   "date": "2027-01-30",
+   "until": "2027-01-30",
    "extended": 0,
    "weekday": "Sat",
    "week": 4,
@@ -2023,8 +2023,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 31,
-   "date": "2027-01-24",
-   "until": "2027-01-24",
+   "date": "2027-01-31",
+   "until": "2027-01-31",
    "extended": 0,
    "weekday": "Sun",
    "week": 4,
@@ -2064,8 +2064,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 32,
-   "date": "2027-01-25",
-   "until": "2027-01-25",
+   "date": "2027-02-01",
+   "until": "2027-02-01",
    "extended": 0,
    "weekday": "Mon",
    "week": 4,
@@ -2112,8 +2112,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 33,
-   "date": "2027-01-26",
-   "until": "2027-01-26",
+   "date": "2027-02-02",
+   "until": "2027-02-02",
    "extended": 0,
    "weekday": "Tue",
    "week": 4,
@@ -2160,8 +2160,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 34,
-   "date": "2027-01-27",
-   "until": "2027-01-27",
+   "date": "2027-02-03",
+   "until": "2027-02-03",
    "extended": 0,
    "weekday": "Wed",
    "week": 4,
@@ -2208,8 +2208,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 35,
-   "date": "2027-01-28",
-   "until": "2027-01-28",
+   "date": "2027-02-04",
+   "until": "2027-02-04",
    "extended": 0,
    "weekday": "Thu",
    "week": 4,
@@ -2263,8 +2263,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 36,
-   "date": "2027-01-29",
-   "until": "2027-01-29",
+   "date": "2027-02-05",
+   "until": "2027-02-05",
    "extended": 0,
    "weekday": "Fri",
    "week": 5,
@@ -2304,8 +2304,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 37,
-   "date": "2027-01-30",
-   "until": "2027-01-30",
+   "date": "2027-02-06",
+   "until": "2027-02-06",
    "extended": 0,
    "weekday": "Sat",
    "week": 5,
@@ -2359,8 +2359,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 38,
-   "date": "2027-01-31",
-   "until": "2027-01-31",
+   "date": "2027-02-07",
+   "until": "2027-02-07",
    "extended": 0,
    "weekday": "Sun",
    "week": 5,
@@ -2414,8 +2414,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 39,
-   "date": "2027-02-01",
-   "until": "2027-02-01",
+   "date": "2027-02-08",
+   "until": "2027-02-08",
    "extended": 0,
    "weekday": "Mon",
    "week": 5,
@@ -2469,8 +2469,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 40,
-   "date": "2027-02-02",
-   "until": "2027-02-02",
+   "date": "2027-02-09",
+   "until": "2027-02-09",
    "extended": 0,
    "weekday": "Tue",
    "week": 5,
@@ -2510,8 +2510,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 41,
-   "date": "2027-02-03",
-   "until": "2027-02-03",
+   "date": "2027-02-10",
+   "until": "2027-02-10",
    "extended": 0,
    "weekday": "Wed",
    "week": 5,
@@ -2572,8 +2572,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 42,
-   "date": "2027-02-04",
-   "until": "2027-02-04",
+   "date": "2027-02-11",
+   "until": "2027-02-11",
    "extended": 0,
    "weekday": "Thu",
    "week": 5,
@@ -2613,8 +2613,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 43,
-   "date": "2027-02-05",
-   "until": "2027-02-05",
+   "date": "2027-02-12",
+   "until": "2027-02-12",
    "extended": 0,
    "weekday": "Fri",
    "week": 5,
@@ -2668,8 +2668,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 44,
-   "date": "2027-02-06",
-   "until": "2027-02-06",
+   "date": "2027-02-13",
+   "until": "2027-02-13",
    "extended": 0,
    "weekday": "Sat",
    "week": 5,
@@ -2737,8 +2737,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 45,
-   "date": "2027-02-07",
-   "until": "2027-02-07",
+   "date": "2027-02-14",
+   "until": "2027-02-14",
    "extended": 0,
    "weekday": "Sun",
    "week": 5,
@@ -2792,8 +2792,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 46,
-   "date": "2027-02-08",
-   "until": "2027-02-08",
+   "date": "2027-02-15",
+   "until": "2027-02-15",
    "extended": 0,
    "weekday": "Mon",
    "week": 5,
@@ -2833,8 +2833,8 @@ window.STUDY_PROGRESS = {
   },
   {
    "day": 47,
-   "date": "2027-02-09",
-   "until": "2027-02-09",
+   "date": "2027-02-16",
+   "until": "2027-02-16",
    "extended": 0,
    "weekday": "Tue",
    "week": 5,

@@ -1,13 +1,13 @@
 ---
 day: 41
-date: 2027-02-03
+date: 2027-02-10
 week: 5
 title: Concept · KV cache and a real modern model
 type: core
 hours: 0
 ---
 
-# Day 41 · Wed 3 Feb — Concept: KV cache and a real modern model
+# Day 41 · Wed 10 Feb — Concept: KV cache and a real modern model
 
 ## Plan
 - [ ] **Learn:** Build a Reasoning Model appendix C (Qwen3 source code), RMSNorm and grouped-query attention parts only. RoPE: find it in the code and match it to Vizuara lecture 10.

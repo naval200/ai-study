@@ -1,13 +1,13 @@
 ---
 day: 13
-date: 2027-01-06
+date: 2027-01-13
 week: 1
 title: Concept · Raschka ch. 6 (fine-tune a classifier)
 type: core
 hours: 0
 ---
 
-# Day 13 · Wed 6 Jan — Concept: Raschka ch. 6 (fine-tune a classifier)
+# Day 13 · Wed 13 Jan — Concept: Raschka ch. 6 (fine-tune a classifier)
 
 ## Plan
 - [x] **Learn:** Raschka, Build a Large Language Model (From Scratch), ch. 6, Finetuning for Text Classification.

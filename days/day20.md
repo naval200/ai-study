@@ -1,13 +1,13 @@
 ---
 day: 20
-date: 2027-01-13
+date: 2027-01-20
 week: 2
 title: Agent · Lexical search on FiQA
 type: core
 hours: 0
 ---
 
-# Day 20 · Wed 13 Jan — Agent: Lexical search on FiQA
+# Day 20 · Wed 20 Jan — Agent: Lexical search on FiQA
 
 ## Plan
 - [ ] **Learn:** Introduction to IR ch. 11, the Okapi BM25 section.

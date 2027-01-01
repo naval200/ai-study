@@ -1,13 +1,13 @@
 ---
 day: 43
-date: 2027-02-05
+date: 2027-02-12
 week: 5
 title: Concept · Tokenizers
 type: core
 hours: 0
 ---
 
-# Day 43 · Fri 5 Feb — Concept: Tokenizers
+# Day 43 · Fri 12 Feb — Concept: Tokenizers
 
 ## Plan
 - [ ] **Learn:** Karpathy, Let's build the GPT Tokenizer (2h13m, at 1.5×).

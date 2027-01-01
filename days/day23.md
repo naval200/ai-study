@@ -1,13 +1,13 @@
 ---
 day: 23
-date: 2027-01-16
+date: 2027-01-23
 week: 3
 title: Agent · Qdrant
 type: core
 hours: 0
 ---
 
-# Day 23 · Sat 16 Jan — Agent: Qdrant
+# Day 23 · Sat 23 Jan — Agent: Qdrant
 
 ## Plan
 - [ ] **Learn:** Qdrant Hybrid Queries docs.
